@@ -60,7 +60,7 @@ Vertex distance is the distance from the back surface of the lens to your eye; p
 
 ## Xinzhuang Store Details and Booking (No. 419-1, Zhongzheng Rd., Near Xinzhuang MRT)
 
-Our Xinzhuang store is Beyond Visual Optometry × BiYang Optometry Clinic, at No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, about an 8-minute walk from Xinzhuang MRT Station (Orange Line). Phone: 02-2206-6700. Hours: Mon, Tue, Wed, Fri and Sat 11:00–21:00, Sun 12:00–21:00, closed Thursdays.
+Our Xinzhuang store is Beyond Visual Optometry × BiYang Optometry Clinic, at No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, about an 8-minute walk from Xinzhuang MRT Station (Orange Line). Phone: 02-2206-6700. Hours: Mon–Sat 11:00–21:00, Sun 12:00–21:00.
 
 The Xinzhuang store is led by Optometrist YoYo (License No. 003309); eye exams are performed by licensed optometry staff. YoYo can explain the basics in simple English when on duty, so let us know you'd prefer English when you book; the exam itself is carried out in Chinese. For glasses fitted with us, frame adjustments after pickup are not charged separately. Parking and bus information is on our [Xinzhuang store page](/en/xinzhuang/).
 

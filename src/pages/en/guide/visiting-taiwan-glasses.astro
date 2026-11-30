@@ -5,7 +5,7 @@ const canonicalUrl = 'https://beyondvisualopt.com/en/guide/visiting-taiwan-glass
 
 // 來台旅客配鏡頁（英文版）：新加坡／香港旅客 90 天測水溫（老闆 2026-11-22 選 B 案）
 // 營運事實全部取自門市既有口徑：庫存鏡片 3–5 工作天、訂製 7–10 工作天、預約時段 60–90 分鐘、
-// 驗光費半年內配鏡即含（金額不寫在網站，2026-11-23 衛生局不建議刊登）、YoYo 英文只做簡單講解且限新莊店、週四公休。
+// 驗光費半年內配鏡即含（金額不寫在網站，2026-11-23 衛生局不建議刊登）、YoYo 英文只做簡單講解且限新莊店、新莊店 2026-12-03 起週四也營業（不再寫公休日）。
 // 線上預約表單只收台灣手機（vision-platform isValidTwMobile），所以海外旅客一律導 IG 私訊／國際電話。
 // 不寫：國際寄送、價差比較、當日取件——都未經老闆確認或與事實不符。
 // WhatsApp Business 還沒註冊好，先走 Instagram 私訊；註冊好改回 https://wa.me/886222066700，頁面上的「IG 私訊」字樣一併換掉
@@ -129,7 +129,7 @@ const schema = {
       <div class="space-y-6">
         {[
           { n: '01', t: 'Before you fly: send us your dates', d: 'DM us on Instagram with the dates you arrive and leave, plus a photo of your current prescription if you have one. The photo is optional and you can book without it; if you do send one, just the prescription figures will do, with any ID number or address left out of the shot. From what you send, we can give you a rough idea of whether your lenses are likely to be in stock, and suggest a time slot that leaves enough working days before your flight. We can only say for sure once you\'ve had the exam.' },
-          { n: '02', t: 'Exam day: an early weekday of your trip', d: 'The full vision exam, frame selection and dispensing measurements all happen in one visit, so set aside 60–90 minutes. The earlier in your trip you come in, the more working days are left. Our Xinzhuang store is closed on Thursdays.' },
+          { n: '02', t: 'Exam day: an early weekday of your trip', d: 'The full vision exam, frame selection and dispensing measurements all happen in one visit, so set aside 60–90 minutes. The earlier in your trip you come in, the more working days are left.' },
           { n: '03', t: 'Collection: leave time to try them on', d: 'When you collect them, our licensed optometry staff will ask you to put the new glasses on and look at things at different distances; with progressive lenses you\'ll also stand up and walk a few steps. Tell us if anything feels off and we\'ll adjust the frame there and then. Just don\'t plan collection for the hour before you leave for the airport.' },
           { n: '04', t: 'After you\'re home', d: 'We\'ll check in within 2 weeks of collection to see how the glasses are working out. For glasses made at Beyond Visual, frame adjustments after collection are not charged separately, so if you\'re back in Taiwan some time, just drop by.' },
         ].map(s => (
@@ -171,7 +171,7 @@ const schema = {
       <div class="space-y-4 font-sans text-brand-ink-2" style="font-size:15px;line-height:1.8">
         <p>📍 Beyond Visual Optometry × BiYang Optometry Clinic, No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City 242</p>
         <p>🚇 About an 8-minute walk from Xinzhuang MRT Station (Orange Line), or 12 minutes from Fu Jen University Station. From Taipei Main Station, take the Red Line to Minquan West Road and change to the Orange Line towards Huilong.</p>
-        <p>🕐 Mon–Wed, Fri–Sat 11:00–21:00 · Sun 12:00–21:00 · Closed Thursdays</p>
+        <p>🕐 Mon–Sat 11:00–21:00 · Sun 12:00–21:00</p>
         <p>📞 <a href={TEL} class="hover:text-brand-navy underline decoration-dotted underline-offset-2">+886 2 2206 6700</a> · <a href={DM} target="_blank" rel="noopener" class="hover:text-brand-navy underline decoration-dotted underline-offset-2">Instagram DM (@bv_optical)</a></p>
       </div>
       <p class="text-brand-ink-3 mt-6" style="font-size:14px"><a href="/en/xinzhuang/" class="text-brand-navy font-semibold hover:text-brand-gold transition-colors">Xinzhuang store details →</a></p>
