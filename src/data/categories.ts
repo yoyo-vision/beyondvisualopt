@@ -41,7 +41,7 @@ export const CATEGORIES: Category[] = [
   {
     slug: 'eye-exam', name: '驗光', keyword: '新莊驗光', guide: '/guide/why-optometrist-matters/',
     subs: [
-      { slug: 'what', name: '驗光在做什麼', posts: ['optometry-vs-dispensing', 'diopter-explained', 'binocular-vision', 'pupillary-distance-pd', 'vertex-distance'] },
+      { slug: 'what', name: '驗光在做什麼', posts: ['optometry-vs-dispensing', 'diopter-explained', 'how-to-read-eye-exam-report', 'binocular-vision', 'pupillary-distance-pd', 'vertex-distance'] },
       { slug: 'quality', name: '好的驗光長怎樣', guide: '/guide/why-optometrist-matters/', posts: ['eye-exam-duration-difference', 'same-prescription-different-feel', 'common-optometry-mistakes', 'eye-exam-preparation-tips'] },
       { slug: 'triage', name: '眼科還是驗光所', guide: '/guide/eye-doctor-or-optometrist/', posts: ['optometry-vs-ophthalmology', 'blurry-vision-see-doctor', 'eye-exam-before-glasses', 'eye-strain-see-doctor'] },
       { slug: 'choosing', name: '選擇驗光所', posts: ['eye-exam-cost', 'xinzhuang-eye-exam', 'eye-exam-first-visit', 'eye-exam-how-often', 'optometrist-license-check'] },
@@ -69,7 +69,7 @@ export const CATEGORIES: Category[] = [
     slug: 'frames', name: '鏡框', keyword: '鏡框推薦', guide: '/guide/frames/',
     subs: [
       { slug: 'choosing', name: '鏡框怎麼挑', guide: '/guide/frames/', posts: ['frame-face-shape', 'frame-fit-size', 'frame-material-guide'] },
-      { slug: 'styles', name: '框型專題', posts: ['rimless-glasses-guide', 'rimless-lens-drilling-fitting', 'luxury-frame-lens-guide', 'sports-glasses'] },
+      { slug: 'styles', name: '框型專題', posts: ['rimless-glasses-guide', 'half-rim-glasses-cons', 'rimless-lens-drilling-fitting', 'luxury-frame-lens-guide', 'sports-glasses'] },
       { slug: 'craft', name: '品牌、調整與維修', posts: ['sabae-eyewear', 'minamoto-eyewear-brand', 'frame-adjustment-handcraft', 'glasses-repair'] },
     ],
   },
