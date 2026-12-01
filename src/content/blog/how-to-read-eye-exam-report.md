@@ -1,6 +1,6 @@
 ---
 title: 驗光單怎麼看？每一欄在寫什麼：SPH、CYL、AXIS、ADD、PD
-seoTitle: "驗光單怎麼看？屈光度、SPH、CYL、AXIS、PD 逐欄看懂｜新莊驗光"
+seoTitle: "驗光單怎麼看？SPH、CYL、AXIS、ADD、PD 逐欄看懂｜新莊驗光"
 date: 2026-12-01
 tag: "驗光知識"
 excerpt: 驗光單上哪一欄是度數、哪一欄是角度、哪一欄的單位其實是毫米？從 R／OD 讀到 PD，連散光正號、負號兩種寫法怎麼互換，一起對一遍。
