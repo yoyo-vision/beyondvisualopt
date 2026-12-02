@@ -12,7 +12,8 @@ const clusterPosts = CLUSTER_SLUGS
 
 const canonicalUrl = 'https://beyondvisualopt.com/guide/byo-frame-lenses/';
 
-// 自帶鏡框配鏡片：服務主承接頁，也是全站「自帶框怎麼收費」（互搶 G）與「自帶框量測」（互搶 H）的正主
+// 自帶鏡框配鏡片：服務主承接頁，主打「自備鏡框可以配鏡片嗎／框能不能接、要帶什麼、流程」，也是「自帶框量測」（互搶 H）的正主
+// 2026-12-02 第三方驗收後換主打：「自備鏡框配鏡片價錢」要看數字、本站不寫金額，價錢意圖交給 /blog/glasses-cost/，本頁費用降為其中一段
 // 營運事實依老闆 2026-07-20 拍板、2026-10-19 更新：全類型框經評估後承作＋動工前告知風險取得同意；
 // 2026-12-02 老闆更正：①有條件接自備鏡框（驗光人員先看材質與框況，能安全加工才接；太舊、老化可能裂的先說明風險或不接，不列具體條件清單）
 // ②另收來框加工費，網路只寫「另計／依框況另計」，絕不寫金額；舊口徑「同框型不因框非本店購買而加價」已作廢，勿還原。
@@ -45,9 +46,9 @@ const schema = {
       "@id": canonicalUrl,
       "mainEntityOfPage": { "@type": "WebPage", "@id": canonicalUrl },
       "url": canonicalUrl,
-      "headline": "自備鏡框可以配鏡片嗎？價錢怎麼算、什麼框能配、流程怎麼走",
+      "headline": "自備鏡框可以配鏡片嗎？框能不能接、要帶什麼、流程怎麼走",
       "dateModified": "2026-12-02",
-      "description": "自備鏡框配鏡片價錢＝鏡片＋來框加工費，來框加工費依框況另計，製作前報價。框要先由驗光人員看過材質與狀況，確認能安全加工才接。瞳距、配鏡高度戴著你帶來的框量。蔡司簽約認證經銷、HOYA 經銷，新莊、板橋能見度視覺中心。",
+      "description": "可以，不過框要先給驗光人員看過材質和狀況，確認能安全加工才接。要帶的是想配的那支框，加上現在戴的眼鏡或度數紀錄。有風險會先講清楚，接著完整驗光，瞳距和配鏡高度戴著這支框量，再選鏡片、報價、製作取件。新莊、板橋能見度視覺中心。",
       "image": "https://beyondvisualopt.com/og-image.jpg",
       "inLanguage": "zh-TW",
       "articleSection": "完整指南",
@@ -72,8 +73,8 @@ const schema = {
 };
 ---
 <Layout
-  title="自備鏡框配鏡片價錢怎麼算？哪些框能接｜新莊板橋"
-  description="自備鏡框配鏡片價錢＝鏡片＋來框加工費，來框加工費依框況另計，製作前報價。框要先由驗光人員看過材質與狀況，確認能安全加工才接。瞳距、配鏡高度戴著你帶來的框量。蔡司簽約認證經銷、HOYA 經銷，新莊、板橋能見度視覺中心。"
+  title="自備鏡框可以配鏡片嗎？框能不能接、流程怎麼走｜新莊板橋"
+  description="可以，不過框要先給驗光人員看過材質和狀況，確認能安全加工才接。要帶的是想配的那支框，加上現在戴的眼鏡或度數紀錄。有風險會先講清楚，接著完整驗光，瞳距和配鏡高度戴著這支框量，再選鏡片、報價、製作取件。新莊、板橋能見度視覺中心。"
   enPath="/en/guide/byo-frame-lenses/"
   schema={schema}
 >
@@ -83,10 +84,10 @@ const schema = {
     <div class="max-w-4xl mx-auto text-center">
       <p class="text-brand-gold font-sans font-semibold tracking-widest uppercase mb-5" style="font-size:13px;letter-spacing:0.2em">喜歡的鏡框帶過來，鏡片交給我們</p>
       <h1 class="font-serif text-white leading-tight mb-7" style="font-size:clamp(30px,4.5vw,52px);font-weight:300">
-        自備鏡框可以配鏡片嗎？<br /><span class="text-brand-gold" style="font-size:0.6em">價錢怎麼算、什麼框能配、流程怎麼走</span>
+        自備鏡框可以配鏡片嗎？<br /><span class="text-brand-gold" style="font-size:0.6em">框能不能接、要帶什麼、流程怎麼走</span>
       </h1>
       <p class="text-white/70 max-w-2xl mx-auto mb-8" style="font-size:17px;line-height:1.85">
-        可以，但有條件：框要先讓驗光人員看過材質和狀況，確認能安全加工才接。自備鏡框配鏡片的價錢，是鏡片再加一筆來框加工費；這筆依框況另計，製作前會先報價。
+        可以，但有條件：框要先讓驗光人員看過材質和狀況，確認能安全加工才接。來店要帶的就兩樣：想配的那支框，還有現在戴的眼鏡或度數紀錄。手邊沒有舊眼鏡或紀錄也沒關係，現場本來就會重新完整驗光；驗完，再請你戴上這支框，量瞳距和配鏡高度。
       </p>
       <a href="/booking/"
         class="font-sans inline-block bg-brand-gold text-brand-navy font-bold px-8 py-4 hover:bg-brand-gold/90 transition-colors"
@@ -113,7 +114,7 @@ const schema = {
     <div class="max-w-4xl mx-auto flex flex-wrap gap-3 justify-center">
       {[
         { label: '能配哪些框', href: '#frames' },
-        { label: '價錢怎麼算', href: '#cost' },
+        { label: '費用組成', href: '#cost' },
         { label: '配鏡流程', href: '#process' },
         { label: '門市與預約', href: '#stores' },
         { label: '會勸你別拆的框', href: '#risk' },
@@ -150,11 +151,12 @@ const schema = {
     </div>
   </section>
 
-  <!-- 怎麼收費：全站自帶框收費正主（互搶 G），不寫金額、不寫「固定」 -->
+  <!-- 費用組成：12-02 起降為其中一段，價錢意圖導到 /blog/glasses-cost/；收費原句一字不改，不寫金額、不寫「固定」 -->
   <section id="cost" class="px-6 md:px-16 py-20 bg-white">
     <div class="max-w-4xl mx-auto">
-      <h2 class="font-serif text-brand-ink mb-8" style="font-size:clamp(24px,3.5vw,36px);font-weight:400">自備鏡框配鏡片價錢怎麼算</h2>
+      <h2 class="font-serif text-brand-ink mb-8" style="font-size:clamp(24px,3.5vw,36px);font-weight:400">費用分成哪幾項</h2>
       <div class="space-y-5 text-brand-ink-2" style="font-size:17px;line-height:1.85">
+        <p>報價單上每一行在付什麼，<a href="/blog/glasses-cost/" class="text-brand-gold underline">配一副眼鏡多少錢？</a>那篇已經一行一行拆過。自備鏡框會碰到的是下面這三項：</p>
         <div class="overflow-x-auto">
           <table class="w-full border-collapse text-left" style="font-size:15.5px;line-height:1.7">
             <thead>
@@ -224,7 +226,7 @@ const schema = {
           <span class="font-serif text-brand-gold flex-shrink-0" style="font-size:22px;font-weight:700">04</span>
           <div>
             <h3 class="font-serif text-brand-ink mb-2" style="font-size:18px;font-weight:400">選鏡片與報價</h3>
-            <p class="text-brand-ink-3" style="font-size:15px;line-height:1.8">驗光人員依你的度數和用途說明鏡片選項，鏡片和加工費分開報價，你決定了才下單。費用怎麼組成，往上翻回<a href="#cost" class="text-brand-gold underline">自備鏡框配鏡片價錢怎麼算</a>就有。</p>
+            <p class="text-brand-ink-3" style="font-size:15px;line-height:1.8">驗光人員依你的度數和用途說明鏡片選項，鏡片和加工費分開報價，你決定了才下單。每一項費用怎麼算，往上翻到<a href="#cost" class="text-brand-gold underline">費用分成哪幾項</a>那段就有。</p>
           </div>
         </div>
         <div class="flex gap-6 items-start bg-white/60 border border-brand-ink/10 p-6">
@@ -246,7 +248,7 @@ const schema = {
   <section id="stores" class="px-6 md:px-16 py-20 bg-white">
     <div class="max-w-5xl mx-auto">
       <h2 class="font-serif text-brand-ink mb-4" style="font-size:clamp(24px,3.5vw,36px);font-weight:400">新莊、板橋門市資訊與預約</h2>
-      <p class="text-brand-ink-2 mb-10" style="font-size:17px;line-height:1.85">自帶框配鏡片，新莊店、板橋店都能做。來店要帶的東西，<a href="/blog/lens-only-service/" class="text-brand-gold underline">只配鏡片、鏡框自己帶可以嗎？</a>裡有交代。</p>
+      <p class="text-brand-ink-2 mb-10" style="font-size:17px;line-height:1.85">自帶框配鏡片，新莊店、板橋店都能做。只配鏡片常見的幾個誤會，<a href="/blog/lens-only-service/" class="text-brand-gold underline">只配鏡片、鏡框自己帶可以嗎？</a>整理過。</p>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
         <div class="border border-brand-ink/10" style="background:#f7f3ec">
           <img src="/images/store-xinzhuang-exterior.webp" alt="能見度視覺中心 比泱驗光所 新莊中正路 門市外觀" width="1200" height="900" loading="lazy" class="w-full object-cover" style="aspect-ratio:4/3" />
