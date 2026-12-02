@@ -54,7 +54,7 @@ The process is the same as any bring-your-own-frame fitting, but we look more ca
 - **Full eye exam and measurements**: pupillary distance, fitting height, vertex distance, and frame fit are all measured individually, factoring the frame's specific shape into the lens design.
 - **Turning it down when it's not suitable**: if the evaluation shows the frame can't handle the fitting process, we'll recommend against it directly rather than risk it just to make the sale.
 
-Cost is still lens price plus a fitting fee that depends on the frame type, quoted before production — no surcharge just because it's an outside vintage frame. The point of an old frame is never about saving money — it's about getting it fitted safely and accurately.
+Cost is lens price plus a separate frame fitting fee that depends on the frame's condition, quoted before production. The point of an old frame is never about saving money — it's about getting it fitted safely and accurately.
 
 ## FAQ
 

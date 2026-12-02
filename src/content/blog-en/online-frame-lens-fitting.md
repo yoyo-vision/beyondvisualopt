@@ -42,10 +42,10 @@ Assembly is also a craft in itself. Rimless frames, semi-rimless frames, or anyt
 
 ## How Is Pricing Calculated? Does It Cost More Because the Frame's From Outside?
 
-No. We put this in plain terms:
+Yes, there is a separate fee when you bring your own frame. In plain terms:
 
-> **Cost = lens price + a fitting fee.**
-> The lens is priced by the brand and tier you choose (we're a contracted ZEISS dealer and a HOYA dealer), and the fitting fee depends on the frame type. **For the same frame type, there's no surcharge just because the frame wasn't bought in our store.**
+> **Cost = lens price + a frame fitting fee.**
+> The lens is priced by the brand and tier you choose (we're a contracted ZEISS dealer and a HOYA dealer), and **the frame fitting fee, charged separately for customer-supplied frames, depends on the frame's condition**.
 
 We'll give you a clear quote before we start, so you're never hit with an unexpected number after the fact. If you have questions first, you're welcome to call or message the store on LINE.
 
@@ -53,7 +53,7 @@ We'll give you a clear quote before we start, so you're never hit with an unexpe
 
 ## Can Any Frame Be Fitted? Our Optometry Staff Check the Frame's Condition First
 
-New frames, designer frames, worn old frames, secondhand or vintage frames — all welcome. But before we start, **our optometry staff will check the frame's condition and material** — this step protects your frame; it's not a hurdle we're putting up.
+New frames, designer frames, worn old frames, secondhand or vintage frames — bring them in. But before we start, **our optometry staff will check the frame's condition and material** — this step protects your frame; it's not a hurdle we're putting up.
 
 Here's the practical reason: disassembling, drilling, and fitting a frame inherently puts some stress on it. New frames are usually fine, but frames that are aged, well-worn, or naturally more brittle carry a real risk of damage during the process. Our approach is:
 
@@ -77,9 +77,9 @@ Yes. Prescription lenses need to be made and fitted based on your actual prescri
 
 A full process. The measurement standard for bring-your-own-frame and in-store-selected frames is exactly the same: a full eye exam, plus pupillary distance, fitting height, vertex distance, and frame fit. Measurement accuracy is most of what makes a lens fit right — that step never gets shortened.
 
-**Q3: Will lens fitting cost more just because the frame was bought online?**
+**Q3: Is there an extra charge because the frame was bought online?**
 
-No. Cost is lens price plus a fitting fee; the fitting fee depends on the frame type, and for the same frame type you won't pay more just because the frame wasn't bought here. You'll get a clear quote before we start production.
+Yes. The cost is the lens price plus a separate frame fitting fee for customer-supplied frames, which depends on the frame's condition. You'll get a clear quote before we start production.
 
 **Q4: My frame looks a bit worn — can it still be fitted?**
 

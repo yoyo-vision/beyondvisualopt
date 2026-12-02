@@ -14,17 +14,17 @@ const clusterPosts = CLUSTER_SLUGS
 const canonicalUrl = 'https://beyondvisualopt.com/en/guide/byo-frame-lenses/';
 
 // 自帶鏡框配鏡片（英文版）：服務主承接頁（吃 bring-your-own-frame / lenses only 意圖）
-// 營運事實依老闆 2026-07-20 拍板：全類型框經評估後承作＋風險告知同意；鏡片＋加工費（依框型不同，2026-10-19 更新）；
+// 營運事實依老闆 2026-07-20 拍板：全類型框經評估後承作＋風險告知同意；鏡片＋加工費（2026-12-02 老闆更正：有條件接框；另收來框加工費，只寫依框況另計、不寫金額；舊口徑「同框型不加價」作廢）；
 // 破損處理採法務版（框本身老化不賠框、鏡片已做好收鏡片費不收加工費、作業疏失由我們負責，2026-10-20 補齊）；兩店服務。
 // 稱謂：服務主詞一律 licensed optometry staff（不用 an optometrist）。
 const faqs = [
   {
     q: 'Can I bring a frame I bought online and have lenses fitted?',
-    a: 'Yes. A new frame bought online, a designer frame, an old frame you have worn for years, a second-hand or vintage frame — all are welcome. Our licensed optometry staff first inspect the frame\'s condition and material and confirm the work can be done before we proceed. That step is there to protect your frame, not to turn you away.',
+    a: 'Yes, with one condition: our licensed optometry staff first inspect the frame\'s material and condition, and we take the job only if it can be worked on safely. A new frame bought online, a designer frame, an old frame you have worn for years, a second-hand or vintage frame — bring it in and we will look at it. If a frame is too old or its material has aged to the point it may crack, we explain the risk first, or decline the job.',
   },
   {
     q: 'How is a bring-your-own-frame lens job priced?',
-    a: 'The cost is the lens price plus a fitting fee. Lenses are priced according to the brand and tier you choose (we are a contracted ZEISS dealer and a HOYA dealer); the fitting fee depends on the frame type, since full-rim, semi-rimless and rimless frames involve different work. For the same frame type, we do not charge more just because the frame wasn\'t bought here. You get a clear quote before production, and you can ask in store or over LINE.',
+    a: 'The cost is the lens price plus a separate frame fitting fee for customer-supplied frames. Lenses are priced according to the brand and tier you choose (we are a contracted ZEISS dealer and a HOYA dealer); the frame fitting fee depends on the frame\'s condition. You get a clear quote before production, and you can ask in store or over LINE.',
   },
   {
     q: 'Is there any risk in re-lensing an old or older-generation frame?',
@@ -45,8 +45,8 @@ const schema = {
       "mainEntityOfPage": { "@type": "WebPage", "@id": canonicalUrl },
       "url": canonicalUrl,
       "headline": "Can I bring my own frame and have lenses fitted? Which frames work, how it's priced, and how the process runs",
-      "dateModified": "2026-10-20",
-      "description": "Frames bought online, designer frames, old frames and second-hand frames are all welcome for lenses. Our licensed optometry staff assess the frame first; the cost is the lens price plus a fitting fee that depends on the frame type, quoted before production. Contracted ZEISS dealer and HOYA dealer. Xinzhuang & Banqiao, Beyond Visual Optometry.",
+      "dateModified": "2026-12-02",
+      "description": "Frames bought online, designer frames, old frames and second-hand frames can be brought in for lenses; our licensed optometry staff assess the frame first and take the job only if it can be worked on safely. The cost is the lens price plus a separate frame fitting fee based on the frame's condition, quoted before production. Contracted ZEISS dealer and HOYA dealer. Xinzhuang & Banqiao, Beyond Visual Optometry.",
       "image": "https://beyondvisualopt.com/og-image.jpg",
       "inLanguage": "en",
       "articleSection": "Complete Guide",
@@ -73,7 +73,7 @@ const schema = {
 ---
 <Layout
   title="Bring-Your-Own-Frame Lens Guide | Online, Designer & Old Frames | Xinzhuang & Banqiao"
-  description="The frame you love doesn't have to come from us — frames bought online, designer frames, old frames and second-hand frames are all welcome for lenses. Our licensed optometry staff assess the frame's condition first and explain the risks before any work starts; you get a quote before production: lens price plus a fitting fee that depends on the frame type. Contracted ZEISS dealer and HOYA dealer. Xinzhuang & Banqiao, Beyond Visual Optometry."
+  description="The frame you love doesn't have to come from us — frames bought online, designer frames, old frames and second-hand frames can be brought in for lenses. Our licensed optometry staff assess the frame's condition first and take the job only if it can be worked on safely; you get a quote before production: lens price plus a separate frame fitting fee quoted according to the frame's condition. Contracted ZEISS dealer and HOYA dealer. Xinzhuang & Banqiao, Beyond Visual Optometry."
   lang="en"
   schema={schema}
 >
@@ -100,7 +100,7 @@ const schema = {
     <div class="max-w-5xl mx-auto">
       <div class="text-center mb-12">
         <h2 class="font-serif text-brand-ink" style="font-size:clamp(24px,3.5vw,38px);font-weight:300">Can I bring any frame at all?</h2>
-        <p class="text-brand-ink-3 mt-3" style="font-size:15px">All are welcome — we proceed once our licensed optometry staff have assessed the frame's condition</p>
+        <p class="text-brand-ink-3 mt-3" style="font-size:15px">Bring it in — we take the job once our licensed optometry staff confirm the frame can be worked on safely</p>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
         {[
@@ -129,7 +129,7 @@ const schema = {
           { n: '01', t: 'Frame condition assessment', d: "Our licensed optometry staff inspect the frame's material, structure and degree of ageing, and judge whether it is suitable for disassembly and edging." },
           { n: '02', t: 'Risks explained before we start', d: 'There is a risk of damage during disassembly and edging, particularly for frames that are years old or whose material has grown brittle. Where there is a risk of damage we tell you first, and only start once you agree. If the assessment says a frame isn\'t suitable, we will advise against it. If damage is caused by the frame\'s own aged material or fragile structure, we can\'t compensate for the frame itself; if the lenses have already been made, we charge for the lenses but not the fitting fee. If it\'s caused by an error on our part, we take responsibility.' },
           { n: '03', t: 'Full vision exam and measurements', d: 'The same standard as a complete pair: the full exam, plus pupillary distance, fitting height, vertex distance and frame-fit measurements.' },
-          { n: '04', t: 'Choosing lenses and your quote', d: 'As a contracted ZEISS dealer and a HOYA dealer, we walk through the options against your needs and budget. The cost is the lens price plus a fitting fee that depends on the frame type; for the same frame type there is no extra charge because the frame came from elsewhere, and you get a clear quote before production.' },
+          { n: '04', t: 'Choosing lenses and your quote', d: 'As a contracted ZEISS dealer and a HOYA dealer, we walk through the options against your needs and budget. The cost is the lens price plus a separate frame fitting fee quoted according to the frame\'s condition, and you get a clear quote before production.' },
           { n: '05', t: 'Production and collection', d: 'Stock lenses take about 3–5 working days and made-to-order lenses about 7–10 working days. At collection you try them on in store to confirm the fit. We follow up within 2 weeks of collection; for glasses made at Beyond Visual, frame adjustments after collection are not charged separately, and replacing lenses is discussed case by case.' },
         ].map(s => (
           <div class="flex gap-6 items-start bg-white/60 border border-brand-ink/10 p-6">
@@ -142,7 +142,7 @@ const schema = {
         ))}
       </div>
       <p class="text-brand-ink-3 mt-8 text-center" style="font-size:13px;line-height:1.8">
-        Whether a customer-supplied frame can be worked on is determined by the in-store assessment; the actual cost (lens price plus a fitting fee that depends on the frame type) is quoted and explained before production, and production begins only after the risk of damage has been explained and your consent obtained. If damage is caused by the frame's own aged material or fragile structure, we can't compensate for the frame itself; if the lenses have already been made, we charge for the lenses but not the fitting fee. If it's caused by an error on our part, we take responsibility.
+        Whether a customer-supplied frame can be worked on is determined by the in-store assessment; the actual cost (lens price plus a separate frame fitting fee quoted according to the frame's condition) is quoted and explained before production, and production begins only after the risk of damage has been explained and your consent obtained. If damage is caused by the frame's own aged material or fragile structure, we can't compensate for the frame itself; if the lenses have already been made, we charge for the lenses but not the fitting fee. If it's caused by an error on our part, we take responsibility.
       </p>
     </div>
   </section>
