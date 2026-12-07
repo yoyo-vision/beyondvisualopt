@@ -46,7 +46,7 @@ ZEISS provides the optical ceiling; the fitting determines how much of it you ac
 
 - 📍 No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City (about a 5-minute walk from Jiangzicui MRT Station)
 - 📞 +886-2-2253-1246
-- 🕐 Monday – Saturday, 10:00–21:30 (closed Sunday)
+- 🕐 Monday – Saturday, 10:00–21:30 (Sunday hours vary — please call ahead)
 - Certified ZEISS dealer | HOYA dealer
 
 ---

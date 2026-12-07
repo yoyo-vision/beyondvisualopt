@@ -56,7 +56,7 @@ Hours at a screen can tire your eyes for reasons beyond the prescription — som
 
 **Opening hours:**
 - Monday – Saturday, 10:00–21:30
-- Closed Sunday
+- Sunday hours vary — please call ahead
 
 **Google reviews:** See our Banqiao Google Business Profile for the current rating and customer comments
 
