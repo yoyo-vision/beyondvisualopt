@@ -106,7 +106,7 @@ When you come in, bring the glasses you wear now, even if they weren't made by u
 - Xinzhuang store: Beyond Visual Optometry × BiYang Optometry Clinic, No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, 02-2206-6700
 - Banqiao store: Beyond Visual Optometry × Neng Jian Du Optometry Clinic, No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City, 02-2253-1246
 
-The eye exam itself takes about 45–60 minutes; please allow 60–90 minutes for your appointment. You can pick a time on our [booking page](/en/booking/).
+The eye exam itself takes about 45–60 minutes; please allow 110 minutes for your appointment. You can pick a time on our [booking page](/en/booking/).
 
 ---
 

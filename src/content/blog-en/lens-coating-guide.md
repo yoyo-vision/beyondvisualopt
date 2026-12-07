@@ -94,7 +94,7 @@ Bring the pair you wear now as well. Under the light, our licensed optometry sta
 - Xinzhuang store: Beyond Visual Optometry × BiYang Optometry Clinic, No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, about an 8-min walk from Xinzhuang MRT Station (Orange Line), 02-2206-6700, led by Optometrist YoYo
 - Banqiao store: Beyond Visual Optometry × Neng Jian Du Optometry Clinic, No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City, near Jiangzicui MRT Station (Bannan Line), 02-2253-1246
 
-Beyond Visual Optometry is a contracted, certified ZEISS dealer and a HOYA dealer. If you'd also like a new eye exam for your prescription, allow 60–90 minutes that day; you can book on our [vision consultation booking page](/en/booking/).
+Beyond Visual Optometry is a contracted, certified ZEISS dealer and a HOYA dealer. If you'd also like a new eye exam for your prescription, allow 110 minutes that day; you can book on our [vision consultation booking page](/en/booking/).
 
 ---
 

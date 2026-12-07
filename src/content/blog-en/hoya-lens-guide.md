@@ -81,7 +81,7 @@ The quickest way to sort out which HOYA tier is worth it for you is to bring the
 - Xinzhuang: Beyond Visual Optometry × BiYang Optometry Clinic, No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, about an 8-minute walk from Xinzhuang MRT Station (Orange Line), 02-2206-6700, led by Optometrist YoYo
 - Banqiao: Beyond Visual Optometry × Neng Jian Du Optometry Clinic, No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City, near MRT Jiangzicui Station, 02-2253-1246
 
-Both stores are HOYA dealers. A full eye exam takes about 45–60 minutes; allow 60–90 minutes if you're comparing lenses as well. You can [book a vision consultation](/en/booking/) ahead of time.
+Both stores are HOYA dealers. A full eye exam takes about 45–60 minutes; allow 110 minutes if you're comparing lenses as well. You can [book a vision consultation](/en/booking/) ahead of time.
 
 ---
 

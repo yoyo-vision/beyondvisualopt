@@ -64,7 +64,7 @@ Our Xinzhuang store is Beyond Visual Optometry × BiYang Optometry Clinic, at No
 
 The Xinzhuang store is led by Optometrist YoYo (License No. 003309); eye exams are performed by licensed optometry staff. YoYo can explain the basics in simple English when on duty, so let us know you'd prefer English when you book; the exam itself is carried out in Chinese. For glasses fitted with us, frame adjustments after pickup are not charged separately. Parking and bus information is on our [Xinzhuang store page](/en/xinzhuang/).
 
-An eye exam plus choosing a frame takes 60–90 minutes, so [book a vision consultation](/en/booking/) first to get a stretch of time without interruptions.
+An eye exam plus choosing a frame takes 110 minutes, so [book a vision consultation](/en/booking/) first to get a stretch of time without interruptions.
 
 ## A Few Needs Our Xinzhuang Store Isn't the Right Place For
 
@@ -80,7 +80,7 @@ Here's how the exam fee works when you get glasses at our Xinzhuang store: a ful
 
 **Q: Can Fu Jen University students get glasses at the Xinzhuang store?**
 
-Yes. Our Xinzhuang store is at No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, about a 12-minute walk from Fu Jen University MRT Station and about 8 minutes from Xinzhuang MRT Station. Allow 60–90 minutes for an exam plus choosing a frame; booking a gap between classes is more relaxed than rushing over after class.
+Yes. Our Xinzhuang store is at No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, about a 12-minute walk from Fu Jen University MRT Station and about 8 minutes from Xinzhuang MRT Station. Allow 110 minutes for an exam plus choosing a frame; booking a gap between classes is more relaxed than rushing over after class.
 
 **Q: How long does it take to get glasses in Xinzhuang?**
 
