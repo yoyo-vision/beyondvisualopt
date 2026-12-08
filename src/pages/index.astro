@@ -168,12 +168,12 @@ const processPhases = [
           配眼鏡，我們在意的<br />不只是你戴起來好不好看
         </h2>
         <p class="text-brand-ink-2" style="font-size:18px;line-height:1.8">
-          在新莊、板橋配眼鏡，我們不急著讓你出貨。先坐下來，把你的用眼習慣、生活狀態、之前哪裡不舒服都聊清楚，再給建議。
+          在新莊、板橋配眼鏡，我們不急著讓你出貨。先坐下來，把你的用眼習慣、生活狀態、之前哪裡不舒服都聊清楚，再給建議。要不要配、什麼時候配，回去想幾天都可以。沒有人會在旁邊等你決定。
         </p>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
         {[
-          { num: '01', title: '驗光，不是量個度數就結束', desc: '在新莊，我們做的是完整驗光——雙眼視覺評估、頂點距離量測、鏡片傾斜角調整，每個參數都對到位，該花的時間我們不省。' },
+          { num: '01', title: '驗光，不是量個度數就結束', desc: '在新莊，我們做的是完整驗光——雙眼視覺評估、頂點距離量測、鏡片傾斜角調整。這些數字量得出來，但度數要取哪一格、戴上之後能不能撐過你一整天，得由驗光人員當場判斷，再跟你說明為什麼。該花的時間，我們不省。' },
           { num: '02', title: '要用好鏡片，我們有蔡司原廠', desc: '新莊、板橋蔡司 ZEISS 簽約認證經銷。從 Individual² 個人化訂製、多焦點漸進到數位型鏡片與藍光過濾鍍膜，原廠品質，經銷憑證可查。' },
           { num: '03', title: '孩子的近視，我們幫你一起盯', desc: '6～15 歲的孩子，第一次配鏡須先經醫師確診為非假性近視；依驗光人員法，十五歲以下者之驗光於眼科醫師指導下進行。在這兩條規定之內，我們提供定期視力檢查與度數變化追蹤，讓你清楚看見孩子這半年、這一年的視力走向，需要時協同眼科醫師轉介追蹤。' },
         ].map(item => (
@@ -184,6 +184,11 @@ const processPhases = [
           </div>
         ))}
       </div>
+      <!-- 需求型入口（2026-12-08 依 Google 評論主題詞頻新增：249 則評論中「角膜」14 次、「高度」11 次，RGP 與高度近視是真實需求群；
+           首頁原本對 /guide/ 完全沒有內連，這三頁從首頁走不到。錨文字列舉項數＝連結數，勿再拆成四項 ── 國文編審 12-08 指名 -->
+      <p class="mt-14 pt-8 border-t border-brand-ink/15 text-brand-ink-2" style="font-size:16px;line-height:1.9">
+        要是你已經知道自己卡在哪：<a href="/guide/high-myopia/" class="underline underline-offset-4 hover:text-brand-ink transition-colors">高度近視配眼鏡要注意什麼</a>、<a href="/guide/rgp-contact-lens/" class="underline underline-offset-4 hover:text-brand-ink transition-colors">RGP 硬式隱形眼鏡誰適合</a>、<a href="/guide/progressive-lens/" class="underline underline-offset-4 hover:text-brand-ink transition-colors">老花配多焦點為什麼會暈</a>，這三頁寫得比較細。
+      </p>
     </div>
   </section>
 
