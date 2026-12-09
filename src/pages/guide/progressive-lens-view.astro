@@ -1,0 +1,226 @@
+---
+// 多焦點視野互動示意（2026-12-09 新增）
+// 定位：示意教材，不是檢測——不讓訪客自測度數、不輸出「適不適合多焦點」的判斷（法務重點）。
+// SEO：主打「多焦點視野／漸進鏡片視野」；「為什麼會暈」「等級」「價格」已有文章排名，title 刻意不碰。
+// 互動腳本在 src/scripts/progressive-view.ts，捲到附近才載入，不擋首屏。
+import Layout from '../../layouts/Layout.astro';
+import { GUIDE_TITLES } from '../../data/categories';
+
+const SELF = '/guide/progressive-lens-view/';
+const canonicalUrl = `https://beyondvisualopt.com${SELF}`;
+const PARENT = '/guide/progressive-lens/';
+
+// 三個對照按鈕＋切換後顯示的一句說明
+const MODE_BUTTONS = [
+  { mode: 'fit', label: '驗配準確', caption: '配鏡十字對準瞳孔：平視看遠處、眼睛稍往下看電腦、再往下看手機，視線剛好各自落在對應的那一區。' },
+  { mode: 'low', label: '配鏡高度偏低', caption: '配鏡十字比瞳孔低：看電腦時視線還停在遠用區，近用區沉到鏡片最下緣，得把下巴抬高才找得到。' },
+  { mode: 'pd', label: '瞳距沒對準', caption: '配鏡十字偏到瞳孔旁邊：正對著電腦或手機，視線反而落在通道外的模糊區，得偏一下頭才對得上。' },
+];
+
+const POINTS = [
+  { title: '遠用區最寬', desc: '鏡片上半部看遠，左右大多清楚，越靠下方的兩側才開始模糊。走路、開車時，視線大多在這一區。' },
+  { title: '中距離是一條窄通道', desc: '看電腦要正對著，眼睛往旁邊瞄就會進到模糊區。所以戴多焦點看旁邊的東西，要養成連頭一起轉的習慣，光轉眼睛不夠。' },
+  { title: '近用區在下方', desc: '看手機、看書是眼睛往下看，頭不用低太多。這一區比遠用區窄，手機或書拿在正前方比較好找。' },
+  { title: '量測決定通道落在哪裡', desc: '配鏡高度、單眼瞳距、前傾角、頂點距離，這幾個數字，決定通道會不會正好對上你的瞳孔。同一副鏡片，量歪了，清楚的位置就跟著跑掉。' },
+];
+
+const faqs = [
+  {
+    q: '多焦點鏡片兩側的模糊區，可以完全消除嗎？',
+    a: '沒辦法。漸進鏡片的度數由上往下連續變化，通道兩側的像差是光學上躲不掉的，任何品牌都一樣。設計等級不同，差就差在模糊區壓得多窄、推得多靠邊。',
+    link: { href: '/blog/progressive-corridor/', text: '漸進多焦點的「通道」是什麼？' },
+  },
+  {
+    q: '戴多焦點會暈，是不是量歪了？',
+    a: '不一定。剛配好的時候，大腦還在學「平視看遠、往下看近」，暈的感覺通常會隨著配戴慢慢減輕，要多久因人而異。如果一直找不到清楚的位置、要抬頭或偏頭才看得清，那就可能是配鏡參數出了問題。這時候帶著眼鏡回原本配鏡的店，請驗光人員重新量一次。量過沒問題、暈的狀況還是沒有改善，就請找眼科醫師檢查。',
+    link: { href: '/blog/progressive-lens-dizzy/', text: '多焦點鏡片為什麼會暈？3 個最常見原因' },
+  },
+  {
+    q: '線上的多焦點視野示意，能看出我適不適合配多焦點嗎？',
+    a: '看不出來。示意圖只是把鏡片分區畫出來，沒有量你的眼睛。老花怎麼配，得看度數、雙眼視覺，還有你一天裡遠、中、近各用多久，這些要實際驗光才評估得出來。',
+  },
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": canonicalUrl,
+      "mainEntityOfPage": { "@type": "WebPage", "@id": canonicalUrl },
+      "url": canonicalUrl,
+      "headline": "多焦點視野長怎樣？漸進鏡片視野互動示意",
+      "description": "拖曳看漸進多焦點鏡片的遠用區、中距離通道、近用區與兩側模糊區，再切到配鏡高度偏低、瞳距沒對準，看看清楚的位置會跑去哪。示意教材，非視力檢測。",
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "image": "https://beyondvisualopt.com/images/og/progressive-lens-view.png",
+      "inLanguage": "zh-TW",
+      "articleSection": "完整指南",
+      "isPartOf": { "@id": `https://beyondvisualopt.com${PARENT}` },
+      "author": {
+        "@type": "Person",
+        "@id": "https://beyondvisualopt.com/author/yoyo/#person",
+        "name": "鄭家侑（YoYo）",
+        "url": "https://beyondvisualopt.com/author/yoyo/"
+      },
+      "publisher": { "@id": "https://beyondvisualopt.com/#organization" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${canonicalUrl}#faq`,
+      "mainEntity": faqs.map(f => ({
+        "@type": "Question",
+        "name": f.q,
+        "acceptedAnswer": { "@type": "Answer", "text": f.a },
+      })),
+    },
+  ],
+};
+---
+<Layout
+  title="多焦點視野長怎樣？漸進鏡片視野互動示意｜能見度"
+  description="拖曳看漸進多焦點鏡片的遠用區、中距離通道、近用區與兩側模糊區；再切到「配鏡高度偏低」「瞳距沒對準」，看看清楚的位置會跑去哪。示意教材，實際視野依個人度數與鏡片設計而不同。"
+  image="/images/og/progressive-lens-view.png"
+  schema={schema}
+>
+
+  <!-- Hero：開頭兩句先回答「為什麼有些人會暈」（GEO answer-first） -->
+  <section class="bg-gradient-to-br from-brand-navy to-[#0f1e33] text-white pt-20 pb-14 px-6">
+    <div class="max-w-3xl mx-auto text-center">
+      <p class="text-brand-gold font-sans font-semibold tracking-widest uppercase mb-5" style="font-size:13px;letter-spacing:0.2em">互動示意</p>
+      <h1 class="font-serif text-white leading-tight mb-6" style="font-size:clamp(28px,4.5vw,48px);font-weight:300">
+        多焦點視野長怎樣？<br /><span class="text-brand-gold" style="font-size:0.58em">拖一下，看漸進鏡片的遠、中、近三區</span>
+      </h1>
+      <p class="text-white/80 max-w-2xl mx-auto text-left sm:text-center" style="font-size:17px;line-height:1.85">
+        多焦點鏡片把看遠、看電腦、看手機的度數做進同一片，看電腦的中段和看手機的下方，清楚的範圍本來就窄，兩側一定有模糊、會晃的地方。戴了會暈，一部分是大腦還在學怎麼用這片鏡片，但也可能是配鏡高度或瞳距沒對準，該清楚的位置剛好落進模糊區。
+      </p>
+    </div>
+  </section>
+
+  <!-- 互動區 -->
+  <section id="demo" class="px-4 md:px-10 py-12" style="background:#f7f3ec">
+    <div class="max-w-4xl mx-auto" id="pv-root">
+      <h2 class="font-serif text-brand-ink mb-3 text-center" style="font-size:clamp(22px,3vw,30px);font-weight:400">拖曳看看：視線穿過鏡片的哪一區</h2>
+      <p class="text-brand-ink-2 text-center mb-6" style="font-size:15px;line-height:1.7">左右拖＝轉頭，鏡片跟著走；上下拖＝眼睛往上、往下看，鏡片不動。</p>
+
+      <div class="pv-stage relative rounded-2xl overflow-hidden" data-pv-stage>
+        <canvas class="pv-canvas" tabindex="0" role="img" aria-label="多焦點鏡片視野示意：一片鏡片疊在街景、電腦螢幕、手機與書三層畫面上，拖曳可移動視線，看哪一區清楚、哪一區模糊。可用方向鍵操作。"></canvas>
+        <div class="pv-hint pointer-events-none absolute inset-x-0 bottom-4 flex justify-center" data-pv-hint>
+          <span class="font-sans text-white rounded-full px-4 py-1.5" style="font-size:14px;background:rgba(15,26,44,.72)">按住畫面拖曳 ↔ ↕</span>
+        </div>
+        <noscript><p class="absolute inset-0 flex items-center justify-center text-white p-6 text-center">這個示意需要開啟 JavaScript 才能操作。</p></noscript>
+      </div>
+
+      <p class="font-sans text-center mt-4 rounded-full mx-auto px-4 py-2 pv-status" data-pv-status aria-live="polite" style="font-size:14px;max-width:34rem">示意｜視線：電腦螢幕｜穿過：中距離通道｜這一區畫面清楚</p>
+      <p class="text-brand-ink-3 text-center mt-2 mx-auto" style="font-size:13px;line-height:1.7;max-width:40rem">※ 示意圖，實際視野依個人度數與鏡片設計而不同。這不是檢測，不能用來判斷度數，也不能判斷適不適合配多焦點。</p>
+
+      <div class="flex flex-wrap justify-center gap-2.5 mt-5" role="group" aria-label="對照切換">
+        {MODE_BUTTONS.map((b, i) => (
+          <button type="button" class="pv-btn font-sans rounded-full px-5 py-2.5" data-pv-mode={b.mode} data-pv-caption={b.caption} aria-pressed={i === 0 ? 'true' : 'false'} style="font-size:15px">{b.label}</button>
+        ))}
+      </div>
+      <p class="text-brand-ink-2 text-center mt-4 mx-auto" data-pv-desc aria-live="polite" style="font-size:15px;line-height:1.75;max-width:38rem;min-height:3.5em">{MODE_BUTTONS[0].caption}</p>
+
+    </div>
+  </section>
+
+  <!-- 說明 4 點 -->
+  <section class="px-6 md:px-16 py-16 bg-white">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="font-serif text-brand-ink mb-8" style="font-size:clamp(22px,3vw,32px);font-weight:400">從這張圖看懂的 4 件事</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+        {POINTS.map((p, i) => (
+          <div class="border border-brand-ink/10 rounded-2xl p-6" style="background:#f7f3ec">
+            <p class="font-sans text-brand-gold mb-2" style="font-size:13px;letter-spacing:0.15em">0{i + 1}</p>
+            <h3 class="font-serif text-brand-navy mb-2" style="font-size:19px;font-weight:600">{p.title}</h3>
+            <p class="text-brand-ink-2" style="font-size:16px;line-height:1.8">{p.desc}</p>
+          </div>
+        ))}
+      </div>
+      <p class="text-brand-ink-2 mt-8" style="font-size:16px;line-height:1.8">
+        老花有哪幾種配法、多焦點等級怎麼選、驗配要量哪些，整理在<a href={PARENT} class="text-brand-gold underline">{GUIDE_TITLES[PARENT]}</a>。
+      </p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="px-6 md:px-16 py-16" style="background:#f7f3ec">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="font-serif text-brand-ink mb-8" style="font-size:clamp(22px,3vw,32px);font-weight:400">常見問題</h2>
+      <div class="space-y-4">
+        {faqs.map(f => (
+          <details class="bg-white rounded-2xl p-6 border border-brand-ink/8" open>
+            <summary class="font-serif text-brand-navy cursor-pointer" style="font-size:18px;font-weight:600">{f.q}</summary>
+            <p class="text-brand-ink-2 mt-3" style="font-size:16px;line-height:1.8">
+              {f.a}{f.link && (<>延伸閱讀：<a href={f.link.href} class="text-brand-gold underline">{f.link.text}</a></>)}
+            </p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="px-6 py-16" style="background:#1a2f4e">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="font-serif text-white mb-4" style="font-size:clamp(22px,3vw,32px);font-weight:300">配多焦點之前，先講清楚你一天都在看多遠</h2>
+      <p class="text-white/70 mb-8" style="font-size:16px;line-height:1.8">來做視覺諮詢那天，驗光人員會先問你平常看遠、看電腦、看手機各佔多少時間，再量配鏡高度、瞳距和鏡架位置。</p>
+      <a href="/booking/" data-pv-cta class="inline-block bg-brand-gold text-brand-navy font-bold px-8 py-3.5 rounded-full hover:bg-brand-gold/90 transition-colors font-sans" style="font-size:15px">預約視覺諮詢 →</a>
+    </div>
+  </section>
+
+  <!-- 延伸閱讀 -->
+  <section class="px-6 md:px-16 py-14 border-t border-brand-ink/10" style="background:#eee8da">
+    <div class="max-w-5xl mx-auto">
+      <span class="font-sans text-brand-ink-3 tracking-widest uppercase block mb-6" style="font-size:12px;letter-spacing:0.18em">延伸閱讀</span>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        {[
+          { href: PARENT, t: GUIDE_TITLES[PARENT] },
+          { href: '/blog/progressive-corridor/', t: '漸進多焦點的通道是什麼' },
+          { href: '/blog/progressive-lens-adaptation/', t: '多焦點適應期怎麼過' },
+        ].map(g => (
+          <a href={g.href} class="block bg-brand-paper border border-brand-ink/10 px-5 py-4 hover:border-brand-gold transition-colors font-serif text-brand-navy" style="font-size:16px;font-weight:400">{g.t} →</a>
+        ))}
+      </div>
+      <a href="/topics/presbyopia/" class="inline-block mt-6 font-sans text-brand-gold hover:text-brand-navy transition-colors" style="font-size:14px">← 回老花眼鏡分類</a>
+    </div>
+  </section>
+
+</Layout>
+
+<style>
+  /* 畫布比例先用 CSS 佔好位，腳本晚載入也不會跳版（CLS＝0） */
+  .pv-stage { aspect-ratio: 5 / 3; background: #1a2f4e; }
+  @media (max-width: 559px) { .pv-stage { aspect-ratio: 4 / 5; } }
+  /* touch-action:none：手指在畫布上拖曳時不捲動頁面（iPad／手機必要） */
+  .pv-canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: crosshair; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+  .pv-canvas:focus-visible { outline: 3px solid #c9a84c; outline-offset: -3px; }
+  .pv-hint { transition: opacity .4s; }
+  .pv-status { word-break: keep-all; background: #fff; color: #3a3530; border: 1px solid rgba(23,20,15,.1); }
+  .pv-status[data-clear="1"] { border-color: #c9a84c; }
+  .pv-btn { border: 1.5px solid #1a2f4e; color: #1a2f4e; background: #fff; transition: background .2s, color .2s; }
+  .pv-btn[aria-pressed="true"] { background: #1a2f4e; color: #fff; }
+</style>
+
+<script>
+  // 互動腳本延遲載入：畫布快捲進畫面才下載（不在首屏阻塞）；預約按鈕的 GA4 事件不等互動腳本
+  const root = document.getElementById('pv-root');
+  if (root) {
+    const load = () => import('../../scripts/progressive-view').then(m => m.mount(root));
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver(entries => {
+        if (entries.some(e => e.isIntersecting)) { io.disconnect(); load(); }
+      }, { rootMargin: '300px 0px' });
+      io.observe(root);
+    } else {
+      load();
+    }
+  }
+  // GA4：這頁的預約點擊（全站 click_booking 照常觸發，這個專供 4 週後判斷本頁成效）
+  document.querySelectorAll('[data-pv-cta]').forEach(el => {
+    el.addEventListener('click', () => {
+      const g = (window as any).gtag;
+      if (typeof g === 'function') g('event', 'pview_click_booking', { event_category: 'ProgressiveView', page_location: location.href });
+    });
+  });
+</script>

@@ -123,10 +123,18 @@ export const GUIDE_TITLES: Record<string, string> = {
   '/guide/rgp-contact-lens/': 'RGP 硬式隱形眼鏡完整指南',
   '/guide/digital-eye-strain/': '螢幕族視覺疲勞完整指南',
   '/guide/optical-basics/': '視光小百科',
+  '/guide/progressive-lens-view/': '多焦點視野互動示意',
+};
+
+// 不當任何小分類支柱、但歸屬某個大分類的指南頁（麵包屑用）：互動示意頁掛在老花眼鏡底下
+const GUIDE_EXTRA_PARENT: Record<string, string> = {
+  '/guide/progressive-lens-view/': 'presbyopia',
 };
 
 // 由指南路徑反查所屬大分類（指南頁麵包屑用）；視光小百科不屬於任何大分類，回傳 null
 export function findGuideCategory(guidePath: string) {
+  const extra = GUIDE_EXTRA_PARENT[guidePath];
+  if (extra) return CATEGORIES.find(c => c.slug === extra) ?? null;
   return CATEGORIES.find(c => c.guide === guidePath || c.subs.some(s => s.guide === guidePath)) ?? null;
 }
 

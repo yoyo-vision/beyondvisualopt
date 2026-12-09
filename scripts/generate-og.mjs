@@ -98,5 +98,18 @@ async function run(contentDir, outDir, lang) {
   console.log(`${lang}: ${files.length} 張 → ${outDir}`);
 }
 
-await run(join(ROOT, 'src/content/blog'), join(ROOT, 'public/images/blog/og'), 'zh');
-await run(join(ROOT, 'src/content/blog-en'), join(ROOT, 'public/images/blog/og-en'), 'en');
+// 非文章頁（指南互動頁等）的封面：輸出到 public/images/og/<name>.png，頁面 Layout 的 image 指過來
+// 只想產這幾張、不重跑全部文章：node scripts/generate-og.mjs --pages
+const PAGES = [
+  { name: 'progressive-lens-view', title: '多焦點視野長怎樣？漸進鏡片視野互動示意' },
+];
+mkdirSync(join(ROOT, 'public/images/og'), { recursive: true });
+for (const p of PAGES) {
+  await sharp(Buffer.from(cardSvg(p.title, 'zh'))).png({ compressionLevel: 9 }).toFile(join(ROOT, 'public/images/og', `${p.name}.png`));
+}
+console.log(`pages: ${PAGES.length} 張 → public/images/og`);
+
+if (!process.argv.includes('--pages')) {
+  await run(join(ROOT, 'src/content/blog'), join(ROOT, 'public/images/blog/og'), 'zh');
+  await run(join(ROOT, 'src/content/blog-en'), join(ROOT, 'public/images/blog/og-en'), 'en');
+}
