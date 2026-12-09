@@ -131,6 +131,11 @@ const GUIDE_EXTRA_PARENT: Record<string, string> = {
   '/guide/progressive-lens-view/': 'presbyopia',
 };
 
+// 掛在某大分類底下的額外頁面（互動示意等），大分類頁用來顯示入口卡片
+export function extraPagesOf(catSlug: string): string[] {
+  return Object.keys(GUIDE_EXTRA_PARENT).filter(path => GUIDE_EXTRA_PARENT[path] === catSlug);
+}
+
 // 由指南路徑反查所屬大分類（指南頁麵包屑用）；視光小百科不屬於任何大分類，回傳 null
 export function findGuideCategory(guidePath: string) {
   const extra = GUIDE_EXTRA_PARENT[guidePath];

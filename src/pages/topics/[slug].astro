@@ -3,7 +3,7 @@
 // 文章標題與摘要讀各篇 frontmatter（皆已過審），本頁不另寫宣稱性文案。
 import Layout from '../../layouts/Layout.astro';
 import { getCollection } from 'astro:content';
-import { CATEGORIES, GUIDE_TITLES, type Category } from '../../data/categories';
+import { CATEGORIES, GUIDE_TITLES, extraPagesOf, type Category } from '../../data/categories';
 
 export function getStaticPaths() {
   return CATEGORIES.map(cat => ({ params: { slug: cat.slug }, props: { cat } }));
@@ -64,6 +64,17 @@ const schema = {
           </span>
         </a>
       )}
+
+      {/* 互動示意入口：讀 categories.ts 的 GUIDE_EXTRA_PARENT */}
+      {extraPagesOf(cat.slug).map(path => (
+        <a href={path} class="flex items-center gap-4 bg-white border border-brand-gold/40 rounded-2xl px-6 py-5 -mt-4 mb-8 hover:border-brand-gold transition-colors group">
+          <span style="font-size:22px">👆</span>
+          <span>
+            <span class="block font-sans text-brand-gold font-semibold mb-1" style="font-size:12px;letter-spacing:0.1em">動手拖拖看</span>
+            <span class="font-serif text-brand-navy group-hover:text-brand-gold transition-colors" style="font-size:18px;font-weight:600">{GUIDE_TITLES[path]} →</span>
+          </span>
+        </a>
+      ))}
 
       <!-- 目錄：用 <p> 當標籤，不佔 H 層級 -->
       <nav aria-label="本頁目錄" class="bg-white rounded-2xl border border-gray-200 px-6 py-5 mb-12">
