@@ -986,7 +986,8 @@ export function mount(root: HTMLElement) {
     x.beginPath(); x.moveTo(lx0, ly0); x.lineTo(lx1, ly1); x.stroke();
     label('中距離通道', corrLabelU, corrV, corrToLeft ? 'right' : 'left');
 
-    label('近用區', off.dx, Math.min(0.90, f + T_NEAR + 0.18));
+    // 近用區標籤放在手機右側（置中會壓到手機畫面上的對話泡泡）
+    label('近用區', off.dx + 0.135, Math.min(0.92, f + T_NEAR + 0.22), 'left');
     label('兩側模糊區', off.dx > 0.05 ? -0.25 : -0.30, Math.min(0.84, f + T_MID + 0.19));
 
     // 眼睛平視高度參考線（固定於鏡框內瞳孔預設高度，方便對照低驗配偏移）
