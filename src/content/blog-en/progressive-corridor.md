@@ -31,7 +31,7 @@ A progressive lens can roughly be broken down into four functional zones:
 | **Near zone** | Lower half of the lens | Near vision (reading, phone) |
 | **Peripheral blur zones** | Either side of the corridor (lower left and right) | Areas where sharp focus is optically difficult to achieve |
 
-When wearing progressive lenses, you're essentially switching between zones by **tilting your head up or down**: look up for distance, tilt down for near, and intermediate distances land in the middle of the corridor. Looking side to side should also pass through the center of the corridor as much as possible.
+When wearing progressive lenses, you switch between zones by **moving your eyes up and down**: for distance your gaze travels through the upper part of the lens, for near you bring it down, and intermediate distances fall in the middle of the corridor. To look at something to the side, turn your head toward it. When your head turns, the lens turns with it, so your gaze stays in the center of the corridor; glancing sideways with only your eyes easily slides into the blur zones on either side.
 
 ---
 
@@ -82,6 +82,6 @@ It mainly comes down to two things: whether your **frame's lens height** can acc
 
 ## In Short
 
-To sum it up: the "corridor" of a progressive multifocal lens is **the band running down the center of the lens that gradually transitions power from the distance zone to the near zone**; blur on either side is an unavoidable optical trade-off, and corridor length involves its own set of pros and cons. Once you understand the corridor, it also makes sense why progressive lenses require tilting your head up and down to switch between zones, and why they're so particular about fitting precision.
+To sum it up: the "corridor" of a progressive multifocal lens is **the band running down the center of the lens that gradually transitions power from the distance zone to the near zone**; blur on either side is an unavoidable optical trade-off, and corridor length involves its own set of pros and cons. Once you understand the corridor, it also makes sense why progressive lenses rely on moving your eyes up and down to switch between near and far, why you need to turn your head to look to the side, and why they're so particular about fitting precision.
 
 If you'd like a fuller picture of how progressive multifocal lenses are designed and used, take a look at the progressive lens guide put together by Beyond Visual Optometry (Xinzhuang and Banqiao locations).

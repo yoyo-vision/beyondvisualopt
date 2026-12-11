@@ -31,9 +31,41 @@ const NEAR_HW = 0.17;   // 近用區最寬處半寬
 const EDGE_RISE = 0.30; // 遠用區下緣往兩側弧形上揚的幅度
 const ROUND = 0.075;    // 盲區靠通道轉角的圓弧半徑
 
-const ZONE_NAMES = ['遠用區', '中距離通道', '近用區', '兩側模糊區'];
-const BAND_NAMES = ['遠處街景', '電腦螢幕', '手機與書'];
-const FONT = '"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif';
+// ── 中英文字串（英文頁在 #pv-root 加 data-pv-lang="en"；mount 時切換，場景與標籤都讀 T）──
+const STR = {
+  zh: {
+    zones: ['遠用區', '中距離通道', '近用區', '兩側模糊區'],
+    bands: ['遠處街景', '電腦螢幕', '手機與書'],
+    labels: ['遠用區', '中距離通道', '近用區', '兩側模糊區'],
+    eyeLevel: '平視',
+    font: '"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif',
+    road: '中正路 →', roadSub: 'Zhongzheng Rd.', bus: '公車站',
+    agenda: '本週排程',
+    agendaRows: ['週一 09:30 例行會議', '週二 14:00 回覆廠商報價', '週三 10:00 整理月報表', '週四 16:30 確認出貨'],
+    month: '12 月', note: ['記得回電', '下午三點'],
+    msgs: [['今晚七點見', false], ['好，我帶傘', true], ['記得帶鑰匙', false], ['收到', true]] as [string, boolean][],
+    para: '午後雲量增加，傍晚前後有短暫陣雨，出門記得帶傘。週末氣溫回升，早晚溫差大，',
+    list: '購物清單', items: ['牛奶 2 瓶', '雞蛋 1 盒', '吐司', '洗碗精'],
+    status: (b: string, z: string, c: boolean) => `示意｜視線：${b}｜穿過：${z}｜這一區畫面${c ? '清楚' : '模糊'}`,
+  },
+  en: {
+    zones: ['distance zone', 'intermediate corridor', 'near zone', 'side blur zone'],
+    bands: ['street', 'computer screen', 'phone & book'],
+    labels: ['Distance', 'Intermediate', 'Near', 'Blur zone'],
+    eyeLevel: 'Eye level',
+    font: '-apple-system,"Helvetica Neue",Arial,"PingFang TC",sans-serif',
+    road: 'Zhongzheng Rd. →', roadSub: '中正路', bus: 'BUS STOP',
+    agenda: 'This Week',
+    agendaRows: ['Mon 09:30 Meeting', 'Tue 14:00 Call supplier', 'Wed 10:00 Report', 'Thu 16:30 Shipping'],
+    month: 'DEC', note: ['Call back', 'at 3 PM'],
+    msgs: [['Dinner at 7?', false], ['Sounds good', true], ['Bring your keys', false], ['Got it', true]] as [string, boolean][],
+    para: 'Clouds build in the afternoon, with brief showers around dusk, so take an umbrella. Temperatures climb again over the weekend, with cool mornings and evenings. ',
+    list: 'Shopping list', items: ['Milk ×2', 'Eggs', 'Bread', 'Dish soap'],
+    status: (b: string, z: string, c: boolean) => `Demo | Looking at: ${b} | Through: ${z} | This area looks ${c ? 'clear' : 'blurry'}`,
+  },
+};
+let T = STR.zh;
+let FONT = T.font;
 
 const clamp = (x: number, lo: number, hi: number) => (x < lo ? lo : x > hi ? hi : x);
 const clamp01 = (x: number) => clamp(x, 0, 1);
@@ -247,10 +279,12 @@ function drawScene(x: CanvasRenderingContext2D, W: number, H: number, b1: number
   x.textAlign = 'center';
   x.textBaseline = 'middle';
   x.font = font(27, 700);
-  x.fillText('中正路 →', W * 0.5, sy + sh * 0.42);
+  const roadFit = Math.min(1, (sw - 16 * k) / x.measureText(T.road).width);
+  x.font = `700 ${Math.max(8, Math.round(27 * k * roadFit))}px ${FONT}`;
+  x.fillText(T.road, W * 0.5, sy + sh * 0.42);
   x.font = font(11.5, 500);
   x.fillStyle = 'rgba(255,255,255,0.9)';
-  x.fillText('Zhongzheng Rd.', W * 0.5, sy + sh * 0.76);
+  x.fillText(T.roadSub, W * 0.5, sy + sh * 0.76);
 
   // 公車站牌（左側）
   const px = W * 0.145, py = b1 * 0.21;
@@ -273,7 +307,9 @@ function drawScene(x: CanvasRenderingContext2D, W: number, H: number, b1: number
   x.stroke();
   x.fillStyle = '#ffffff';
   x.font = font(14.5, 700);
-  x.fillText('公車站', px, py + 12.5 * k);
+  const busTitleFit = Math.min(1, (bwSign - 8 * k) / x.measureText(T.bus).width);
+  x.font = `700 ${Math.max(7, Math.round(14.5 * k * busTitleFit))}px ${FONT}`;
+  x.fillText(T.bus, px, py + 12.5 * k);
   x.fillStyle = '#2c333a';
   x.font = font(10.5, 500);
   const busRows = ['07:30  08:10', '08:50  09:30', '10:10  10:50', '11:30  12:10'];
@@ -371,15 +407,10 @@ function drawScene(x: CanvasRenderingContext2D, W: number, H: number, b1: number
   x.textAlign = 'center';
   x.textBaseline = 'middle';
   x.font = font(12.5, 700);
-  x.fillText('本週排程', W * 0.5, my + pad + barH * 0.52);
+  x.fillText(T.agenda, W * 0.5, my + pad + barH * 0.52);
 
   // 螢幕文字置中（對齊窄通道中央）
-  const rows = [
-    '週一 09:30 例行會議',
-    '週二 14:00 回覆廠商報價',
-    '週三 10:00 整理月報表',
-    '週四 16:30 確認出貨',
-  ];
+  const rows = T.agendaRows;
   x.font = font(11.5, 500);
   const fit = Math.min(1, (iw - 14 * k) / x.measureText(rows[1]).width);
   const bodyTop = my + pad + barH + 3 * k;
@@ -410,7 +441,7 @@ function drawScene(x: CanvasRenderingContext2D, W: number, H: number, b1: number
   x.fillRect(calx, caly + calh * 0.18, calw, calh * 0.07);
   x.fillStyle = '#ffffff';
   x.font = font(10.5, 700);
-  x.fillText('12 月', calx + calw * 0.5, caly + calh * 0.13);
+  x.fillText(T.month, calx + calw * 0.5, caly + calh * 0.13);
   x.fillStyle = '#333840';
   x.font = font(8, 500);
   for (let d = 0; d < 21; d++) {
@@ -435,8 +466,10 @@ function drawScene(x: CanvasRenderingContext2D, W: number, H: number, b1: number
   x.fillRect(-nw * 0.5, -nh * 0.5, nw, 8 * k);
   x.fillStyle = '#473e2d';
   x.font = font(10.5, 600);
-  x.fillText('記得回電', 0, -nh * 0.08);
-  x.fillText('下午三點', 0, nh * 0.22);
+  const noteFit = Math.min(1, (nw - 8 * k) / Math.max(...T.note.map(t => x.measureText(t).width)));
+  x.font = `600 ${Math.max(7, Math.round(10.5 * k * noteFit))}px ${FONT}`;
+  x.fillText(T.note[0], 0, -nh * 0.08);
+  x.fillText(T.note[1], 0, nh * 0.22);
   x.restore();
 
   // ── 3. 近距離：木質桌面＋手機＋書＋購物清單（b2 ～ H）──
@@ -480,12 +513,7 @@ function drawScene(x: CanvasRenderingContext2D, W: number, H: number, b1: number
   x.font = font(12, 700);
   x.fillText('14:30', W * 0.5, phy + pp * 2 + 11 * k);
 
-  const msgs: [string, boolean][] = [
-    ['今晚七點見', false],
-    ['好，我帶傘', true],
-    ['記得帶鑰匙', false],
-    ['收到', true],
-  ];
+  const msgs = T.msgs;
   x.font = font(9.5, 500);
   msgs.forEach(([t, me], i) => {
     const by = phy + pp * 2 + 23 * k + i * 19.5 * k;
@@ -526,11 +554,27 @@ function drawScene(x: CanvasRenderingContext2D, W: number, H: number, b1: number
   x.fillStyle = '#3a3530';
   x.font = font(9.5, 500);
   x.textAlign = 'left';
-  const para = '午後雲量增加，傍晚前後有短暫陣雨，出門記得帶傘。週末氣溫回升，早晚溫差大，';
-  const perLine = Math.max(4, Math.floor((bkw - 16 * k) / (10 * k)));
-  for (let i = 0, y = bky + 13 * k; y < bky + bkh - 8 * k; i++, y += 14.5 * k) {
-    const s = (i * perLine) % para.length;
-    x.fillText((para + para).slice(s, s + perLine), bkx + 8 * k, y);
+  const para = T.para;
+  if (T === STR.en) {
+    // 英文：依單字斷行（不拆字），文字用完就從頭接續
+    const words = para.trim().split(' ');
+    const maxW = bkw - 16 * k;
+    let wi = 0;
+    for (let y = bky + 13 * k; y < bky + bkh - 8 * k; y += 14.5 * k) {
+      let line = words[wi % words.length];
+      wi++;
+      while (x.measureText(line + ' ' + words[wi % words.length]).width <= maxW) {
+        line += ' ' + words[wi % words.length];
+        wi++;
+      }
+      x.fillText(line, bkx + 8 * k, y);
+    }
+  } else {
+    const perLine = Math.max(4, Math.floor((bkw - 16 * k) / (10 * k)));
+    for (let i = 0, y = bky + 13 * k; y < bky + bkh - 8 * k; i++, y += 14.5 * k) {
+      const s = (i * perLine) % para.length;
+      x.fillText((para + para).slice(s, s + perLine), bkx + 8 * k, y);
+    }
   }
 
   // 購物清單便條紙（右側）
@@ -547,10 +591,10 @@ function drawScene(x: CanvasRenderingContext2D, W: number, H: number, b1: number
   x.fill();
   x.fillStyle = '#1a2f4e';
   x.font = font(10.5, 700);
-  x.fillText('購物清單', lx + 8 * k, ly + 17 * k);
+  x.fillText(T.list, lx + 8 * k, ly + 17 * k);
   x.fillStyle = '#333';
   x.font = font(9.5, 500);
-  ['牛奶 2 瓶', '雞蛋 1 盒', '吐司', '洗碗精'].forEach((t, i) => {
+  T.items.forEach((t, i) => {
     const iy = ly + 33 * k + i * 14.5 * k;
     if (iy < ly + lhh - 6 * k) x.fillText('□ ' + t, lx + 8 * k, iy);
   });
@@ -852,6 +896,9 @@ function shearGentle(src: HTMLCanvasElement, y0: number, k: number) {
 }
 
 export function mount(root: HTMLElement) {
+  // 語言：英文頁的 #pv-root 帶 data-pv-lang="en"
+  T = root.dataset.pvLang === 'en' ? STR.en : STR.zh;
+  FONT = T.font;
   const stage = root.querySelector<HTMLElement>('[data-pv-stage]')!;
   const canvas = root.querySelector<HTMLCanvasElement>('canvas')!;
   const statusEl = root.querySelector<HTMLElement>('[data-pv-status]');
@@ -973,7 +1020,7 @@ export function mount(root: HTMLElement) {
       x.fillText(t, px, py);
     };
 
-    label('遠用區', clamp(off.dx - 0.19, -0.30, 0.25), f - 0.08);
+    label(T.labels[0], clamp(off.dx - 0.19, -0.30, 0.25), f - 0.08);
 
     // 中距離通道標籤：靠通道外側以細線引出，pd 模式往左引出避免超出右緣
     const corrToLeft = off.dx > 0.05;
@@ -984,11 +1031,11 @@ export function mount(root: HTMLElement) {
     x.strokeStyle = 'rgba(245,232,196,0.85)';
     x.lineWidth = 1.2;
     x.beginPath(); x.moveTo(lx0, ly0); x.lineTo(lx1, ly1); x.stroke();
-    label('中距離通道', corrLabelU, corrV, corrToLeft ? 'right' : 'left');
+    label(T.labels[1], corrLabelU, corrV, corrToLeft ? 'right' : 'left');
 
     // 近用區標籤放在手機右側（置中會壓到手機畫面上的對話泡泡）
-    label('近用區', off.dx + 0.135, Math.min(0.92, f + T_NEAR + 0.22), 'left');
-    label('兩側模糊區', off.dx > 0.05 ? -0.25 : -0.30, Math.min(0.84, f + T_MID + 0.19));
+    label(T.labels[2], off.dx + 0.135, Math.min(0.92, f + T_NEAR + 0.22), 'left');
+    label(T.labels[3], off.dx > 0.05 ? -0.25 : -0.30, Math.min(0.84, f + T_MID + 0.19));
 
     // 眼睛平視高度參考線（固定於鏡框內瞳孔預設高度，方便對照低驗配偏移）
     const ey = FC * Lh;
@@ -999,9 +1046,9 @@ export function mount(root: HTMLElement) {
     x.textAlign = 'left';
     x.lineWidth = 3;
     x.strokeStyle = 'rgba(15,30,51,0.78)';
-    x.strokeText('平視', 17, ey);
+    x.strokeText(T.eyeLevel, 17, ey);
     x.fillStyle = '#ffffff';
-    x.fillText('平視', 17, ey);
+    x.fillText(T.eyeLevel, 17, ey);
     x.restore();
 
     overlays[m] = c;
@@ -1206,7 +1253,7 @@ export function mount(root: HTMLElement) {
     const band = bandAt(v);
     const clear = z !== 3 && z === band;
     // 法務：前綴「示意」、主詞鎖在「這一區畫面」，避免被讀成對訪客本人的檢測結果
-    const s = `示意｜視線：${BAND_NAMES[band]}｜穿過：${ZONE_NAMES[z]}｜這一區畫面${clear ? '清楚' : '模糊'}`;
+    const s = T.status(T.bands[band], T.zones[z], clear);
     if (s === lastStatus) return;
     lastStatus = s;
     statusEl.textContent = s;
