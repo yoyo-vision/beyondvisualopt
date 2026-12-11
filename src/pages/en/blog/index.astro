@@ -7,6 +7,15 @@ const posts = (await getCollection('blog-en')).sort(
   (a, b) => b.data.date.getTime() - a.data.date.getTime()
 );
 
+// 「Recommended Reads」：跟中文 /blog/「推薦先看」同一份分數，只列有英文對應文的（由 popular_posts.py 篩好）
+// 檔案不存在或空的 → 區塊不顯示，build 不壞
+const popularFile = Object.values(import.meta.glob('../../../data/popular-posts.json', { eager: true, import: 'default' }))[0] as any;
+const bySlug = new Map(posts.map(p => [p.slug, p]));
+const recommended = (Array.isArray(popularFile?.en) ? popularFile.en : [])
+  .map((p: any) => bySlug.get(p?.slug))
+  .filter(Boolean)
+  .slice(0, 6) as typeof posts;
+
 const formatDate = (d: Date) =>
   d.toLocaleDateString('en-US', { timeZone: 'Asia/Taipei', year: 'numeric', month: 'short', day: 'numeric' });
 ---
@@ -31,6 +40,24 @@ const formatDate = (d: Date) =>
   <!-- Article list -->
   <section class="px-6 md:px-16 py-16" style="background:#f7f3ec">
     <div class="max-w-5xl mx-auto">
+      {recommended.length > 0 && (
+        <div class="mb-14">
+          <h2 class="font-serif text-brand-ink mb-8" style="font-size:clamp(20px,3vw,30px);font-weight:300">Recommended Reads</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {recommended.map(post => (
+              <a href={`/en/blog/${post.slug}/`} class="bg-white rounded-2xl p-7 border border-brand-ink/5 hover:border-brand-gold transition-colors group flex flex-col">
+                <div class="flex items-center gap-3 mb-4">
+                  <span class="bg-brand-light text-brand-navy text-xs font-semibold px-3 py-1 rounded-full">{post.data.tag}</span>
+                  <span class="text-brand-ink-3 text-xs">{formatDate(post.data.date)}</span>
+                </div>
+                <h3 class="font-serif text-brand-navy mb-3 group-hover:text-brand-gold transition-colors" style="font-size:19px;font-weight:600;line-height:1.5">{post.data.title}</h3>
+                <p class="text-brand-ink-3 line-clamp-3" style="font-size:14px;line-height:1.7">{post.data.excerpt}</p>
+              </a>
+            ))}
+          </div>
+          <h2 class="font-serif text-brand-ink mt-16" style="font-size:clamp(20px,3vw,30px);font-weight:300">All Articles</h2>
+        </div>
+      )}
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
         {posts.map(post => (
           <a href={`/en/blog/${post.slug}/`} class="bg-white rounded-2xl p-7 border border-brand-ink/5 hover:border-brand-gold transition-colors group flex flex-col">
