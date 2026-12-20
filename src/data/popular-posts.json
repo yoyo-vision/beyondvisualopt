@@ -2,7 +2,7 @@
   "zh": [
     {
       "slug": "zeiss-lens-series-guide",
-      "score": 438
+      "score": 464
     },
     {
       "slug": "eye-exam-cost",
@@ -10,45 +10,45 @@
     },
     {
       "slug": "optometry-vs-ophthalmology",
-      "score": 260
+      "score": 276
     },
     {
       "slug": "zeiss-hoya-nikon-lens-guide",
-      "score": 240
+      "score": 237
     },
     {
       "slug": "glasses-repair",
-      "score": 184
+      "score": 212
     },
     {
-      "slug": "eye-exam-before-glasses",
+      "slug": "glasses-cost",
       "score": 160
     }
   ],
   "en": [
     {
       "slug": "optometry-vs-ophthalmology",
-      "score": 260
+      "score": 276
     },
     {
       "slug": "zeiss-hoya-nikon-lens-guide",
-      "score": 240
+      "score": 237
     },
     {
       "slug": "eye-exam-before-glasses",
-      "score": 160
+      "score": 144
     },
     {
       "slug": "lens-only-service",
-      "score": 138
+      "score": 130
     },
     {
       "slug": "glass-vs-resin-lens",
-      "score": 137
+      "score": 127
     },
     {
       "slug": "zeiss-individual-worth-it",
-      "score": 120
+      "score": 118
     }
   ]
 }
