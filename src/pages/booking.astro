@@ -30,6 +30,19 @@ import Layout from '../layouts/Layout.astro';
       </div>
 
       <div class="border border-brand-ink/10 bg-white shadow-sm text-center overflow-hidden">
+        <!-- 預約表單的 GA4 事件由本頁代送（2026-12-21）：表單在 iframe 裡送不進 GA4，改用 postMessage 通知本頁。
+             只收預約系統網域、只收這兩個事件；發送端在 vision-platform 的 src/app/booking/page.tsx，兩邊要一起改。
+             必須放在 iframe 之前，才接得到第一個事件 -->
+        <script is:inline>
+          window.addEventListener('message', function (e) {
+            if (e.origin !== 'https://vision-platform-five.vercel.app') return;
+            var d = e.data;
+            if (!d || d.type !== 'bv-booking-ga') return;
+            if (d.name !== 'booking_step_view' && d.name !== 'booking_completed') return;
+            try { if (localStorage.getItem('bv_internal') === '1') return; } catch (err) { /* 讀不到就照一般訪客算 */ }
+            gtag('event', d.name, d.params);
+          });
+        </script>
         <!-- 內嵌預約系統：iframe 內自帶捲動；高度給足讓月曆與時段一眼可見 -->
         <iframe
           src="https://vision-platform-five.vercel.app/booking?service=exam&embed=1"
