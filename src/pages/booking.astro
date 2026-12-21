@@ -41,6 +41,11 @@ import Layout from '../layouts/Layout.astro';
             if (d.name !== 'booking_step_view' && d.name !== 'booking_completed') return;
             try { if (localStorage.getItem('bv_internal') === '1') return; } catch (err) { /* 讀不到就照一般訪客算 */ }
             gtag('event', d.name, d.params);
+            // 回傳這次造訪的進站頁與來源網域（Layout.astro 存的），送出預約時一起記在那筆預約上
+            try {
+              var en = JSON.parse(sessionStorage.getItem('bv_entry') || 'null');
+              if (en && e.source) e.source.postMessage({ type: 'bv-lead', page: en.page, ref: en.ref, utm: en.utm }, e.origin);
+            } catch (err) { /* 讀不到就不傳，預約照常 */ }
           });
         </script>
         <!-- 內嵌預約系統：iframe 內自帶捲動；高度給足讓月曆與時段一眼可見 -->
@@ -51,7 +56,7 @@ import Layout from '../layouts/Layout.astro';
         ></iframe>
         <p class="text-brand-ink-3 py-4 border-t border-brand-ink/10" style="font-size:13px">
           預約成立後可隨時自助取消或改期・
-          <a href="https://vision-platform-five.vercel.app/booking" target="_blank" rel="noreferrer" class="underline underline-offset-2">用全螢幕開啟預約頁 ↗</a>
+          <a href="https://vision-platform-five.vercel.app/booking?utm_source=website" target="_blank" rel="noreferrer" class="underline underline-offset-2">用全螢幕開啟預約頁 ↗</a>
         </p>
         <!-- 線上表單只收台灣手機（vision-platform isValidTwMobile），海外旅客改導來台旅客頁的 IG 私訊 -->
         {/* 2026-11-23 site-audit：/guide/visiting-taiwan-glasses/ 尚未上線（等 WhatsApp 註冊），連結在正式站是 404，先註解；旅客頁上線時把下一行取消註解

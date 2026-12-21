@@ -209,6 +209,14 @@ const isBookingPage = Astro.url.pathname.startsWith('/booking') || Astro.url.pat
           localStorage.setItem(KEY,vid);
         }
         var q=new URLSearchParams(location.search);
+        /* 這次造訪的進站頁與來源網域（2026-12-21）：只留在這個分頁，關掉就沒了。
+           顧客在預約頁送出預約時才傳給預約表單（booking.astro），用來看哪一頁帶來預約。不含訪客碼 */
+        try{
+          if(!sessionStorage.getItem('bv_entry')){
+            var rh=null;try{rh=document.referrer?new URL(document.referrer).hostname:null;}catch(e){}
+            sessionStorage.setItem('bv_entry',JSON.stringify({page:location.pathname,ref:rh,utm:q.get('utm_source')}));
+          }
+        }catch(e){/* 擋儲存就不記 */}
         var url='https://vision-platform-five.vercel.app/api/t';
         function send(event,extra){
           var p={site:'official',path:location.pathname,vid:vid,event:event,
