@@ -117,21 +117,19 @@ const processPhases = [
     </div>
   </section>
 
-  <!-- 信任狀前置帶：資格・經銷・儀器・年資・評價，正面對打競品的認證/儀器權威牌（法務 🟡 已套改寫版：臨床級→專業、刪無據「三代信賴」） -->
+  <!-- 信任狀前置帶：資格・經銷・儀器・年資，正面對打競品的認證/儀器權威牌（法務 🟡 已套改寫版：臨床級→專業、刪無據「三代信賴」） -->
   <section class="px-6 md:px-16 py-10 border-b border-brand-ink/10" style="background:#f7f3ec">
     <div class="max-w-6xl mx-auto">
-      <div class="grid grid-cols-2 md:grid-cols-5 gap-x-6 gap-y-8 md:divide-x md:divide-brand-ink/10">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-8 md:divide-x md:divide-brand-ink/10">
         {[
           { t: '國考持證驗光師主理', s: '鄭家侑（YoYo）／驗師字第 003309 號' },
           { t: '蔡司 Zeiss 簽約經銷門市', s: '原廠簽約經銷，經銷憑證可查' },
           { t: '專業檢測儀器', s: '綜合驗光儀・TOPCON CA-800 角膜地形圖暨像差儀（新莊店）' },
           { t: '深耕在地 30 年', s: '板橋總店 1992 年創立，在地服務逾 30 年' },
-          // 靜態值僅為 JS 取不到資料時的 fallback，實查日 2026-07-28（新莊 5.0／226）；正常情況由 /api/google-reviews 即時覆寫
-          { t: 'Google 5.0・226 則評價', s: '新莊店真實顧客評分', id: 'trust-google-rating' },
         ].map((item, i) => (
           <div class={i === 0 ? 'md:pl-0 md:px-5' : 'md:px-5'}>
             <div class="w-6 border-t-2 border-brand-gold mb-3"></div>
-            <div id={item.id} class="font-serif text-brand-navy mb-1.5" style="font-size:16px;font-weight:600;line-height:1.4">{item.t}</div>
+            <div class="font-serif text-brand-navy mb-1.5" style="font-size:16px;font-weight:600;line-height:1.4">{item.t}</div>
             <div class="font-sans text-brand-ink-3" style="font-size:12.5px;line-height:1.6">{item.s}</div>
           </div>
         ))}
@@ -369,210 +367,7 @@ const processPhases = [
     </div>
   </section>
 
-  <!-- 客戶評價 -->
-  <section class="px-6 md:px-16 py-24" style="background:#f7f3ec">
-    <div class="max-w-6xl mx-auto">
-
-      <!-- 標題 + 評分總覽 -->
-      <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
-        <div>
-          <span class="font-sans text-brand-ink-3 tracking-widest uppercase block mb-4" style="font-size:12px;letter-spacing:0.22em">Google 真實評價</span>
-          <h2 class="font-serif text-brand-ink" style="font-size:clamp(28px,4vw,48px);font-weight:300">客人怎麼說，<br />比我們自己講更實在</h2>
-        </div>
-        <div class="flex gap-8">
-          <div id="rating-xinzhuang" class="text-center">
-            <div class="font-serif text-brand-ink" style="font-size:36px;font-weight:300;line-height:1">—</div>
-            <div class="flex justify-center gap-0.5 my-1" id="stars-xinzhuang"></div>
-            <div class="font-sans text-brand-ink-3" style="font-size:12px">新莊店</div>
-          </div>
-          <div id="rating-banqiao" class="text-center">
-            <div class="font-serif text-brand-ink" style="font-size:36px;font-weight:300;line-height:1">—</div>
-            <div class="flex justify-center gap-0.5 my-1" id="stars-banqiao"></div>
-            <div class="font-sans text-brand-ink-3" style="font-size:12px">板橋店</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- 評論卡片 -->
-      <div id="reviews-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <!-- 載入中佔位 -->
-        {[1,2,3].map(() => (
-          <div class="border-t border-brand-ink/15 pt-7 animate-pulse">
-            <div class="h-3 bg-brand-ink/8 rounded mb-4 w-24"></div>
-            <div class="space-y-2 mb-5">
-              <div class="h-3 bg-brand-ink/8 rounded w-full"></div>
-              <div class="h-3 bg-brand-ink/8 rounded w-4/5"></div>
-              <div class="h-3 bg-brand-ink/8 rounded w-3/5"></div>
-            </div>
-            <div class="h-3 bg-brand-ink/8 rounded w-20"></div>
-          </div>
-        ))}
-      </div>
-
-      <!-- 顧客實拍照牆 -->
-      <div id="photo-wall" class="mt-14 hidden">
-        <div class="flex items-center justify-between mb-4">
-          <span class="font-sans text-brand-ink-3" style="font-size:12px;letter-spacing:0.18em">顧客實拍・來自 Google Maps</span>
-        </div>
-        <div id="photo-grid" class="grid grid-cols-3 md:grid-cols-6 gap-2"></div>
-      </div>
-
-      <!-- Lightbox -->
-      <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center" style="background:rgba(0,0,0,0.85)" onclick="this.classList.add('hidden');this.classList.remove('flex')">
-        <img id="lightbox-img" src="" alt="" class="max-w-full max-h-full object-contain" style="max-height:90vh;max-width:90vw">
-      </div>
-
-      <!-- 按鈕 -->
-      <div class="flex flex-col sm:flex-row justify-center gap-4 mt-12">
-        <a href="https://share.google/rMxJYqYZH6fR4QwrS" target="_blank" rel="noopener noreferrer"
-          class="font-sans flex items-center justify-center gap-2 border border-brand-ink/25 text-brand-ink-2 px-6 py-3 hover:border-brand-ink transition-colors" style="font-size:14px">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
-          新莊店 Google 評論
-        </a>
-        <a href="https://share.google/lReL1vW8OEUXZBeVy" target="_blank" rel="noopener noreferrer"
-          class="font-sans flex items-center justify-center gap-2 border border-brand-ink/25 text-brand-ink-2 px-6 py-3 hover:border-brand-ink transition-colors" style="font-size:14px">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
-          板橋店 Google 評論
-        </a>
-      </div>
-
-    </div>
-  </section>
-
-  <script>
-    const GOOGLE_G = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>';
-
-    function stars(n) {
-      return Array(5).fill(0).map((_, i) =>
-        '<span style="color:' + (i < n ? '#c9a84c' : '#d1c9bc') + ';font-size:14px">★</span>'
-      ).join('');
-    }
-
-    // 評分資料只打一次：信任狀列（頁首，載入即更新）與評論區（捲到才載）共用同一份 Promise。
-    // 目的是讓頁面上所有評分數字都來自 Google 即時資料，不再寫死在原始碼裡飄掉。
-    var storeCache = {};
-    function getStore(store) {
-      if (!storeCache[store]) {
-        storeCache[store] = fetch('/api/google-reviews?store=' + store).then(function (r) { return r.json(); });
-      }
-      return storeCache[store];
-    }
-
-    // 頁首信任狀：以即時評分覆寫靜態 fallback（取不到就維持原本文字，不會空白）
-    getStore('xinzhuang').then(function (d) {
-      var el = document.getElementById('trust-google-rating');
-      if (el && d && d.rating && d.total) {
-        el.textContent = 'Google ' + d.rating.toFixed(1) + '・' + d.total + ' 則評價';
-      }
-    }).catch(function () { /* 取不到就沿用靜態 fallback */ });
-
-    // 合規過濾：命中醫療紅線字眼的評論一律不顯示（避免自動照登成本店療效宣稱，A 級紅線）
-    var REVIEW_BAD = ['治療', '治好', '恢復視力', '近視控制', '控制度數', '延緩近視', '角膜塑形', 'OK鏡', 'OK 鏡', '散瞳', '阿托品', '根治', '痊癒', '矯正近視'];
-    function reviewSafe(r) { return r && r.text && r.rating >= 4 && !REVIEW_BAD.some(function (w) { return r.text.indexOf(w) > -1; }); }
-
-    async function loadReviews() {
-      try {
-        const [rx, rb] = await Promise.all([
-          getStore('xinzhuang'),
-          getStore('banqiao'),
-        ]);
-
-        // 評分總覽
-        document.querySelector('#rating-xinzhuang div').textContent = rx.rating?.toFixed(1) || '—';
-        document.getElementById('stars-xinzhuang').innerHTML = stars(Math.round(rx.rating || 0));
-        document.querySelector('#rating-banqiao div').textContent = rb.rating?.toFixed(1) || '—';
-        document.getElementById('stars-banqiao').innerHTML = stars(Math.round(rb.rating || 0));
-
-        // 合併評論，新莊優先取 4 則，板橋取 2 則
-        const combined = [
-          ...(rx.reviews || []).filter(reviewSafe).slice(0, 4).map(r => ({ ...r, store: '新莊店' })),
-          ...(rb.reviews || []).filter(reviewSafe).slice(0, 2).map(r => ({ ...r, store: '板橋店' })),
-        ];
-
-        if (!combined.length) return;
-
-        document.getElementById('reviews-grid').innerHTML = combined.map(function(r) {
-          var shortText = r.text.length > 120 ? r.text.slice(0, 120) + '…' : r.text;
-          var initial = r.author ? r.author.charAt(0) : '?';
-          var avatarHtml = '<div class="w-8 h-8 rounded-full flex-shrink-0 flex items-center justify-center font-sans text-white" style="background:#2a3f5f;font-size:14px;font-weight:500">' + initial + '</div>';
-          var maskedName = r.author ? r.author.charAt(0) + (r.author.length > 1 ? '**' : '') : '匿名';
-          return '<div class="border-t border-brand-ink/15 pt-7">'
-            + '<div class="flex items-center gap-2 mb-3">'
-            + avatarHtml
-            + '<div>'
-            + '<div class="font-sans text-brand-ink" style="font-size:14px;font-weight:500">' + maskedName + '</div>'
-            + '<div class="font-sans text-brand-ink-3" style="font-size:11px">' + r.store + '・' + r.time + '</div>'
-            + '</div>'
-            + '<span class="ml-auto flex-shrink-0">' + GOOGLE_G + '</span>'
-            + '</div>'
-            + '<div class="flex gap-0.5 mb-3">' + stars(r.rating) + '</div>'
-            + '<p class="text-brand-ink-2" style="font-size:16px;line-height:1.8">「' + shortText + '」</p>'
-            + '</div>';
-        }).join('');
-
-        // Review 結構化資料（GEO）：用「頁面上實際顯示、已過合規過濾」的真實 Google 評論
-        // 注入 JSON-LD，供會執行 JS 的 AI 搜尋引擎讀取；不捏造、與畫面顯示內容一致、姓名同樣遮蔽
-        try {
-          var reviewGraph = combined.map(function (r) {
-            var storeId = r.store === '板橋店'
-              ? 'https://beyondvisualopt.com/#banqiao'
-              : 'https://beyondvisualopt.com/#xinzhuang';
-            var storeName = r.store === '板橋店'
-              ? '能見度眼鏡行-板橋店｜能見度視覺中心｜能見度驗光所'
-              : '能見度眼鏡行-新莊店｜能見度視覺中心｜比泱驗光所';
-            var maskedAuthor = r.author ? r.author.charAt(0) + (r.author.length > 1 ? '**' : '') : '匿名';
-            return {
-              '@type': 'Review',
-              'itemReviewed': { '@type': 'Optician', '@id': storeId, 'name': storeName },
-              'author': { '@type': 'Person', 'name': maskedAuthor },
-              'reviewRating': { '@type': 'Rating', 'ratingValue': String(r.rating), 'bestRating': '5', 'worstRating': '1' },
-              'reviewBody': r.text,
-              'publisher': { '@type': 'Organization', 'name': 'Google' }
-            };
-          });
-          if (reviewGraph.length) {
-            var reviewLd = document.createElement('script');
-            reviewLd.type = 'application/ld+json';
-            reviewLd.textContent = JSON.stringify({ '@context': 'https://schema.org', '@graph': reviewGraph });
-            document.head.appendChild(reviewLd);
-          }
-        } catch (e) { /* 結構化資料注入失敗不影響頁面 */ }
-
-        // 照片牆：合併兩店照片，最多 9 張
-        var allPhotos = [
-          ...(rx.photos || []).slice(0, 6),
-          ...(rb.photos || []).slice(0, 3),
-        ];
-
-        if (allPhotos.length) {
-          var grid = document.getElementById('photo-grid');
-          grid.innerHTML = allPhotos.map(function(name) {
-            var src = '/api/place-photo?name=' + encodeURIComponent(name);
-            return '<div class="cursor-pointer overflow-hidden" style="aspect-ratio:1" onclick="var lb=document.getElementById(\'lightbox\');document.getElementById(\'lightbox-img\').src=\'' + src + '\';lb.classList.remove(\'hidden\');lb.classList.add(\'flex\')">'
-              + '<img src="' + src + '" alt="能見度視覺中心顧客實拍" loading="lazy" width="300" height="300" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">'
-              + '</div>';
-          }).join('');
-          document.getElementById('photo-wall').classList.remove('hidden');
-        }
-      } catch(e) {
-        console.error('Google Reviews load error:', e);
-      }
-    }
-
-    // Defer reviews load until the section enters viewport
-    var reviewsSection = document.getElementById('reviews-grid');
-    if ('IntersectionObserver' in window && reviewsSection) {
-      var io = new IntersectionObserver(function(entries) {
-        if (entries[0].isIntersecting) {
-          io.disconnect();
-          loadReviews();
-        }
-      }, { rootMargin: '200px' });
-      io.observe(reviewsSection);
-    } else {
-      loadReviews();
-    }
-  </script>
+  <!-- 2026-12-25 移除顧客評價區（評分、評論卡片、實拍照片牆）：驗光人員法 §22Ⅰ 廣告內容正面表列不含評價，勿加回 -->
 
   <!-- FAQ -->
   <section class="px-6 md:px-16 py-24 border-t border-brand-ink/10" style="background:#eee8da">
