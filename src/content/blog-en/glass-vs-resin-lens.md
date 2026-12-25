@@ -207,8 +207,8 @@ So if you're on the fence about material, the most direct way to decide is exact
 
 Come by either Beyond Visual Optometry location — our optometry staff will review your prescription and frame, talk through what you actually look at every day, and explain which material genuinely fits you.
 
-- **Xinzhuang store (Biyang Optometry Clinic):** No. 419-1, Zhongzheng Road, Xinzhuang District, New Taipei City | +886-2-2206-6700
-- **Banqiao store (Beyond Visual Optometry Clinic):** +886-2-2253-1246
+- **Xinzhuang store (BiYang Optometry):** No. 419-1, Zhongzheng Road, Xinzhuang District, New Taipei City | +886-2-2206-6700
+- **Banqiao store (Neng Jian Du Optometry):** +886-2-2253-1246
 
 Full specs by refractive index and material are also on our [lens page](https://beyondvisualopt.com/en/lenses/).
 

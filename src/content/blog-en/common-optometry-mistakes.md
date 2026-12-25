@@ -1,118 +1,114 @@
 ---
 title: "5 Common Vision Exam Mistakes When Getting Glasses | A Firsthand Look from Optometrist YoYo in Xinzhuang"
 date: "2026-06-24"
+updated: 2026-12-25
 tag: "Optometry"
-excerpt: "\"Isn't a vision exam just picking which number looks clearer?\" That one sentence sums up the most common problem in Taiwan's eyewear market. From day-to-day clinical practice, Optometrist YoYo has pulled together the 5 most common vision exam mistakes—because plenty of people have bought several pairs of glasses without their real problem ever being solved."
+excerpt: "\"Isn't a vision exam just picking which number looks clearer?\" That's how many people picture it. Optometrist YoYo has put together 5 common vision exam mistakes we run into at our stores: skip one of these steps, and you can go through several pairs of glasses and still not feel right."
 seoTitle: "Common Vision Exam Mistakes When Getting Glasses | Why Your Glasses Still Feel Off | Beyond Visual Optometry, Xinzhuang & Banqiao"
-seoDescription: "Why do new glasses cause dizziness, why is your prescription never quite right, and why do progressive lenses never feel comfortable? Optometrist YoYo at Beyond Visual Optometry's Xinzhuang store breaks down the 5 most common vision exam mistakes and what a proper fitting process should look like."
+seoDescription: "Which skipped step makes new glasses feel wrong? Optometrist YoYo of Beyond Visual Optometry breaks down 5 common vision exam mistakes: binocular vision, relaxed focusing, vertex distance and fitting height, monocular PD and the pickup try-on, with what each step measures. Stores in Xinzhuang and Banqiao."
 keywords: "Optometrist YoYo, vision exam mistakes, glasses dizziness causes, inaccurate prescription, Xinzhuang optometrist, Banqiao glasses, Beyond Visual Optometry, binocular vision, uncomfortable glasses causes"
 ---
 
 ## "Isn't a vision exam just picking which number looks clearer?"
 
-That's how a lot of people picture a vision exam. Sit down, read the chart, choose whichever option looks sharper, wrap it up in ten minutes, and head home to order your glasses.
+For many people, the picture of an eye exam stops here: you sit down and read the chart, someone swaps lenses and asks "is one or two clearer?", you choose, and you go home to wait for your glasses.
 
-That kind of process isn't completely useless—but it leaves far too much out.
+That scene is part of an exam. It measures each eye's distance prescription. But your glasses have far more to cope with once you put them on: both eyes have to aim at the same letter, screen work has to be sustained through a whole afternoon, and the lenses have to sit in one particular spot on your face. When someone comes back with new glasses and says "the prescription should be right, but they just feel strange," asking further often shows that one of these steps wasn't measured.
 
-After years in optometry, Optometrist YoYo has seen countless "I got new glasses and they still don't feel right" cases—and many of them come down to a key step being skipped during the exam. Not on purpose, but because most people have no idea that step is even supposed to exist.
+## Mistake 1: Testing each eye alone, never both together
 
-Here are the 5 most common vision exam mistakes.
+The left eye is checked, then the right, and each one reads 1.0 (20/20). That only shows each eye is clear enough on its own. The trouble is that nobody goes through life with one eye covered.
 
----
+When both eyes work together, the brain has to merge the left and right pictures into one, and both lines of sight have to hold steady on the same point. Up close, the eyes also have to turn inward while pulling the focus nearer. If any one of these can't keep up, even an accurate prescription can leave you with a heavy head and tired eyes, and now and then letters that overlap. [Binocular vision](/en/blog/binocular-vision/) assessment measures this layer: whether your gaze stays steady with both eyes open, and whether you have enough strength to turn them inward. Optometry staff at both our stores do this assessment at every exam.
 
-## Mistake 1: No assessment of how the two eyes work together
+### Who especially needs a binocular vision assessment
 
-In a traditional vision exam, one eye is usually measured, then the other, and finally the two are checked together—"Is this clear?" That process measures the prescription for each eye on its own, but your eyes work as a pair.
+In these three situations, how the two eyes work together is the first thing to check besides the prescription:
 
-**Binocular vision** involves how well the two eyes coordinate, how synchronized their focusing is, and how stable the eye alignment is (whether there's a latent or exotropic deviation). Ignore these, and even if the prescription for each eye is correct on its own, the finished glasses can still leave you feeling that something is "off"—heaviness in the head, quick fatigue.
+- A headache or dizziness that hasn't gone away since getting new glasses
+- Eyes that ache after a short while on a screen, with occasional ghosted text
+- Progressive lenses that never find a comfortable position, however you wear them
 
-Binocular vision assessment matters especially in situations like these:
+If double images have appeared suddenly and recently, please see an ophthalmologist first instead of coming for glasses. If our assessment suggests a possible eye condition, we will likewise ask you to see an ophthalmologist first.
 
-- Persistent headaches or dizziness after getting new glasses
-- Sore eyes or double vision after long stretches of screen time
-- Trouble adapting to progressive multifocal lenses
+## Mistake 2: Testing while the eyes are still straining to focus
 
----
+### Why the prescription can come out too strong
 
-## Mistake 2: Doing the exam without relaxing accommodation first
+A ring of muscle inside your eye, the ciliary muscle, controls focus. It contracts to thicken the lens for near vision and relaxes for distance. If you walk in for an exam right after two hours on your phone, this muscle may not let go straight away, and it keeps quietly working even while you look at a distant chart.
 
-Your eye has a ciliary muscle that controls focus—it contracts to thicken the lens for near vision and relaxes for distance. In people who stare at a phone or computer for long hours, this muscle tends to stay tense, so even while reading a distance chart, accommodation isn't fully relaxed.
+Measure myopia in that state and it tends to come out too strong. For example, an eye that is really -3.50 D might be measured as -4.00 D. Glasses made to the stronger figure feel especially sharp at first, but your eyes then have to keep working to cancel the extra -0.50 D, and over time that tires you. So this step means letting the eyes relax first, then cross-checking objective measurements against your own subjective responses. For adults, sleeping well the night before and spending less time on the phone before leaving home gets the measurement closer to your real state.
 
-A prescription measured while accommodation is tensed up often comes out **too strong**. You think you're a -4.00 D myope, but your true prescription might only be -3.50 D or even less.
+### When a dilated refraction is needed: that's medical care, so see an ophthalmologist
 
-This is especially common in children and teenagers, and it's why, in certain cases, **an ophthalmologist may assess whether a cycloplegic (dilated) refraction is needed** — letting the ciliary muscle fully relax before measuring, so the result is closer to the true prescription. That assessment is a physician's scope of practice, and we refer you to an ophthalmologist when it's called for.
+Children have particularly strong focusing ability, and failing to relax is more common in them than in adults. Fully relaxing the ciliary muscle sometimes requires dilating drops. A dilated refraction is a medical act, assessed and performed by an ophthalmologist; optometry practices don't do it.
 
-For adults, getting enough sleep before the exam, avoiding long stretches of close-up work beforehand, and having the optometry staff choose the right combination of subjective and objective refraction techniques all help reduce this kind of error.
+Children's exams also follow a legal order. Under Article 12 of the Optometric Personnel Act and Article 6 of its Enforcement Rules, optometry staff may not perform refraction for children under 6. At ages 6 to 15, before the first refraction and glasses, a physician must confirm that the myopia is not pseudomyopia, and later refraction for those aged 15 and under is carried out under an ophthalmologist's guidance. Only from age 16 can someone go straight to an optometry practice for refraction.
 
----
+## Mistake 3: Not measuring how the frame actually sits on your face
 
-## Mistake 3: Not measuring the parameters of how the glasses actually sit on your face
+During the exam, the lenses sit in a phoropter, and their distance from your eyes and their tilt are fixed by the instrument. What you end up wearing is a frame you chose, and how high it rests on your nose and how close it sits to your eyes differ from face to face.
 
-The exam is done behind a phoropter, but what you ultimately wear is a frame—and the frame's distance and angle aren't necessarily identical to the instrument's.
+### Vertex distance
 
-Two parameters matter a great deal but are often skipped:
+Vertex distance is the small gap between the back of the lens and your cornea, usually set at about 12 mm during the exam. With your own frame, higher nose pads or a larger rim can stretch it to 16 mm. For -8.00 D myopia, moving the lens from 12 mm out to 16 mm means the eye receives about 0.20 D less, close to one adjustment step in an exam. The stronger the prescription, the bigger the difference the same few millimetres make, so people with high prescriptions need [vertex distance](/en/blog/vertex-distance/) taken into account all the more.
 
-**Vertex distance**
-The distance from the back surface of the lens to the apex of your cornea. A phoropter is usually 12–13 mm, but the frame you picked might sit at 8 mm or 16 mm on your face. For high myopia (above -6.00 D), that gap can throw off the actual correction enough to affect how clearly you see.
+### Fitting height
 
-**Fitting height**
-This is especially critical for progressive multifocal lenses. The near zone sits in the lower part of the lens, and the fitting height determines exactly where that zone lands. If it isn't measured precisely while you're wearing your chosen frame, the near zone ends up too high or too low—and you might spend a lifetime never finding a clear reading focus.
+A progressive lens is a continuously changing band of power from top to bottom, with distance at the top, near at the bottom and a narrow corridor in between. Fitting height decides where this band sits relative to your pupil. Measured too high, your straight-ahead gaze already falls into the corridor and distance isn't clear enough. Measured too low, you have to drop your eyes a long way, or even lift your chin, to find the clear zone for near. It has to be measured with you wearing your chosen frame, adjusted to where you normally wear it, and measured again if you change frames.
 
----
+## Mistake 4: Optical centres not aligned with your pupils
 
-## Mistake 4: The optical center isn't aligned with your pupil
+Each lens has an optical centre, and vision is cleanest when your line of sight passes through it. Move off it and the lens nudges the image sideways, which is called a prism effect. Prentice's rule in optics tells you how much: the offset in centimetres multiplied by the lens power. A -6.00 D lens that is 2 mm off adds about 1.2 prism dioptres. When the two eyes' images are pushed by different amounts, the brain has to work harder to bring them back into one, and eye fatigue or dizziness can come from here. Only an accurate [pupillary distance](/en/blog/pupillary-distance-pd/) puts the optical centres in front of your pupils.
 
-The optical center of each lens should line up precisely with your pupil. When your line of sight drifts off the optical center, a prism effect is introduced, causing a slight shift between the images the two eyes see. Your brain then has to work harder to fuse them, leading to eye strain, dizziness, or even headaches.
+### Monocular PD: measure left and right separately
 
-The right approach: measure the **pupillary distance (PD)** by taking the distance from each eye to the midline of the nose bridge separately (monocular PD), not just the total distance between the two eyes.
+Faces aren't that symmetrical. The distance from the midline of the nose to the left pupil and to the right pupil is often different. Measuring only the total distance and halving it assumes both sides are equal, so one lens ends up off-centre. The corridor in a progressive lens is already narrow, and if it sits off to one side, you can easily find one eye clear and the other blurred at near. That's why each side is measured separately.
 
-Some people have asymmetric left and right PDs, and estimating by simply dividing the total PD in half can introduce errors.
+## Mistake 5: No try-on at pickup
 
----
+Making the lenses and fitting them into the frame isn't the end of the job. For the measurements to apply to your face, the frame has to be adjusted back to the position it was in when measured, and that can only be done while you're wearing it. At pickup we check the fit, adjust the nose pads and temples, and explain what to expect while adapting.
 
-## Mistake 5: Walking out right after the exam, with no trial fitting to confirm
+Skip this step, notice something wrong at home, and it's hard to tell whether it's the prescription, the lens position or a normal part of adapting.
 
-The final step of the fitting process should be **trying the glasses on and confirming the visual quality in front of the optometry staff**—not "we'll mail the finished lenses to you, come back if there's a problem."
+### 4 things to confirm when picking up progressives
 
-This is especially true for progressive multifocal lenses. At pickup, you should confirm the following in front of the optometry staff:
+With your new progressives on, try these in the store:
 
-- Are the distance, intermediate, and near zones each clear?
-- Does the balance between the two eyes feel right?
-- Is the frame slipping down (which affects fitting height)?
-- Are your steps steady when you walk?
+- You can find a clear spot at all three distances: far, screen and phone
+- With both eyes open, neither side is clear while the other is blurred
+- The frame doesn't slide down after you lower and turn your head a few times
+- When you get up and walk a few steps, any floating feeling in the floor still lets you walk steadily
 
-If these checks are skipped and a problem shows up after you get home, it becomes very hard to tell whether it's a prescription issue, a lens-position issue, or a normal reaction during the adaptation period.
+## Our Xinzhuang and Banqiao Stores, and Booking
 
----
+A full eye exam takes about 45–60 minutes, so please set aside enough time ([why the exam takes this long](/en/blog/eye-exam-duration-difference/)).
 
-## These problems can actually be avoided
+You can book through our [online booking page](/en/booking/) or call us:
 
-All five of these mistakes share one root cause: there wasn't enough time for the exam.
+- Xinzhuang: Beyond Visual Optometry (BiYang Optometry), No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, +886-2-2206-6700
+- Banqiao: Beyond Visual Optical (Neng Jian Du Optometry), No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City, +886-2-2253-1246
 
-A ten-minute exam can't accomplish any of the complete assessments above. A full clinical vision exam takes 45–60 minutes—not because the process is needlessly elaborate, but because every step is there for a reason.
+## Even With All Five Steps, Day One May Not Feel Comfortable
 
-If your glasses have always felt "somehow just a bit off" in the past, it's very likely not that your eyes are unusually hard to fit—it's that one of the assessment steps wasn't done.
+On the first day in new glasses, the floor may look a bit slanted, door frames a bit curved, and distance almost too sharp. With a new prescription or lens design, the brain needs time to accept the new picture as normal. People wearing progressives for the first time, or whose astigmatism power or axis changed quite a lot, feel it the most. This adaptation period is real, and careful measuring can't skip it. It usually fades over 1–2 weeks; first-time progressive wearers take longer, most of them 2–4 weeks.
 
----
+So a strange feeling doesn't necessarily mean a step went wrong, and not every strange feeling should be put up with either. If the frame is loose or slipping, come back to have it adjusted; frame adjustments after pickup are not charged separately for glasses fitted with us. If after two weeks you still can't find a clear spot at some distance, come back so we can re-measure the lens position and parameters ([adapting to progressive lenses](/en/blog/progressive-lens-adaptation/)). If a headache gets worse day by day, your vision suddenly drops, or your eyes are red and painful, see a doctor first; changing glasses won't solve that. And if your vision can't be corrected to normal during an exam, our optometry staff will refer you to an ophthalmologist under Article 12, Paragraph 3 of the Optometric Personnel Act.
 
 ## FAQ
 
 **Q: Where in Xinzhuang can I get a complete binocular vision assessment?**
 
-At Beyond Visual Optometry (No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City), a binocular vision assessment is part of every exam. Call +886-2-2206-6700 to book.
+At Beyond Visual Optometry (BiYang Optometry), No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, the optometry staff assess binocular vision at every exam, and so does our Banqiao store. A full eye exam takes about 45–60 minutes.
 
-**Q: My glasses from Banqiao keep making me dizzy—what should I do?**
+**Q: My glasses from Banqiao keep making me dizzy. What should I do?**
 
-We recommend coming into the Beyond Visual Optometry Banqiao store (No. 28, Ln. 47, Sec. 2, Shuangshi Rd.) for a complete re-assessment to pin down whether the dizziness comes from a prescription error, an off-center optical center, a frame-position issue, or a binocular vision coordination problem. Call +886-2-2253-1246 to book.
+First work out whether the dizziness only happens while you're wearing this pair. If it came on suddenly, is getting worse, or comes with poorer vision or a stronger headache, please see a doctor first. If you're only dizzy with the glasses on and fine once they're off, bring them to Beyond Visual Optical (Neng Jian Du Optometry), No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., for a full reassessment that checks, item by item, whether the problem lies in the prescription, the optical centres, the frame position or the coordination of your two eyes.
 
-**Q: My prescription has never been quite right over the years—is that normal?**
+**Q: My prescription has never been quite right over the years. Is that normal?**
 
-Not necessarily. If every new pair of glasses takes a long time to get used to, or always feels a little off, we recommend a complete assessment rather than just another refraction. The problem may not be the prescription itself, but one of the other parameters that got skipped.
+Not necessarily. If every new pair takes a long time to get used to, or something always feels off, the problem may not be the prescription itself. Vertex distance, optical centres, fitting height and binocular vision: if any one of these wasn't measured, even a carefully copied prescription can feel wrong. In that case we suggest one full exam, bringing the glasses you wear now, so our optometry staff can compare and find which item differs, instead of only testing the prescription again.
 
 ---
 
-A ten-minute eye exam isn't cutting corners. It simply answers a very narrow question: can you read the chart?
-
-The trouble is that what your eyes do all day is far more complicated than reading a chart. How the two eyes work together, how long you can hold near focus, where the lens actually sits on your face — none of that fits in those ten minutes. Which is why "the prescription is right but they feel wrong" is such a common sentence. What was measured and what wasn't are simply two different lists.
-
-If every new pair takes you weeks to settle into, that isn't sensitivity. Something wasn't measured. Xinzhuang +886-2-2206-6700, Banqiao +886-2-2253-1246.
+Of course "is one or two clearer?" has to be asked; that's where the prescription comes from. But the person wearing the glasses uses two eyes, through a frame resting on the nose, looking back and forth at different distances all day. The prescription is measured behind an instrument, while the glasses are lived in on your face, and none of the steps in between can be skipped.

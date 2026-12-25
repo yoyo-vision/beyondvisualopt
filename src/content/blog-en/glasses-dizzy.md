@@ -106,8 +106,8 @@ If this applies to you, mention the difference between your eyes up front when y
 
 Wherever your glasses were made, it's best to bring both the old and new pairs. That way the prescription, optical centers, and frame position can all be measured and compared side by side:
 
-- Xinzhuang store: Beyond Visual Optometry × BiYang Optometry Clinic, No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, 02-2206-6700
-- Banqiao store: Beyond Visual Optometry × Neng Jian Du Optometry Clinic, No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City, 02-2253-1246
+- Xinzhuang store: Beyond Visual Optometry × BiYang Optometry, No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, 02-2206-6700
+- Banqiao store: Beyond Visual Optometry × Neng Jian Du Optometry, No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City, 02-2253-1246
 
 For a new eye exam, allow 110 minutes for your appointment. You can book a time in advance on our [booking page](/en/booking/).
 
@@ -137,7 +137,7 @@ A new frame has a different size and lens angle. Even with the same prescription
 
 **Q: Where in Xinzhuang or Banqiao can I have dizziness from my glasses assessed?**
 
-At both Beyond Visual Optometry's Xinzhuang store (BiYang Optometry Clinic, No. 419-1, Zhongzheng Rd., Xinzhuang Dist.) and Banqiao store (Neng Jian Du Optometry Clinic, No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist.). Our licensed optometry staff will re-measure the prescription, the optical centers, and the frame position. Glasses made somewhere else are welcome too.
+At both Beyond Visual Optometry's Xinzhuang store (BiYang Optometry, No. 419-1, Zhongzheng Rd., Xinzhuang Dist.) and Banqiao store (Neng Jian Du Optometry, No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist.). Our licensed optometry staff will re-measure the prescription, the optical centers, and the frame position. Glasses made somewhere else are welcome too.
 
 ---
 

@@ -82,8 +82,8 @@ Both stores fit contact lenses. For soft daily, two-week, and monthly lenses, we
 
 At the Xinzhuang store, every customer's cornea is photographed with the TOPCON CA-800 corneal topographer and aberrometer, and when contact lenses are on the table, corneal shape is the first thing we look at. The Banqiao store has a slit lamp. The eye exam itself takes 45–60 minutes; for a first contact lens fitting, allow a 60 minute appointment for the trial and practice. Checks of the eye surface and tear film are done by ophthalmologists, and our stores don't perform them.
 
-- Beyond Visual Optometry (BiYang Optometry Clinic), Xinzhuang store: No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, near MRT Xinzhuang Station, +886-2-2206-6700, led by Optometrist YoYo
-- Beyond Visual Optical (Beyond Visual Optometry Clinic), Banqiao store: No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City, near MRT Jiangzicui Station, +886-2-2253-1246
+- Beyond Visual Optometry (BiYang Optometry), Xinzhuang store: No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, near MRT Xinzhuang Station, +886-2-2206-6700, led by Optometrist YoYo
+- Beyond Visual Optical (Neng Jian Du Optometry), Banqiao store: No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City, near MRT Jiangzicui Station, +886-2-2253-1246
 
 Bring your current contact lens box or prescription along with your glasses. Adults can [book a vision consultation](/en/booking/) at either store.
 

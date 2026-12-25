@@ -57,7 +57,7 @@ We have extensive repair and adjustment experience with these frames at Beyond V
 
 ## Store Information (Both Xinzhuang and Banqiao Can Help)
 
-- **Xinzhuang store | Beyond Visual Optometry × Biyang Optometry:** No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City (about an 8-minute walk from Xinzhuang MRT Station) | +886-2-2206-6700
+- **Xinzhuang store | Beyond Visual Optometry × BiYang Optometry:** No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City (about an 8-minute walk from Xinzhuang MRT Station) | +886-2-2206-6700
 - **Banqiao store | Beyond Visual Optometry:** No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City (about a 5-minute walk from Jiangzicui MRT Station) | +886-2-2253-1246
 
 ---

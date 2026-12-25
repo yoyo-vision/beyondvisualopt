@@ -139,7 +139,7 @@ Understanding the numbers helps you make an initial judgment, but matching them 
 
 Bring in the glasses you're currently wearing, and our licensed optometry staff will measure your face width, pupillary distance, and fit in person to confirm whether your size and optical center are correct. It doesn't matter where your glasses were made.
 
-- **Xinzhuang store (Biyang Optometry):** +886-2-2206-6700
+- **Xinzhuang store (BiYang Optometry):** +886-2-2206-6700
 - **Banqiao store:** +886-2-2253-1246
 
 You'll feel the difference a properly sized pair of glasses makes the moment you put them on.

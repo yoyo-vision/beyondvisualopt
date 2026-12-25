@@ -79,7 +79,7 @@ What these steps do is subtract the part that comes from the eye straining. Once
 
 Schoolchildren's prescriptions change quickly, so measuring every 3–6 months is recommended; for adults, once a year. If in between you notice blurry vision, unusually tired eyes, or frequent headaches, don't wait for the scheduled time. Come straight back to be re-measured.
 
-If you'd like your child's prescription recorded regularly, our Xinzhuang store (Biyang Optometry Clinic) performs refraction for children aged 6 and up every 3 to 6 months and keeps it on record. The [Xinzhuang children's myopia tracking](/en/blog/children-myopia-tracking-xinzhuang/) page describes what's actually measured at each return visit. The first refraction and glasses require an ophthalmologist to first confirm the myopia is not pseudomyopia, and refraction for those aged 15 and under is carried out under an ophthalmologist's guidance.
+If you'd like your child's prescription recorded regularly, our Xinzhuang store (BiYang Optometry) performs refraction for children aged 6 and up every 3 to 6 months and keeps it on record. The [Xinzhuang children's myopia tracking](/en/blog/children-myopia-tracking-xinzhuang/) page describes what's actually measured at each return visit. The first refraction and glasses require an ophthalmologist to first confirm the myopia is not pseudomyopia, and refraction for those aged 15 and under is carried out under an ophthalmologist's guidance.
 
 No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City | +886-2-2206-6700 | LINE OA: https://lin.ee/SoWj9Ft
 
@@ -97,7 +97,7 @@ Glasses don't push the prescription up, but where the prescription goes next isn
 
 It can, though for most people the change is much more gradual than during their school years. Office workers who do long hours of near work may still see small shifts in their prescription now and then; other people go years without any change. Rather than guess, get re-checked once a year. Measure it and you'll know.
 
-**Q: My child's prescription is increasing quickly. Should we see an ophthalmologist or an optometry clinic?**
+**Q: My child's prescription is increasing quickly. Should we see an ophthalmologist or an optometry practice?**
 
 Both, for different questions. Why the prescription is changing quickly, and whether medical intervention is needed, is for an ophthalmologist to judge; medication (such as low-dose atropine) is prescribed by a physician, so please see an ophthalmologist for an evaluation. What optometry staff do is regular refraction (for those aged 15 and under, under an ophthalmologist's guidance), recording each prescription. When you see the ophthalmologist, these records can be issued for you to take along. For which to see first at what age, the route laid out by age is in [Ophthalmologist first, or glasses first?](/en/blog/child-vision-check-where/).
 

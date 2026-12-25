@@ -2,9 +2,9 @@
 title: "Where to Get a Vision Exam and Glasses in Xinzhuang, New Taipei: A Guide for English Speakers"
 date: 2026-06-25
 tag: "Local Guide"
-excerpt: "Getting glasses in Xinzhuang? Start by being clear about which distance this pair is mainly for. A university student reading projected slides, an office worker on screens all day who commutes by scooter, and someone around 40 who's started holding their phone further away each need different things measured and a different lens direction. Beyond Visual Optometry's Xinzhuang store (BiYang Optometry Clinic) explains what gets measured when you get a pair of glasses, and which needs should go to an ophthalmologist first."
-seoDescription: "Getting glasses in Xinzhuang as a student, an office worker or someone around 40? Start with which distance the glasses are mainly for. Beyond Visual Optometry (BiYang Optometry Clinic), No. 419-1, Zhongzheng Rd., Xinzhuang: exams take about 45–60 minutes with a binocular vision assessment every time; monocular PD measured for each eye, fitting height measured in the frame you choose, and vertex distance measured too."
-keywords: "Xinzhuang glasses,glasses in Xinzhuang,Xinzhuang optical shop,Xinzhuang optometry clinic,Fu Jen University glasses,New Taipei glasses,monocular PD,fitting height"
+excerpt: "Getting glasses in Xinzhuang? Start by being clear about which distance this pair is mainly for. A university student reading projected slides, an office worker on screens all day who commutes by scooter, and someone around 40 who's started holding their phone further away each need different things measured and a different lens direction. Beyond Visual Optometry's Xinzhuang store (BiYang Optometry) explains what gets measured when you get a pair of glasses, and which needs should go to an ophthalmologist first."
+seoDescription: "Getting glasses in Xinzhuang as a student, an office worker or someone around 40? Start with which distance the glasses are mainly for. Beyond Visual Optometry (BiYang Optometry), No. 419-1, Zhongzheng Rd., Xinzhuang: exams take about 45–60 minutes with a binocular vision assessment every time; monocular PD measured for each eye, fitting height measured in the frame you choose, and vertex distance measured too."
+keywords: "Xinzhuang glasses,glasses in Xinzhuang,Xinzhuang optical shop,Xinzhuang optometry practice,Fu Jen University glasses,New Taipei glasses,monocular PD,fitting height"
 image: ""
 youtube: ""
 instagram: ""
@@ -60,7 +60,7 @@ Vertex distance is the distance from the back surface of the lens to your eye; p
 
 ## Xinzhuang Store Details and Booking (No. 419-1, Zhongzheng Rd., Near Xinzhuang MRT)
 
-Our Xinzhuang store is Beyond Visual Optometry × BiYang Optometry Clinic, at No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, about an 8-minute walk from Xinzhuang MRT Station (Orange Line). Phone: 02-2206-6700. Hours: Mon–Sat 11:00–21:00, Sun 12:00–21:00.
+Our Xinzhuang store is Beyond Visual Optometry × BiYang Optometry, at No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, about an 8-minute walk from Xinzhuang MRT Station (Orange Line). Phone: 02-2206-6700. Hours: Mon–Sat 11:00–21:00, Sun 12:00–21:00.
 
 The Xinzhuang store is led by Optometrist YoYo (License No. 003309); eye exams are performed by licensed optometry staff. YoYo can explain the basics in simple English when on duty, so let us know you'd prefer English when you book; the exam itself is carried out in Chinese. For glasses fitted with us, frame adjustments after pickup are not charged separately. Parking and bus information is on our [Xinzhuang store page](/en/xinzhuang/).
 

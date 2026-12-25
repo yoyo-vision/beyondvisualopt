@@ -9,11 +9,11 @@ youtube: ""
 instagram: ""
 ---
 
-## Dizziness from Progressives Is Usually a Fitting Problem — Not Your Problem
+## Dizzy in Progressives? Check the Fitting Parameters First
 
 Many people get progressive lenses and then experience dizziness, unsteadiness while walking, or the feeling that the floor is tilting — only to be told, "That's just the normal adaptation period. Push through it."
 
-Sometimes that's true. Your brain genuinely needs time to learn the new habit of "look down = switch to near focus." **But a significant share of dizziness cases are caused by incorrect fitting parameters — and no amount of "pushing through" will fix those.**
+Sometimes that's true. Your brain genuinely needs time to learn the new habit of "look down = switch to near focus." **But some dizziness comes from the fitting parameters, and that kind won't go away with waiting.**
 
 You need to be able to tell these two situations apart. Otherwise you're not just wasting money; you may be putting your eyes under long-term visual strain.
 
@@ -44,7 +44,7 @@ With a single-vision lens, a ±0.25D error is barely noticeable. But in the **ne
 
 **1. Rushed exams that don't fully relax accommodation**
 
-A quick refraction (under 10 minutes) rarely confirms that your accommodation is fully relaxed. This is especially true for people aged 40–55 in the early stages of presbyopia — the eyes may be "pretending presbyopia hasn't started," which inflates the measured myopia and understates the needed reading addition.
+When an exam is too short, it is harder to confirm that your accommodation is fully relaxed. This is especially true for people aged 40–55 in the early stages of presbyopia — the eyes may be "pretending presbyopia hasn't started," which inflates the measured myopia and understates the needed reading addition.
 
 **2. Reusing old auto-refractor readings**
 
@@ -54,7 +54,7 @@ Auto-refractor results are objective starting values. They need to be confirmed 
 
 The addition power is designed around **your habitual near working distance**. If you normally read at 40cm but your lenses were calculated for the standard 33cm, the near zone simply won't match how you actually use your eyes.
 
-> **What to do:** Book a full vision exam (at least 45 minutes) that includes subjective confirmation (red-green test), binocular balance testing, and a check of your actual near working distance. Don't settle for a "quick 10-minute recheck."
+> **What to do:** Book a full vision exam (at least 45 minutes) that includes subjective confirmation (red-green test), binocular balance testing, and a check of your actual near working distance.
 
 ---
 

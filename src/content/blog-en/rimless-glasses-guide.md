@@ -113,5 +113,5 @@ Whether a pair of glasses feels good to wear was never about "which frame struct
 
 If you're torn between rimless, semi-rimless, and full-rim, feel free to bring your current glasses or prescription in, and we'll help you find the pair that's truly right for you based on your prescription, visual habits, and style—not the most expensive option, just the most suitable one.
 
-- **Xinzhuang store (Beyond Visual Optometry × Biyang Optometry Practice):** +886-2-2206-6700
+- **Xinzhuang store (Beyond Visual Optometry × BiYang Optometry):** +886-2-2206-6700
 - **Banqiao store (Beyond Visual Optometry):** +886-2-2253-1246

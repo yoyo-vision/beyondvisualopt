@@ -18,7 +18,7 @@ const schema = {
   "@type": "CollectionPage",
   "@id": canonicalUrl,
   "url": canonicalUrl,
-  "name": "Eyewear Portfolio | Beyond Visual Optometry × BiYang Optometry Clinic",
+  "name": "Eyewear Portfolio | Beyond Visual Optometry × BiYang Optometry",
   "description": "Beyond Visual Optometry's eyewear portfolio: frame photography and fitting records from our Xinzhuang & Banqiao stores.",
   "inLanguage": "en",
   "isPartOf": { "@id": `${SITE}/#website` },
@@ -31,10 +31,10 @@ const schema = {
       "contentUrl": `${SITE}${item.data.image}`,
       "name": [item.data.brand, item.data.model].filter(Boolean).join(' ') || item.data.caption,
       "caption": item.data.caption,
-      "creditText": "Beyond Visual Optometry × BiYang Optometry Clinic",
+      "creditText": "Beyond Visual Optometry × BiYang Optometry",
       // creator 需帶 @type，否則 Google 圖片授權驗證判「物件類型無效」（頁面上讀不到 #person 的型別）
       "creator": { "@type": "Organization", "@id": `${SITE}/#organization`, "name": "Beyond Visual Optometry", "url": `${SITE}/en/` },
-      "copyrightNotice": "© Beyond Visual Optometry × BiYang Optometry Clinic",
+      "copyrightNotice": "© Beyond Visual Optometry × BiYang Optometry",
       "license": `${SITE}/en/about/#image-rights`,
       "acquireLicensePage": `${SITE}/en/about/#image-rights`
     }))

@@ -2,8 +2,8 @@
 title: "Optometrist vs Ophthalmologist in Taiwan: Which One Do You Actually Need?"
 date: 2026-06-24
 tag: "Eye Care"
-excerpt: "An ophthalmology visit is covered by National Health Insurance; a refraction and glasses at an optometry clinic are paid out of pocket. What each side may do is drawn by a line in Taiwan's Optometric Personnel Act. And if you take an ophthalmologist's prescription to get glasses made, there are still a few numbers that can't be measured until a frame is on your face."
-seoDescription: "What's the difference between an ophthalmologist and an optometry clinic in Taiwan? Ophthalmologists diagnose, prescribe medication, dilate pupils and operate; optometry staff perform refraction and dispensing under Article 12 of the Optometric Personnel Act — no refraction for children under 6, under an ophthalmologist's guidance for those 15 and under, and a referral when vision can't be corrected. Plus NHI vs out-of-pocket, and what still needs measuring with an ophthalmologist's prescription. Beyond Visual Optometry, Xinzhuang and Banqiao."
+excerpt: "An ophthalmology visit is covered by National Health Insurance; a refraction and glasses at an optometry practice are paid out of pocket. What each side may do is drawn by a line in Taiwan's Optometric Personnel Act. And if you take an ophthalmologist's prescription to get glasses made, there are still a few numbers that can't be measured until a frame is on your face."
+seoDescription: "What's the difference between an ophthalmologist and an optometry practice in Taiwan? Ophthalmologists diagnose, prescribe medication, dilate pupils and operate; optometry staff perform refraction and dispensing under Article 12 of the Optometric Personnel Act — no refraction for children under 6, under an ophthalmologist's guidance for those 15 and under, and a referral when vision can't be corrected. Plus NHI vs out-of-pocket, and what still needs measuring with an ophthalmologist's prescription. Beyond Visual Optometry, Xinzhuang and Banqiao."
 image: ""
 youtube: ""
 instagram: ""
@@ -11,7 +11,7 @@ instagram: ""
 
 ## Ophthalmologist or Optical Shop for an Eye Exam? Start With What You Need Solved
 
-If something is wrong with your eyes, see an ophthalmologist first: redness, pain, vision that suddenly goes unclear, a jump in floaters, or headaches with no obvious cause all count. If your prescription has simply changed and you want a new pair of glasses, you're over 15 and your eyes feel fine, an optical shop with an optometry clinic is enough. Children 15 and under need to go through an ophthalmologist first; for children under 6, optometry staff may not perform refraction by law.
+If something is wrong with your eyes, see an ophthalmologist first: redness, pain, vision that suddenly goes unclear, a jump in floaters, or headaches with no obvious cause all count. If your prescription has simply changed and you want a new pair of glasses, you're 16 or older and your eyes feel fine, an optical shop with an optometry practice is enough. Children 15 and under need to go through an ophthalmologist first; for children under 6, optometry staff may not perform refraction by law.
 
 Ophthalmologists handle diagnosis, treatment, medication and dilation. Optometry staff perform refraction and dispensing under Article 12 of Taiwan's Optometric Personnel Act, and when they find vision that can't be corrected to normal, the law requires them to refer you to a medical institution.
 
@@ -25,7 +25,7 @@ Underneath, those two questions are the same question. Who may diagnose, who may
 
 Here are the two side by side:
 
-| | Ophthalmology clinic | Optometry clinic |
+| | Ophthalmology clinic | Optometry practice |
 |---|---|---|
 | Who | Ophthalmologist (physician's license) | Optometry staff (optometrist or optometric technician license) |
 | Core task | Diagnosing and treating eye disease | Measuring refractive status and dispensing glasses |
@@ -33,7 +33,7 @@ Here are the two side by side:
 | Age | Patients of any age | No refraction for children under 6; under an ophthalmologist's guidance for those 15 and under |
 | NHI | Outpatient visits covered by NHI | Out of pocket, not covered by NHI |
 
-The table is split by place to keep it readable, but people and places aren't actually tied together. Article 9 of the Optometric Personnel Act lists where optometry staff can practice — medical institutions, optometry clinics and optical companies (shops) — so an ophthalmology clinic can have optometry staff too. The reverse isn't true: nobody at an optometry clinic can treat you for an illness.
+The table is split by place to keep it readable, but people and places aren't actually tied together. Article 9 of the Optometric Personnel Act lists where optometry staff can practice — medical institutions, optometry practices and optical companies (shops) — so an ophthalmology clinic can have optometry staff too. The reverse isn't true: nobody at an optometry practice can treat you for an illness.
 
 ### Ophthalmologists: Diagnosis, Treatment, Medication, Dilation
 
@@ -45,9 +45,9 @@ Article 12 lists what optometry staff may do, item by item. For optometrists, th
 
 What's left once the exam is done? Article 13 requires optometry staff to make a record every time they practice, sign it and date it, and to provide a refraction result report when the person asks for one. The legal term is literally "refraction result report," not "prescription." At Beyond Visual, exam records are kept by the store, and we can issue the report when you need it.
 
-### NHI: Covered at the Ophthalmologist, Out of Pocket at an Optometry Clinic
+### NHI: Covered at the Ophthalmologist, Out of Pocket at an Optometry Practice
 
-Ophthalmology outpatient visits are covered by NHI; refraction and glasses at an optometry clinic are paid out of pocket and not covered by NHI. As for what it costs, Article 19 requires optometry clinics to display their practice license and fee schedule somewhere clearly visible, so you'll find them as you walk in. At both Beyond Visual stores, a full eye exam is charged as a separate fee, and the amount is on that posted schedule; if you want to ask before you set out, you can also ask by phone. If you come back for glasses within six months of the exam, the exam fee is included in the cost of your glasses; the separate fee only applies if you have the exam without getting glasses. To book an exam, [online booking](/en/booking/) covers both stores.
+Ophthalmology outpatient visits are covered by NHI; refraction and glasses at an optometry practice are paid out of pocket and not covered by NHI. As for what it costs, Article 19 requires optometry practices to display their practice license and fee schedule somewhere clearly visible, so you'll find them as you walk in. At both Beyond Visual stores, a full eye exam is charged as a separate fee, and the amount is on that posted schedule; if you want to ask before you set out, you can also ask by phone. If you come back for glasses within six months of the exam, the exam fee is included in the cost of your glasses; the separate fee only applies if you have the exam without getting glasses. To book an exam, [online booking](/en/booking/) covers both stores.
 
 ## What Optometry Staff May Not Do by Law
 
@@ -79,10 +79,10 @@ Fitting height, vertex distance and pantoscopic tilt can only be measured once y
 
 ## Our Xinzhuang and Banqiao Stores, and How to Book
 
-If you have a prescription from an ophthalmologist, bring it along with the glasses you wear now. A full clinical eye exam takes about 45–60 minutes, and at both stores every exam includes a binocular vision assessment, to check whether your two eyes coordinate when they work together. [Book online](/en/booking/) or call the store:
+If you have a prescription from an ophthalmologist, bring it along with the glasses you wear now. A full eye exam takes about 45–60 minutes, and at both stores every exam includes a binocular vision assessment, to check whether your two eyes coordinate when they work together. [Book online](/en/booking/) or call the store:
 
-- Xinzhuang: Beyond Visual Optometry × BiYang Optometry Clinic, No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, 02-2206-6700
-- Banqiao: Beyond Visual Optometry × Neng Jian Du Optometry Clinic, No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City, 02-2253-1246
+- Xinzhuang: Beyond Visual Optometry × BiYang Optometry, No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, 02-2206-6700
+- Banqiao: Beyond Visual Optometry × Neng Jian Du Optometry, No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City, 02-2253-1246
 
 ## When Vision Can't Be Corrected: What Optometry Staff Do
 
@@ -92,25 +92,25 @@ At that moment there's very little optometry staff can do, and that is exactly w
 
 ## FAQ
 
-**Q: Do I need to see an ophthalmologist before going to an optometry clinic?**
+**Q: Do I need to see an ophthalmologist before going to an optometry practice?**
 
-If you're over 15, you simply want glasses, and your eyes aren't red, painful or suddenly unclear, you can go straight to an optometry clinic. For those 15 and under, the law sets an order: optometry staff may not perform refraction for children under 6; for ages 6 to 15, before the first refraction and the first pair of glasses, a physician must confirm the myopia is not pseudomyopia, and all refraction in this age group is carried out under an ophthalmologist's guidance. For when adults are better off seeing a doctor first, see [Do You Need to See an Ophthalmologist Before Getting Glasses?](/en/blog/eye-exam-before-glasses/)
+If you're 16 or older, you simply want glasses, and your eyes aren't red, painful or suddenly unclear, you can go straight to an optometry practice. For those 15 and under, the law sets an order: optometry staff may not perform refraction for children under 6; for ages 6 to 15, before the first refraction and the first pair of glasses, a physician must confirm the myopia is not pseudomyopia, and all refraction in this age group is carried out under an ophthalmologist's guidance. For when adults are better off seeing a doctor first, see [Do You Need to See an Ophthalmologist Before Getting Glasses?](/en/blog/eye-exam-before-glasses/)
 
-**Q: Can an optometry clinic give eye drops or do medical tests?**
+**Q: Can an optometry practice give eye drops or do medical tests?**
 
 No. Eye drops and dilation are medical acts that need an ophthalmologist's judgment and prescription, so please see an ophthalmologist. The same goes for tests such as eye pressure and visual fields: our stores don't have these instruments, and they need to be done at an ophthalmology clinic.
 
 **Q: Can an ordinary optical shop do eye exams?**
 
-It depends on whether the shop has an optometry clinic set up inside. Under Article 4 of the Enforcement Rules of the Optometric Personnel Act, an optical company (shop) must set up an optometry clinic within its premises before it can carry out refraction, and refraction is performed by optometry staff holding a practice license. An optical shop without an optometry clinic can sell frames, make glasses from a refraction result, and adjust frames, but by law it may not carry out refraction. When you walk in, the optometry clinic's practice license is displayed somewhere clearly visible, as the law requires. You can also check by name whether the person examining you is registered to practice, on the Ministry of Health and Welfare's medical personnel lookup system.
+It depends on whether the shop has an optometry practice set up inside. Under Article 4 of the Enforcement Rules of the Optometric Personnel Act, an optical company (shop) must set up an optometry practice within its premises before it can carry out refraction, and refraction is performed by optometry staff holding a practice license. An optical shop without an optometry practice can sell frames, make glasses from a refraction result, and adjust frames, but by law it may not carry out refraction. When you walk in, the optometry practice's practice license is displayed somewhere clearly visible, as the law requires. You can also check by name whether the person examining you is registered to practice, on the Ministry of Health and Welfare's medical personnel lookup system.
 
 **Q: Is an eye exam more accurate at an optical shop or at an ophthalmologist's?**
 
-Accuracy depends on the person doing the exam and how complete the process is; whether it happens at an ophthalmology clinic or at an optical shop with an optometry clinic doesn't decide that by itself. Measurements that have to be taken after dilating drops are medical and need to be done at an ophthalmology clinic. At both Beyond Visual stores, a full clinical eye exam takes about 45–60 minutes, and besides the prescription, every exam includes a binocular vision assessment. For how that time is spent, see [A 10-Minute Eye Exam vs. a 1-Hour Eye Exam: What's the Difference?](/en/blog/eye-exam-duration-difference/)
+Accuracy depends on the person doing the exam and how complete the process is; whether it happens at an ophthalmology clinic or at an optical shop with an optometry practice doesn't decide that by itself. Measurements that have to be taken after dilating drops are medical and need to be done at an ophthalmology clinic. At both Beyond Visual stores, a full eye exam takes about 45–60 minutes, and besides the prescription, every exam includes a binocular vision assessment. For how that time is spent, see [A 10-Minute Eye Exam vs. a 1-Hour Eye Exam: What's the Difference?](/en/blog/eye-exam-duration-difference/)
 
 **Q: Where near Xinzhuang or Banqiao can I get a full eye exam?**
 
-Beyond Visual Optometry × BiYang Optometry Clinic (No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City) offers full clinical eye exams and is led by Optometrist YoYo (Cheng Chia-Yu, License No. 003309). Our Banqiao store is Neng Jian Du Optometry Clinic (No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City). To book, use our website or contact us on LINE OA.
+Beyond Visual Optometry × BiYang Optometry (No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City) offers full eye exams and is led by Optometrist YoYo (Cheng Chia-Yu, License No. 003309). Our Banqiao store is Neng Jian Du Optometry (No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City). To book, use our website or contact us on LINE OA.
 
 ---
 

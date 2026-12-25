@@ -72,8 +72,8 @@ Both our Xinzhuang and Banqiao stores make prescription polarized lenses. ZEISS 
 
 Whether you should choose polarized, photochromic or ordinary tinted lenses depends on where you're out in the sun each week.
 
-- Beyond Visual Optometry (BiYang Optometry Clinic), Xinzhuang store: No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, near MRT Xinzhuang Station, +886-2-2206-6700, led by Optometrist YoYo
-- Beyond Visual Optical (Beyond Visual Optometry Clinic), Banqiao store: No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City, near MRT Jiangzicui Station, +886-2-2253-1246
+- Beyond Visual Optometry (BiYang Optometry), Xinzhuang store: No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, near MRT Xinzhuang Station, +886-2-2206-6700, led by Optometrist YoYo
+- Beyond Visual Optical (Neng Jian Du Optometry), Banqiao store: No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City, near MRT Jiangzicui Station, +886-2-2253-1246
 
 [Book a vision consultation](/en/booking/), and bring the glasses you currently wear.
 

@@ -59,7 +59,7 @@ Driving means watching both sides constantly: the car alongside, a pedestrian at
 
 Driving lenses are a category of lenses whose design takes the visual demands of driving into account. There are two common directions: a coating designed to reduce glare from oncoming headlights at night, and a field-of-view layout based on how your gaze moves between the road, mirrors and dashboard while driving. Progressive versions keep an area below the distance zone for reading the dashboard, so you don't have to lower your head too far.
 
-Among the brands we carry, ZEISS DriveSafe and HOYA EnRoute are lenses of this kind; product names are listed on our [lens range page](/en/lenses/). According to ZEISS's published information, the DriveSafe coating is designed to reduce glare from oncoming headlights at night. That is the manufacturer's design description; whether they suit your prescription and driving habits can only be known after measuring.
+ZEISS and HOYA, the two brands we carry, both make lenses of this kind; product names are listed on our [lens range page](/en/lenses/). Whether they suit your prescription and driving habits can only be known after measuring.
 
 ---
 
@@ -74,12 +74,12 @@ Among the brands we carry, ZEISS DriveSafe and HOYA EnRoute are lenses of this k
 
 ## Our Xinzhuang and Banqiao stores, and booking
 
-Both our Xinzhuang and Banqiao stores offer consultation and fitting for driving lenses, including ZEISS DriveSafe and HOYA EnRoute, in single-vision and progressive versions. Beyond Visual is an authorized ZEISS dealer and a HOYA dealer.
+Both our Xinzhuang and Banqiao stores offer consultation and fitting for driving lenses, in single-vision and progressive versions. Beyond Visual is an authorized ZEISS dealer and a HOYA dealer.
 
 Bring the glasses you drive in now. Our optometry staff will first check your prescription and astigmatism axis, then measure the optical center and look at whether the frame has shifted, and only then discuss whether new lenses make sense; the exam itself takes about 45 to 60 minutes. When you book, think about how many nights a week you drive, what roads you usually take, and what kind of light bothers you most.
 
-- Beyond Visual Optometry (BiYang Optometry Clinic), Xinzhuang store: No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, near MRT Xinzhuang Station, +886-2-2206-6700, led by Optometrist YoYo
-- Beyond Visual Optical (Beyond Visual Optometry Clinic), Banqiao store: No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City, near MRT Jiangzicui Station, +886-2-2253-1246
+- Beyond Visual Optometry (BiYang Optometry), Xinzhuang store: No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, near MRT Xinzhuang Station, +886-2-2206-6700, led by Optometrist YoYo
+- Beyond Visual Optical (Neng Jian Du Optometry), Banqiao store: No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City, near MRT Jiangzicui Station, +886-2-2253-1246
 
 [Book a vision consultation](/en/booking/).
 

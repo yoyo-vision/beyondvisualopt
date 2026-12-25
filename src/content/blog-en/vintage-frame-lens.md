@@ -79,8 +79,8 @@ Before we start, the optometry staff evaluate the frame; if there's a risk of da
 To learn more about how bring-your-own-frame lens fitting works — including secondhand and vintage frames — see our [Complete Guide to BYO Frame Lens Fitting](https://beyondvisualopt.com/en/guide/byo-frame-lenses/). Both our Xinzhuang and Banqiao locations offer this service — if you're on the fence, bring it in and let us look at the frame's condition before deciding.
 
 *Store info:*
-*· Beyond Visual Optometry × Biyang Optometry Clinic (Xinzhuang) | Zhongzheng Road, Xinzhuang District, New Taipei City | about an 8-minute walk from Xinzhuang MRT Station*
-*· Beyond Visual Optical × Beyond Visual Optometry Clinic (Banqiao) | Banqiao District, New Taipei City | about a 5-minute walk from Jiangzicui MRT Station*
+*· Beyond Visual Optometry × BiYang Optometry (Xinzhuang) | Zhongzheng Road, Xinzhuang District, New Taipei City | about an 8-minute walk from Xinzhuang MRT Station*
+*· Beyond Visual Optical × Neng Jian Du Optometry (Banqiao) | Banqiao District, New Taipei City | about a 5-minute walk from Jiangzicui MRT Station*
 
 ---
 
@@ -90,5 +90,5 @@ We're willing to take it on, on one condition: if the evaluation shows the risk 
 
 To find out if the one you're holding can be brought back to life, bring it in and let us look at the frame's condition — that's the most accurate way to know:
 
-· Beyond Visual Optometry × Biyang Optometry Clinic (Xinzhuang) | Zhongzheng Road, Xinzhuang District, New Taipei City | about an 8-minute walk from Xinzhuang MRT Station
-· Beyond Visual Optical × Beyond Visual Optometry Clinic (Banqiao) | Banqiao District, New Taipei City | about a 5-minute walk from Jiangzicui MRT Station
+· Beyond Visual Optometry × BiYang Optometry (Xinzhuang) | Zhongzheng Road, Xinzhuang District, New Taipei City | about an 8-minute walk from Xinzhuang MRT Station
+· Beyond Visual Optical × Neng Jian Du Optometry (Banqiao) | Banqiao District, New Taipei City | about a 5-minute walk from Jiangzicui MRT Station

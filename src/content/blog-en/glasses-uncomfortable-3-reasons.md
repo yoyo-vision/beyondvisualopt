@@ -1,5 +1,5 @@
 ---
-title: "Still Uncomfortable After Getting New Glasses? 3 Real Causes and Solutions | Xinzhuang & Banqiao Optometry"
+title: "Still Uncomfortable After Getting New Glasses? 3 Causes Beyond the Prescription | Xinzhuang & Banqiao Optometry"
 date: "2025-06-14"
 tag: "Optometry"
 excerpt: "Your prescription checks out, but you still get dizzy or your eyes still ache? There are three common reasons: your two eyes don't work well together, the lens design doesn't match the distances you actually use, or early presbyopia has you straining up close. Includes a symptom table, plus which kinds of discomfort don't actually call for new glasses."
@@ -103,8 +103,8 @@ After that, depending on how you switch between distances during the day, there 
 
 When you come in, bring the glasses you wear now, even if they weren't made by us, and if you can, note down which times of day and which situations feel worst. Our two stores:
 
-- Xinzhuang store: Beyond Visual Optometry × BiYang Optometry Clinic, No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, 02-2206-6700
-- Banqiao store: Beyond Visual Optometry × Neng Jian Du Optometry Clinic, No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City, 02-2253-1246
+- Xinzhuang store: Beyond Visual Optometry × BiYang Optometry, No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, 02-2206-6700
+- Banqiao store: Beyond Visual Optometry × Neng Jian Du Optometry, No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City, 02-2253-1246
 
 The eye exam itself takes about 45–60 minutes; please allow 110 minutes for your appointment. You can pick a time on our [booking page](/en/booking/).
 
@@ -138,7 +138,7 @@ It depends on your symptoms. If your eyes are red and painful, you suddenly see 
 
 **Q: Where in Xinzhuang or Banqiao can I get a complete binocular vision assessment?**
 
-At both of our stores. Every eye exam at Beyond Visual Optometry's Xinzhuang store (BiYang Optometry Clinic, No. 419-1, Zhongzheng Rd., Xinzhuang Dist.) and Banqiao store (Neng Jian Du Optometry Clinic, No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist.) includes a binocular vision assessment, and the exam takes about 45–60 minutes. If your glasses weren't made by us, you're still welcome to bring them in for a second opinion.
+At both of our stores. Every eye exam at Beyond Visual Optometry's Xinzhuang store (BiYang Optometry, No. 419-1, Zhongzheng Rd., Xinzhuang Dist.) and Banqiao store (Neng Jian Du Optometry, No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist.) includes a binocular vision assessment, and the exam takes about 45–60 minutes. If your glasses weren't made by us, you're still welcome to bring them in for a second opinion.
 
 ---
 

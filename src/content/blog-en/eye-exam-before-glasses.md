@@ -16,7 +16,7 @@ If you're an adult with no particular eye issues and you just feel your prescrip
 
 That said, **there are a few situations where we recommend seeing an ophthalmologist first**, so a physician can confirm your eye health before you come in for glasses: **children under 6 (by law, optometry staff may not perform refraction on them), children aged 6–15 getting glasses for the first time, a recent history of eye disease treatment or surgery, vision that won't correct no matter what prescription you try, or a chronic condition like diabetes without a recent retinal exam.** The table below explains the reasoning for each.
 
-Let's be upfront about who we are: **Beyond Visual Optometry is a licensed optometry practice (Beyond Visual Optometry / Biyang Optometry), not an ophthalmology clinic, and we don't have a physician on site.** We handle full eye exams and dispensing; eye health checks and disease treatment are an ophthalmologist's job. The two sides work together rather than being an either-or choice — if we find during an exam that vision can't be adequately corrected or notice something that looks unusual, we'll proactively refer you to an ophthalmologist as required by law.
+Let's be upfront about who we are: **Beyond Visual Optometry is a licensed optometry practice (Beyond Visual Optometry / BiYang Optometry), not an ophthalmology clinic, and we don't have a physician on site.** We handle full eye exams and dispensing; eye health checks and disease treatment are an ophthalmologist's job. The two sides work together rather than being an either-or choice — if we find during an exam that vision can't be adequately corrected or notice something that looks unusual, we'll proactively refer you to an ophthalmologist as required by law.
 
 ---
 
@@ -87,4 +87,4 @@ Most people don't need to see an ophthalmologist first — that's this article's
 
 So what's really worth remembering isn't the conclusion — it's the table: age, symptoms, whether pain or vision-field changes are involved. If you match one of those, see a physician first; if not, come straight in for an exam — either way, no time wasted. Medical matters go to medicine, optical matters go to optics. Once that division is clear, you won't be running back and forth between the two.
 
-Not sure which side you're on? Ask us — we'll tell you honestly who to see.
+Not sure which side you're on? Start with the table above; when in doubt, seeing an ophthalmologist first is never wrong.

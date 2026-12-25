@@ -43,7 +43,7 @@ These values are only accurate once you've chosen a frame and are actually weari
 
 ## How Custom Lenses Are Fitted: The Extra Steps
 
-1. A complete clinical eye exam (45–60 minutes)
+1. A complete eye exam (45–60 minutes)
 2. Choose the frame first, then measure vertex distance, pantoscopic tilt, face form angle, and fitting height while you wear it
 3. Measurements sent to the lens manufacturer for custom production
 4. Try-on at pickup, with on-the-spot frame adjustment
@@ -87,6 +87,6 @@ A: No. Personalized lenses can be fitted into most frames, but pantoscopic tilt 
 
 As we said at the start, we'd rather you spent the money well. Custom lenses suit people with unusual fitting measurements or eyes that are especially sensitive to peripheral vision.
 
-Not sure which you are? [Book a vision consultation online](/en/booking/) and get measured. If it turns out you don't need it, we'll tell you. Biyang Optometry Clinic, No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, +886-2-2206-6700.
+Not sure which you are? [Book a vision consultation online](/en/booking/) and get measured. If it turns out you don't need it, we'll tell you. BiYang Optometry, No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, +886-2-2206-6700.
 
 If you ask one question, make it this: which of my measurements can't a standard lens match, so that only a custom lens can make up the difference? If no specific measurement comes to mind, you don't need it yet.

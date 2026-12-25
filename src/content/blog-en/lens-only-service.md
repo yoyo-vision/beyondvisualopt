@@ -76,8 +76,8 @@ It needs an evaluation first. Online orders, designer frames, old frames, second
 To learn more about how bring-your-own-frame lens fitting works, see our [Complete Guide to BYO Frame Lens Fitting](https://beyondvisualopt.com/en/guide/byo-frame-lenses/). Both our Xinzhuang and Banqiao locations offer this service — just bring in the frame you love and let's talk.
 
 *Store info:*
-*· Beyond Visual Optometry × Biyang Optometry Clinic (Xinzhuang) | Zhongzheng Road, Xinzhuang District, New Taipei City | about an 8-minute walk from Xinzhuang MRT Station*
-*· Beyond Visual Optical × Beyond Visual Optometry Clinic (Banqiao) | Banqiao District, New Taipei City | about a 5-minute walk from Jiangzicui MRT Station*
+*· Beyond Visual Optometry × BiYang Optometry (Xinzhuang) | Zhongzheng Road, Xinzhuang District, New Taipei City | about an 8-minute walk from Xinzhuang MRT Station*
+*· Beyond Visual Optical × Neng Jian Du Optometry (Banqiao) | Banqiao District, New Taipei City | about a 5-minute walk from Jiangzicui MRT Station*
 
 ---
 

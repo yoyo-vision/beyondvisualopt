@@ -16,7 +16,7 @@ If your vision blurred **suddenly**—you woke up one morning, or at some specif
 
 If the blur has come on **gradually**—over the past few months signs look a little harder to read, you're holding your phone a bit farther away, your current glasses just don't feel strong enough anymore—that's usually a **refractive change**: your myopia or astigmatism has shifted, or presbyopia is starting to set in. In this case, a full eye exam at an optometry practice can re-measure your prescription and sort it out.
 
-Let's be upfront about who we are: **Beyond Visual Optometry is a licensed optometry practice (Beyond Visual Optometry / Biyang Optometry), not an ophthalmology clinic, and we don't have a physician on site.** Our licensed optometry staff handle full eye exams and dispensing. Diagnosing and treating eye disease is an ophthalmologist's professional domain. If, during an exam, we find that vision can't be adequately corrected or notice a possible abnormality, we'll refer you to an ophthalmologist as required by law.
+Let's be upfront about who we are: **Beyond Visual Optometry is a licensed optometry practice (Beyond Visual Optometry / BiYang Optometry), not an ophthalmology clinic, and we don't have a physician on site.** Our licensed optometry staff handle full eye exams and dispensing. Diagnosing and treating eye disease is an ophthalmologist's professional domain. If, during an exam, we find that vision can't be adequately corrected or notice a possible abnormality, we'll refer you to an ophthalmologist as required by law.
 
 ---
 
@@ -75,7 +75,7 @@ Around age 40, feeling near vision strain and needing to hold your phone farther
 
 **Q: Where in Xinzhuang or Banqiao can I get a full eye exam?**
 
-Beyond Visual Optometry has one location each in Xinzhuang and Banqiao, where licensed optometry staff handle full eye exams and dispensing. If you're not sure whether you should see an ophthalmologist or come in for an exam, feel free to talk to us first—we'll give you an honest answer.
+Beyond Visual Optometry has one location each in Xinzhuang and Banqiao, where licensed optometry staff handle full eye exams and dispensing.
 
 ---
 
@@ -89,4 +89,4 @@ So back to the split we started with: sudden means see an ophthalmologist first;
 
 The reason for the split is this: "sudden" usually means something has changed inside the eye—that's a medical matter, and timing matters. "Gradual" is usually your prescription drifting, and a measurement will tell you. Don't worry about remembering every detail—just remember "sudden means make an appointment," and you'll have the big picture right.
 
-Not sure which one you have? Call and ask. We take these calls every day.
+Not sure which one you have? When in doubt, seeing an ophthalmologist first is never wrong.

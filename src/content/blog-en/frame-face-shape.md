@@ -127,7 +127,7 @@ And if your prescription is high, or you're considering progressive lenses, your
 
 Come try frames on in person at Beyond Visual Optometry — our licensed optometry staff will help you find a frame that's both good-looking and easy to wear, based on your face shape, visual needs, and lens requirements:
 
-- **Xinzhuang store (Biyang Optometry):** +886-2-2206-6700
+- **Xinzhuang store (BiYang Optometry):** +886-2-2206-6700
 - **Banqiao store (Beyond Visual Optometry):** +886-2-2253-1246
 
 Don't rush the decision — trying frames on, walking around, and comparing a few options is time well spent when it comes to picking the right glasses.

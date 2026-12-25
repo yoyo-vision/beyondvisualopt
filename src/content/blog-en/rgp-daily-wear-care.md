@@ -53,7 +53,7 @@ Proteins from your tears build up on the lens day by day, and daily rubbing does
 
 ## Four signs to stop wearing them and see an ophthalmologist as soon as possible
 
-Redness or pain that doesn't improve after rest; light sensitivity or tearing that won't stop; vision that suddenly becomes blurry; discharge. If you notice any one of these, take the lens out and don't put it back in, and see an ophthalmologist as soon as possible. Bring the lenses, the case, and your solution, since they help the doctor make a judgment. How urgent each symptom is is covered in [Eye Doctor or Optometry Clinic? The Symptom Triage Guide](/en/guide/eye-doctor-or-optometrist/).
+Redness or pain that doesn't improve after rest; light sensitivity or tearing that won't stop; vision that suddenly becomes blurry; discharge. If you notice any one of these, take the lens out and don't put it back in, and see an ophthalmologist as soon as possible. Bring the lenses, the case, and your solution, since they help the doctor make a judgment. How urgent each symptom is is covered in [Eye Doctor or Optometry Practice? The Symptom Triage Guide](/en/guide/eye-doctor-or-optometrist/).
 
 Keep a pair of glasses with an adequate prescription at home, so you have something to switch to on days you can't wear your lenses. Never share your lenses or case with anyone, not even for a quick "try."
 
@@ -65,8 +65,8 @@ Both stores fit RGP lenses. Our optometry staff first try trial lenses on your e
 
 On the day of your follow-up, bring your lenses, your case, and the solution you normally use. Our optometry staff check how the lenses sit on your eyes and go through the cleaning routine with you, and any step that isn't going smoothly shows up right away.
 
-- Beyond Visual Optometry (BiYang Optometry Clinic), Xinzhuang store: No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, near MRT Xinzhuang Station, +886-2-2206-6700, led by Optometrist YoYo
-- Beyond Visual Optical (Beyond Visual Optometry Clinic), Banqiao store: No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City, near MRT Jiangzicui Station, +886-2-2253-1246
+- Beyond Visual Optometry (BiYang Optometry), Xinzhuang store: No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, near MRT Xinzhuang Station, +886-2-2206-6700, led by Optometrist YoYo
+- Beyond Visual Optical (Neng Jian Du Optometry), Banqiao store: No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City, near MRT Jiangzicui Station, +886-2-2253-1246
 
 Under Article 12 of Taiwan's Optometric Personnel Act, contact lens refraction for those aged fifteen and under must be carried out under an ophthalmologist's guidance, and is not permitted for children under six. We do not currently fit contact lenses for children aged fifteen and under, so please take your child straight to an ophthalmologist. To book a time outside your follow-ups, use [book a vision consultation](/en/booking/).
 

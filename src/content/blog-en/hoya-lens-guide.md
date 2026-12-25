@@ -78,8 +78,8 @@ HOYA lenses can be paired with coatings such as anti-reflective, smudge- and wat
 
 The quickest way to sort out which HOYA tier is worth it for you is to bring the glasses you wear now. Our optometry staff will first ask which distances your eyes spend the day at, then pick out the few series worth looking at from the four groups above.
 
-- Xinzhuang: Beyond Visual Optometry × BiYang Optometry Clinic, No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, about an 8-minute walk from Xinzhuang MRT Station (Orange Line), 02-2206-6700, led by Optometrist YoYo
-- Banqiao: Beyond Visual Optometry × Neng Jian Du Optometry Clinic, No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City, near MRT Jiangzicui Station, 02-2253-1246
+- Xinzhuang: Beyond Visual Optometry × BiYang Optometry, No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, about an 8-minute walk from Xinzhuang MRT Station (Orange Line), 02-2206-6700, led by Optometrist YoYo
+- Banqiao: Beyond Visual Optometry × Neng Jian Du Optometry, No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City, near MRT Jiangzicui Station, 02-2253-1246
 
 Both stores are HOYA dealers. A full eye exam takes about 45–60 minutes; allow 110 minutes if you're comparing lenses as well. You can [book a vision consultation](/en/booking/) ahead of time.
 
@@ -99,7 +99,7 @@ Choosing HOYA works the same way: get clear on what the glasses are for and whic
 
 **Q: Where in Xinzhuang or Banqiao can I get HOYA lenses?**
 
-Beyond Visual Optometry is a HOYA dealer, and HOYA lenses can be fitted at both our Xinzhuang store (BiYang Optometry Clinic, No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, 02-2206-6700) and our Banqiao store (Neng Jian Du Optometry Clinic, No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City, 02-2253-1246). The single-vision, progressive, indoor and driving series, with their refractive indices, are listed in the lens series overview on our website; our optometry staff will explain which one suits you, based on your prescription and the distances you use your eyes at.
+Beyond Visual Optometry is a HOYA dealer, and HOYA lenses can be fitted at both our Xinzhuang store (BiYang Optometry, No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, 02-2206-6700) and our Banqiao store (Neng Jian Du Optometry, No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City, 02-2253-1246). The single-vision, progressive, indoor and driving series, with their refractive indices, are listed in the lens series overview on our website; our optometry staff will explain which one suits you, based on your prescription and the distances you use your eyes at.
 
 **Q: How is a HOYA indoor lens different from a regular single-vision lens?**
 

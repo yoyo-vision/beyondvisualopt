@@ -12,7 +12,7 @@ keywords: "progressive lens dizziness, progressive lens adaptation, progressive 
 
 "The shop said the adaptation period is a month, just push through it."
 
-Half of that is true; the other half depends on whether the fitting was right.
+Half of that is true; the other half depends on which kind of discomfort you have.
 
 Progressive multifocal lenses do require an adaptation period, because your visual system is learning to "find the right focus in different zones." But **the discomfort of adaptation has limits**—if certain symptoms fall outside the normal range, pushing through only wastes your time and may leave you even more resistant to progressive lenses.
 
@@ -131,12 +131,12 @@ In the early stages, yes. The near zone of a progressive lens is at the bottom, 
 
 **Q: My previous progressive lenses were completely unusable—does that mean progressives aren't for me?**
 
-Not necessarily. An incorrect fitting height, a slipping frame, or a wrongly set ADD can all make it impossible to adapt to progressive lenses. We recommend a re-evaluation—not giving up on progressives, but re-doing them somewhere with a complete assessment process.
+Not necessarily. An incorrect fitting height, a slipping frame, or a wrongly set ADD can all make it impossible to adapt to progressive lenses. Have the fitting height, frame position and addition measured again before deciding whether to give up on progressives.
 
 **Q: Where in Xinzhuang or Banqiao can I have my progressive lenses re-evaluated?**
 
-At Beyond Visual Optometry's Xinzhuang store (Beyond Visual Optometry × Biyang Optometry Practice), our licensed optometry staff offer a complete progressive lens fitting evaluation, including precise fitting-height marking, add-power measurement, frame-fit adjustment, and post-fitting adaptation follow-up. If you had progressives made elsewhere but have struggled to adapt, you're welcome to bring your old glasses in so we can pinpoint where the problem lies. Call us at +886-2-2206-6700 (Xinzhuang) or +886-2-2253-1246 (Banqiao) to book, or [reserve online](/en/booking/).
+At Beyond Visual Optometry's Xinzhuang store (Beyond Visual Optometry × BiYang Optometry), our licensed optometry staff offer a complete progressive lens fitting evaluation, including precise fitting-height marking, add-power measurement, frame-fit adjustment, and post-fitting adaptation follow-up. Progressives made elsewhere are welcome too; we measure their fitting height and frame position the same way. Call us at +886-2-2206-6700 (Xinzhuang) or +886-2-2253-1246 (Banqiao) to book, or [reserve online](/en/booking/).
 
 ---
 
-Discomfort with progressive lenses doesn't mean they're "not for you." Often the cause is a fitting measurement that can be re-checked. With the right lens and the right measurements, the adaptation period shouldn't be something you have to grit your teeth through.
+Discomfort with progressive lenses doesn't mean they're "not for you." Check the fitting height, frame position and addition first; once all three are right, it makes sense to ask whether the design suits you.

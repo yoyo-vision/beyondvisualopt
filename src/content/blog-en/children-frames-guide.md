@@ -124,5 +124,5 @@ Choosing a kids' frame isn't just about looks — it's about safety, durability,
 
 Children under 6 need an ophthalmologist to check their prescription; before a first pair at ages 6–15, a physician must confirm the myopia is not pseudomyopia. Once that's done, bring the result and your child in, and we'll help find the frame that best fits their face shape, visual habits, and lens needs.
 
-- **Xinzhuang store (Biyang Optometry Practice):** +886-2-2206-6700
+- **Xinzhuang store (BiYang Optometry):** +886-2-2206-6700
 - **Banqiao store (Beyond Visual Optometry):** +886-2-2253-1246

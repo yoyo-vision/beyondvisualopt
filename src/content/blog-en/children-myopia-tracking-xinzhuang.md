@@ -19,7 +19,7 @@ The years when this line most needs to be recorded without gaps are exactly elem
 
 ## Before Tracking Starts: The First Visit Is to an Ophthalmologist
 
-If your child has never had glasses, the first stop is an ophthalmologist. This order is set by law, and an optometry clinic cannot skip it.
+If your child has never had glasses, the first stop is an ophthalmologist. This order is set by law, and an optometry practice cannot skip it.
 
 ### Rules for a First Eye Exam and Glasses at Ages 6–15
 
@@ -70,7 +70,7 @@ The interval is once every 3 to 6 months. Which end of that range your child fal
 
 The easiest schedule to remember follows the school year: once during winter break and once during summer break, which is exactly six months apart. If visits need to be closer together, add one in the middle of the semester. Coming back to the same place each time and being measured the same way removes one variable when comparing the numbers.
 
-For children already diagnosed by an ophthalmologist who are ready to start a record, book at our Xinzhuang store: Beyond Visual Optometry Xinzhuang store (Biyang Optometry Clinic), No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, +886-2-2206-6700, [book online](/en/booking/).
+For children already diagnosed by an ophthalmologist who are ready to start a record, book at our Xinzhuang store: Beyond Visual Optometry Xinzhuang store (BiYang Optometry), No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, +886-2-2206-6700, [book online](/en/booking/).
 
 ### If Something Comes Up Between Tracking Visits
 
@@ -91,9 +91,9 @@ The record itself won't make the prescription stop changing; your child's prescr
 
 Once they turn 6. Under Article 12 of the Optometric Personnel Act, optometry staff may not perform refraction on children under 6; they should be examined by an ophthalmologist. Refraction for children aged 6 to 15 must be carried out under an ophthalmologist's guidance, and under Article 6 of the Enforcement Rules, a physician must first confirm the myopia is not pseudomyopia before the first refraction and glasses. Children already diagnosed by an ophthalmologist and fitted with glasses can come to our Xinzhuang store to set up a baseline record of prescription and binocular vision, then return every 3 to 6 months for tracking.
 
-**Q: My child is already using eye drops from an ophthalmologist. Do they still need prescription measurements at an optometry clinic?**
+**Q: My child is already using eye drops from an ophthalmologist. Do they still need prescription measurements at an optometry practice?**
 
-Eye drops are prescribed by an ophthalmologist, so follow-up visits during the medication period, and what gets checked (including axial length), should follow the ophthalmologist's plan. An optometry clinic does something different: it regularly measures the prescription after accommodation has relaxed, assesses binocular vision, records the results, and updates the glasses prescription to match the latest measurement. The two don't conflict. If needed, the optometry clinic's records can be issued to parents to take to the ophthalmologist for reference.
+Eye drops are prescribed by an ophthalmologist, so follow-up visits during the medication period, and what gets checked (including axial length), should follow the ophthalmologist's plan. An optometry practice does something different: it regularly measures the prescription after accommodation has relaxed, assesses binocular vision, records the results, and updates the glasses prescription to match the latest measurement. The two don't conflict. If needed, the optometry practice's records can be issued to parents to take to the ophthalmologist for reference.
 
 **Q: Until what age should children's myopia tracking continue?**
 
