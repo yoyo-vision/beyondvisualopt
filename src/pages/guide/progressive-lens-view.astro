@@ -84,6 +84,11 @@ const schema = {
   enPath="/en/guide/progressive-lens-view/"
   schema={schema}
 >
+  {/* 門市 iPad 加入主畫面後以全螢幕開啟：沒有網址列與分頁 */}
+  <Fragment slot="head">
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="多焦點視野" />
+  </Fragment>
 
   <!-- Hero：開頭兩句先回答「為什麼有些人會暈」（GEO answer-first） -->
   <section class="bg-gradient-to-br from-brand-navy to-[#0f1e33] text-white pt-20 pb-14 px-6">
