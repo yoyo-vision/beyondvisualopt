@@ -111,6 +111,42 @@ const STORES = [
   { name: isEn ? 'Xinzhuang Store' : '新莊店', addr: isEn ? 'No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City' : '新北市新莊區中正路419-1號', tel: '0222066700', telLabel: '02-2206-6700', href: isEn ? '/en/xinzhuang/' : '/xinzhuang/' },
   { name: isEn ? 'Banqiao Store' : '板橋店', addr: isEn ? 'No. 28, Ln. 47, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City' : '新北市板橋區雙十路二段47巷28號', tel: '0222531246', telLabel: '02-2253-1246', href: isEn ? '/en/banqiao/' : '/banqiao/' },
 ];
+// ── 頁尾連結：中英各一份，英文頁一律連英文頁（2026-12-28 修：原本英文頁尾全連到中文頁，連預約也是）──
+const ZH_FOOTER_LINKS = [
+  { label: '新莊驗光所', href: '/xinzhuang/' },
+  { label: '板橋眼鏡行', href: '/banqiao/' },
+  { label: 'YoYo 驗光師', href: '/author/yoyo/' },
+  { label: '錢彥廷 驗光師', href: '/author/chien-yen-ting/' },
+  { label: '選配作品集', href: '/portfolio/' },
+  { label: '配鏡服務', href: '/services/' },
+  { label: '眼鏡調整與維修', href: '/services/adjustment/' },
+  { label: 'RGP 配戴照護', href: '/care/rgp/' },
+  { label: '軟式隱形眼鏡照護', href: '/care/soft/' },
+  { label: '配鏡知識', href: '/blog/' },
+  { label: '線上預約', href: '/booking/' },
+];
+const EN_FOOTER_NAV = [
+  { label: 'About', href: '/en/about/' },
+  { label: 'Services', href: '/en/services/' },
+  { label: 'Frames', href: '/en/frames/' },
+  { label: 'Lenses', href: '/en/lenses/' },
+  { label: 'Blog', href: '/en/blog/' },
+  { label: 'FAQ', href: '/en/faq/' },
+  { label: 'Book Online', href: '/en/booking/' },
+];
+const EN_FOOTER_LINKS = [
+  { label: 'Xinzhuang', href: '/en/xinzhuang/' },
+  { label: 'Banqiao', href: '/en/banqiao/' },
+  { label: 'Optometrist YoYo', href: '/en/author/yoyo/' },
+  { label: 'Portfolio', href: '/en/portfolio/' },
+  { label: 'Services', href: '/en/services/' },
+  { label: 'Process', href: '/en/process/' },
+  { label: 'Guides', href: '/en/guide/' },
+  { label: 'Blog', href: '/en/blog/' },
+  { label: 'Book Online', href: '/en/booking/' },
+];
+// 板橋相關頁面（板橋店頁＋板橋在地文，中英文都算）：電話撥板橋店、預約連結帶板橋店
+const isBanqiaoPage = Astro.url.pathname.includes('banqiao');
 const isBookingPage = Astro.url.pathname.startsWith('/booking') || Astro.url.pathname.startsWith('/en/booking');
 ---
 <!DOCTYPE html>
@@ -442,7 +478,7 @@ const isBookingPage = Astro.url.pathname.startsWith('/booking') || Astro.url.pat
   <!-- 導覽列 -->
   <header class="sticky top-0 z-50 backdrop-blur-md border-b border-brand-ink/10" style="background:rgba(247,243,236,0.95)">
     <nav class="max-w-6xl mx-auto px-6 flex items-center justify-between h-[68px]">
-      <a href="/" class="flex items-center gap-3">
+      <a href={isEn ? '/en/' : '/'} class="flex items-center gap-3">
         <picture>
           <source srcset="/images/logo.webp" type="image/webp" />
           <img src="/images/logo.png" alt="能見度眼鏡行 Logo" width="88" height="44" class="h-11 w-auto" fetchpriority="high" />
@@ -584,10 +620,10 @@ const isBookingPage = Astro.url.pathname.startsWith('/booking') || Astro.url.pat
   <nav class="border-t border-brand-paper/10" style="background:#17140f">
     <div class="max-w-6xl mx-auto px-6 md:px-16">
       <div class="grid grid-cols-4 md:grid-cols-7 divide-x divide-brand-paper/10">
-        {[
+        {(isEn ? EN_FOOTER_NAV : [
           ...NAV.map(g => ({ label: g.label, href: g.href })),
           { label: '立即預約', href: '/booking/' },
-        ].map(item => (
+        ]).map(item => (
           <a href={item.href}
             class="block text-center py-4 text-brand-paper/85 hover:text-brand-gold transition-colors font-sans"
             style="font-size:13px;letter-spacing:0.08em">
@@ -618,19 +654,11 @@ const isBookingPage = Astro.url.pathname.startsWith('/booking') || Astro.url.pat
         </ul>
       </div>
       <div>
-        <h3 class="font-sans text-brand-paper/80 mb-4 tracking-widest uppercase" style="font-size:11px;letter-spacing:0.2em">快速連結</h3>
+        <h3 class="font-sans text-brand-paper/80 mb-4 tracking-widest uppercase" style="font-size:11px;letter-spacing:0.2em">{isEn ? 'Quick Links' : '快速連結'}</h3>
         <ul class="text-brand-paper/80 space-y-2" style="font-size:15px">
-          <li><a href="/xinzhuang/" class="hover:text-brand-paper transition-colors">新莊驗光所</a></li>
-          <li><a href="/banqiao/" class="hover:text-brand-paper transition-colors">板橋眼鏡行</a></li>
-          <li><a href="/author/yoyo/" class="hover:text-brand-paper transition-colors">YoYo 驗光師</a></li>
-          <li><a href="/author/chien-yen-ting/" class="hover:text-brand-paper transition-colors">錢彥廷 驗光師</a></li>
-          <li><a href="/portfolio/" class="hover:text-brand-paper transition-colors">選配作品集</a></li>
-          <li><a href="/services/" class="hover:text-brand-paper transition-colors">配鏡服務</a></li>
-          <li><a href="/services/adjustment/" class="hover:text-brand-paper transition-colors">眼鏡調整與維修</a></li>
-          <li><a href="/care/rgp/" class="hover:text-brand-paper transition-colors">RGP 配戴照護</a></li>
-          <li><a href="/care/soft/" class="hover:text-brand-paper transition-colors">軟式隱形眼鏡照護</a></li>
-          <li><a href="/blog/" class="hover:text-brand-paper transition-colors">配鏡知識</a></li>
-          <li><a href="/booking/" class="hover:text-brand-paper transition-colors">線上預約</a></li>
+          {(isEn ? EN_FOOTER_LINKS : ZH_FOOTER_LINKS).map(l => (
+            <li><a href={l.href} class="hover:text-brand-paper transition-colors">{l.label}</a></li>
+          ))}
         </ul>
         <h3 class="font-sans text-brand-paper/80 mt-8 mb-4 tracking-widest uppercase" style="font-size:11px;letter-spacing:0.2em">追蹤我們</h3>
         <div class="flex flex-col gap-2">
@@ -696,7 +724,7 @@ const isBookingPage = Astro.url.pathname.startsWith('/booking') || Astro.url.pat
       <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
     </a>
     <!-- 電話（板橋相關頁面撥板橋店，其餘撥新莊店） -->
-    <a href={Astro.url.pathname.includes('banqiao') ? 'tel:0222531246' : 'tel:0222066700'}
+    <a href={isBanqiaoPage ? 'tel:0222531246' : 'tel:0222066700'}
       class="w-12 h-12 rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform"
       style="background:#1a2f4e" aria-label="撥打電話">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
@@ -848,5 +876,14 @@ const isBookingPage = Astro.url.pathname.startsWith('/booking') || Astro.url.pat
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !sheet.classList.contains('hidden')) close(); });
     })();
   </script>
+  {isBanqiaoPage && (
+    <script is:inline>
+      // 板橋頁的預約連結都帶上門市，預約頁才會直接選好板橋店（預約系統沒收到門市時預設新莊）。
+      // 用 JS 補參數、不寫進 HTML，避免 Google 把帶參數的網址當成另一頁
+      document.querySelectorAll('a[href="/booking/"], a[href="/en/booking/"]').forEach(function (a) {
+        a.setAttribute('href', a.getAttribute('href') + '?store=banqiao');
+      });
+    </script>
+  )}
 </body>
 </html>

@@ -7,14 +7,20 @@ import Layout from '../../layouts/Layout.astro';
   lang="en"
   enPath="/en/booking/"
 >
-  <section class="bg-brand-navy text-white py-20 px-6 text-center">
+  <section id="book" class="bg-brand-navy text-white py-20 px-6 text-center">
     <h1 class="font-serif text-white mb-4" style="font-size:clamp(28px,5vw,48px);font-weight:300">Book an Exam</h1>
     <p class="text-white/70 text-lg max-w-xl mx-auto font-sans mb-8">Reserve your spot for a complete vision exam. We recommend booking in advance.</p>
-    <a href="https://vision-platform-five.vercel.app/booking?utm_source=website"
+    <a id="booking-full" href="https://vision-platform-five.vercel.app/booking?utm_source=website"
       class="inline-block font-sans font-bold text-brand-navy bg-white px-10 py-4 transition-opacity hover:opacity-90"
       style="font-size:15px;letter-spacing:0.08em">
       Book Online →
     </a>
+    <!-- 從板橋頁過來（?store=banqiao）→ 預約系統直接選板橋店 -->
+    <script is:inline>
+      if (new URLSearchParams(location.search).get('store') === 'banqiao') {
+        document.getElementById('booking-full').href += '&branchId=12928630-af18-4235-ae2e-194dfcd32444';
+      }
+    </script>
     <p class="text-white/50 mt-4 font-sans" style="font-size:12.5px">Real-time availability · Interface in Traditional Chinese</p>
     <!-- 線上表單只收台灣手機（vision-platform isValidTwMobile），海外旅客改導來台旅客頁的 IG 私訊 -->
     <p class="text-white/70 mt-3 font-sans" style="font-size:13px">Visiting from overseas without a Taiwan mobile number? The online form needs one, so book by Instagram DM instead. <a href="/en/guide/visiting-taiwan-glasses/" class="underline underline-offset-2 hover:text-white">Read our visitor guide →</a></p>
