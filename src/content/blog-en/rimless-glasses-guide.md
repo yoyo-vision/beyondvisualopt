@@ -62,7 +62,7 @@ If your prescription isn't high, you care about appearance, and you're willing t
 
 High prescriptions (especially myopia above 600 degrees) result in thicker lens edges. Thick edges don't just affect appearance (a rimless lens's edge is fully exposed, so thickness stands out)—more importantly, **the material around the drilled holes has to withstand the clamping stress of the screws, and the thicker and more heavily cut the lens is, the higher the risk of cracking near the holes.**
 
-This is why we generally recommend that customers with high prescriptions consider full-rim frames first.
+This is why we generally recommend that customers with high prescriptions consider full-rim frames first. Some rimless designs do away with screws altogether, such as [Silhouette](/en/frames/silhouette/), but the lenses still have to be drilled, so the same advice applies.
 
 ### 2. Drilled Holes Are a Permanent Weak Point
 

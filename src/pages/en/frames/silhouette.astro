@@ -1,0 +1,250 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+
+// 2026-12-28 新增：Silhouette 品牌專頁英文版，中文版 src/pages/frames/silhouette.astro 改了這裡要跟著改
+// 事實口徑（老闆 12-28）：授權經銷、直接向原廠進貨、只有新莊店有貨；不可寫獨家／總代理／總經銷；實際進了哪些系列未知，一律寫「以新莊店實際陳列為準」
+// 圖片：silhouette.com 產品圖，老闆確認可用；原廠條款不准裁切或修改，這裡只縮尺寸轉 webp，顯示時也不裁
+// 品牌事實出處列在頁尾「資料來源」，改數字前先回去對
+
+const canonicalUrl = 'https://beyondvisualopt.com/en/frames/silhouette/';
+const IMG = '/images/frames/silhouette-';
+
+const facts = [
+  { n: '1964', t: 'Founded in Austria; based in Linz' },
+  { n: '1999', t: 'Titan Minimal Art is introduced' },
+  { n: 'Zero', t: 'Screws in any Silhouette frame' },
+  { n: 'About 2 g', t: 'The titanium temples of Titan Minimal Art, lenses not included' },
+];
+
+const series = [
+  { img: 'titan-minimal-art', name: 'Titan Minimal Art', type: 'Rimless', desc: 'No rim, screws or hinges. The temples and bridge attach straight to the lenses, and you choose the lens shape separately.' },
+  { img: 'nylor-refined', name: 'Nylor Refined', type: 'Semi-rimless', desc: 'A very thin titanium-alloy line along the top and an open lower edge. A little more outline than rimless, and the lenses need no drilling.' },
+  { img: 'titanium-reframed', name: 'Titanium Reframed', type: 'Full rim · titanium alloy', desc: 'A thin, laser-cut full rim in titanium alloy. A good place to start if your prescription is stronger and you don\'t want a chunky frame.' },
+  { img: 'urban-lite', name: 'Urban LITE', type: 'Full rim · SPX®+ and titanium alloy', desc: 'The front is SPX®+, Silhouette\'s own plastic, with titanium-alloy temples. This is where you\'ll find more colour.' },
+];
+
+const suits = [
+  'You have a low to moderate prescription and want a cleaner look',
+  'Your current glasses leave marks on your nose or behind your ears, and you want something lighter',
+  'You take glasses off with both hands and keep them in a case',
+];
+const notSuits = [
+  'Myopia of about -6.00 D or more: rimless can\'t hide a thick lens edge, and the area around the holes is under more stress. Look at the full-rim models first',
+  'You pull glasses off with one hand or drop them loose into a bag: that force ends up at the holes in the lenses',
+  'You want them for ball games or running: get a separate sports frame',
+  'A metal frame has given you a rash: the company describes the risk of allergy as low, but the material is a titanium alloy, not pure titanium. Ask a dermatologist to find the cause first',
+];
+
+const lensNotes = [
+  { t: 'Not every lens can be drilled', d: 'We don\'t drill glass lenses, and more brittle high-index materials such as 1.74 have to be assessed first.' },
+  { t: 'Measure first, then drill', d: 'Pupillary distance, fitting height and pantoscopic tilt are measured with the frame on your face. Once the holes are drilled, the lens position is fixed. For progressives, the lens shape also needs enough height.' },
+  { t: 'New prescription, new lenses', d: 'You can keep the temples and bridge, but new lenses have to be cut and drilled again. The old hole positions usually can\'t be reused.' },
+];
+
+const faqs = [
+  { q: 'Are Silhouette and 詩樂 the same brand?', a: 'Yes. 詩樂 is a Chinese name used by shopping sites and some optical shops in Taiwan. The company\'s own Taiwan website uses Silhouette. Searching by the English name plus the model number is the safer way to find a particular frame.' },
+  { q: 'Can I see Silhouette at the Banqiao store?', a: 'Silhouette is currently at our Xinzhuang store only. If you want a particular collection or colour, call the Xinzhuang store on +886-2-2206-6700 before you come.' },
+  { q: 'If a Silhouette temple breaks, do I have to replace the whole frame?', a: 'According to the company, temples and other parts can be replaced separately. Whether the part for your model can be ordered, and how long it takes, depends on the model. Bring the glasses to our Xinzhuang store or call first.' },
+  { q: 'Silhouette frames have no screws. Do they still need adjusting?', a: 'Yes. There are no screws to loosen, but the temple angle and nose pads still shift with wear. On models without hinges, adjusting means changing the bend of the metal temple, so please don\'t do it by hand at home. Bring them to the store.' },
+];
+
+const sources = [
+  { t: 'Silhouette Taiwan: FAQ (company history, titanium alloy figures, screwless frames, spare parts)', u: 'https://www.silhouette.com/tw/zh-hant/help-faq' },
+  { t: 'Silhouette Group: Titan Minimal Art (1999 launch, designer)', u: 'https://www.silhouette-group.com/en/stories/titan-minimal-art' },
+  { t: 'Silhouette Group: S-Titanium™ (name of the titanium material)', u: 'https://www.silhouette-group.com/en/stories/s-titanium' },
+  { t: 'Silhouette: Intelligent Design (temples at around 2 grams)', u: 'https://www.silhouette.com/en/stories/intelligent-design' },
+  { t: 'NASA Spinoff (published 2002, worn by astronauts)', u: 'https://spinoff.nasa.gov/node/10248' },
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": canonicalUrl,
+      "url": canonicalUrl,
+      "name": "Silhouette Eyewear",
+      "inLanguage": "en",
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "about": { "@type": "Brand", "name": "Silhouette", "url": "https://www.silhouette.com/" },
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": faqs.map(f => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } })),
+    },
+  ],
+};
+---
+<Layout
+  title="Silhouette Eyewear｜Austrian Eyewear Brand, Authorized Dealer in Xinzhuang｜Beyond Visual Optometry"
+  description="Silhouette is an Austrian eyewear brand founded in 1964, known for Titan Minimal Art: no rim, no screws, no hinges. Key collections, who rimless doesn't suit, and what to know before the lenses are drilled. Beyond Visual is an authorized dealer; see the frames at our Xinzhuang store in New Taipei City."
+  image="/images/og/silhouette-en.png"
+  lang="en"
+  schema={schema}
+>
+  <!-- Hero：圖為主；圖是首屏最大元素，不延遲載入 -->
+  <section class="bg-gradient-to-br from-brand-navy to-[#0f1e33] text-white px-6 md:px-16 py-14 md:py-20">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-5 gap-10 items-center">
+      <div class="lg:col-span-2">
+        <p class="text-brand-gold font-sans font-semibold mb-5" style="font-size:13px;letter-spacing:0.16em">Authorized Silhouette Dealer | Xinzhuang Store</p>
+        <h1 class="font-serif text-white leading-tight mb-6" style="font-size:clamp(30px,4.5vw,48px);font-weight:300">Silhouette eyewear<br /><span class="text-brand-gold">Everything it can do without is gone</span></h1>
+        <p class="text-white/75 mb-8" style="font-size:17px;line-height:1.85">From Austria. Its best-known glasses have no rim, no screws, and no hinges on the temples. We buy directly from the manufacturer, and you can see the frames at our Xinzhuang store.</p>
+        <a href="/en/booking/" data-sil-cta="hero" class="inline-block bg-brand-gold text-brand-navy font-bold px-8 py-3.5 rounded-full hover:bg-brand-gold/90 transition-colors font-sans" style="font-size:15px">Book a Vision Consultation →</a>
+      </div>
+      <figure class="lg:col-span-3">
+        <div class="bg-white rounded-2xl overflow-hidden">
+          <img src={`${IMG}titan-minimal-art-front.webp`} srcset={`${IMG}titan-minimal-art-front-640.webp 640w, ${IMG}titan-minimal-art-front.webp 1080w`} sizes="(max-width: 1023px) 100vw, 660px" width="1080" height="465" alt="Silhouette Titan Minimal Art rimless glasses, with temples and bridge attached straight to the lenses" fetchpriority="high" class="w-full h-auto" />
+        </div>
+        <figcaption class="text-white/50 mt-3" style="font-size:13px">Titan Minimal Art. Image: Silhouette</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 四個數字 -->
+  <section class="px-6 md:px-16 py-10 bg-white border-b border-brand-ink/8">
+    <div class="max-w-6xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-8">
+      {facts.map(f => (
+        <div>
+          <p class="font-serif text-brand-navy mb-1" style="font-size:26px;font-weight:600">{f.n}</p>
+          <p class="text-brand-ink-3" style="font-size:14px;line-height:1.6">{f.t}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- 是什麼品牌＋無鉸鏈怎麼做到 -->
+  <section class="px-6 md:px-16 py-20" style="background:#f7f3ec">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <h2 class="font-serif text-brand-ink mb-6" style="font-size:clamp(24px,3.5vw,36px);font-weight:400">How do the temples work without screws or hinges?</h2>
+        <div class="space-y-5 text-brand-ink-2" style="font-size:17px;line-height:1.85">
+          <p>On ordinary glasses the temples turn on a hinge, and a screw holds the hinge together. Titan Minimal Art, introduced in 1999 and designed by Gerhard Fuchs, uses neither. The metal itself lets the temples open, close and grip your head.</p>
+          <p>The metal is a titanium alloy the company calls S-Titanium™. By the company's own figures it has seven times the elasticity of stainless steel at half the weight, so it springs back after being flexed.</p>
+          <p>No screws also means no tiny screws to work loose. NASA tested Titan Minimal Art and chose it for astronauts; its 2002 write-up gives several reasons, and this is one of them.</p>
+        </div>
+      </div>
+      <figure>
+        <div class="bg-white rounded-2xl overflow-hidden border border-brand-ink/5">
+          <img src={`${IMG}titan-minimal-art-side.webp`} srcset={`${IMG}titan-minimal-art-side-640.webp 640w, ${IMG}titan-minimal-art-side.webp 1080w`} sizes="(max-width: 1023px) 100vw, 550px" width="1080" height="465" alt="Side view of Titan Minimal Art: the temple runs from the lens edge to behind the ear with no hinge" loading="lazy" decoding="async" class="w-full h-auto" />
+        </div>
+        <figcaption class="text-brand-ink-3 mt-3" style="font-size:13px">From the side: no hinge along the temple. Image: Silhouette</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 代表系列 -->
+  <section class="px-6 md:px-16 py-20 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="font-serif text-brand-ink mb-4" style="font-size:clamp(24px,3.5vw,36px);font-weight:400">Not only rimless: four collections to know</h2>
+      <p class="text-brand-ink-3 mb-10" style="font-size:16px;line-height:1.8">We may not have all four in store. For models and colours, go by what is on display at our Xinzhuang store.</p>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {series.map(s => (
+          <div class="rounded-2xl border border-brand-ink/8 overflow-hidden flex flex-col">
+            <img src={`${IMG}${s.img}.webp`} srcset={`${IMG}${s.img}-640.webp 640w, ${IMG}${s.img}.webp 1080w`} sizes="(max-width: 767px) 100vw, 560px" width="1080" height="465" alt={`Silhouette ${s.name}, ${s.type.toLowerCase()} glasses`} loading="lazy" decoding="async" class="w-full h-auto bg-white" />
+            <div class="p-7 border-t border-brand-ink/8 flex-1" style="background:#f7f3ec">
+              <p class="font-sans text-brand-gold font-semibold mb-2" style="font-size:13px;letter-spacing:0.08em">{s.type}</p>
+              <h3 class="font-serif text-brand-navy mb-3" style="font-size:20px;font-weight:600">{s.name}</h3>
+              <p class="text-brand-ink-2" style="font-size:15px;line-height:1.75">{s.desc}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+      <p class="text-brand-ink-3 mt-4" style="font-size:13px">Images: Silhouette</p>
+    </div>
+  </section>
+
+  <!-- 適合／先別急 -->
+  <section class="px-6 md:px-16 py-20" style="background:#eee8da">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="font-serif text-brand-ink mb-10" style="font-size:clamp(24px,3.5vw,36px);font-weight:400">Who rimless suits, and who should think twice</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-2xl p-7">
+          <h3 class="font-serif text-brand-navy mb-4" style="font-size:19px;font-weight:600">Go ahead and try it</h3>
+          <ul class="space-y-3 text-brand-ink-2" style="font-size:16px;line-height:1.75">
+            {suits.map(s => <li class="flex gap-3"><span class="text-brand-gold shrink-0">●</span><span>{s}</span></li>)}
+          </ul>
+        </div>
+        <div class="bg-white rounded-2xl p-7">
+          <h3 class="font-serif text-brand-navy mb-4" style="font-size:19px;font-weight:600">Think it over first</h3>
+          <ul class="space-y-3 text-brand-ink-2" style="font-size:16px;line-height:1.75">
+            {notSuits.map(s => <li class="flex gap-3"><span class="text-brand-ink-3 shrink-0">○</span><span>{s}</span></li>)}
+          </ul>
+        </div>
+      </div>
+      <p class="text-brand-ink-2 mt-8" style="font-size:16px;line-height:1.8">For a side-by-side comparison of rim types, see <a href="/en/blog/rimless-glasses-guide/" class="text-brand-gold underline">our rimless and semi-rimless guide</a>.</p>
+    </div>
+  </section>
+
+  <!-- 鏡片 -->
+  <section class="px-6 md:px-16 py-20 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="font-serif text-brand-ink mb-4" style="font-size:clamp(24px,3.5vw,36px);font-weight:400">Rimless without screws still means drilled lenses</h2>
+      <p class="text-brand-ink-3 mb-10" style="font-size:16px;line-height:1.8">With no rim to hold them, the lenses carry the bridge and temples. Three things to know before you order.</p>
+      <ol class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {lensNotes.map((n, i) => (
+          <li class="rounded-2xl p-7" style="background:#f7f3ec">
+            <p class="font-serif text-brand-gold mb-3" style="font-size:24px;font-weight:600">{i + 1}</p>
+            <h3 class="font-serif text-brand-navy mb-3" style="font-size:18px;font-weight:600">{n.t}</h3>
+            <p class="text-brand-ink-2" style="font-size:15px;line-height:1.75">{n.d}</p>
+          </li>
+        ))}
+      </ol>
+      <p class="text-brand-ink-2 mt-8" style="font-size:16px;line-height:1.8">More on how frame choice and prescription work together: <a href="/en/guide/frames/" class="text-brand-gold underline">The Complete Guide to Choosing Frames</a>.</p>
+    </div>
+  </section>
+
+  <!-- 轉：2 公克沒算鏡片 -->
+  <section class="px-6 md:px-16 py-20 bg-brand-navy text-white">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="font-serif text-white mb-6" style="font-size:clamp(24px,3.5vw,36px);font-weight:300">Those 2 grams don't include your lenses</h2>
+      <div class="space-y-5 text-white/80" style="font-size:17px;line-height:1.85">
+        <p>The 2 grams are the temples alone. The pair you try on in the store also holds display lenses with no prescription, so of course it feels light. With your prescription in it, the lenses get thicker, the weight goes up, and the side view changes. The stronger the prescription, the bigger the difference.</p>
+        <p>So if a pair feels light when you try it on, don't decide yet. Ask our licensed optometry staff to estimate how thick your lenses will be, then look again.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ：畫面與 schema 共用同一個陣列 -->
+  <section class="px-6 md:px-16 py-20" style="background:#f7f3ec">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="font-serif text-brand-ink mb-10" style="font-size:clamp(24px,3.5vw,36px);font-weight:400">Silhouette FAQ</h2>
+      <div class="space-y-8">
+        {faqs.map(f => (
+          <div class="border-b border-brand-ink/8 pb-8">
+            <h3 class="font-serif text-brand-navy mb-3" style="font-size:18px;font-weight:600">Q: {f.q}</h3>
+            <p class="text-brand-ink-2" style="font-size:16px;line-height:1.85">{f.a}</p>
+          </div>
+        ))}
+      </div>
+      <p class="text-brand-ink-3 mb-3" style="font-size:14px">Sources (checked December 28, 2026)</p>
+      <ul class="space-y-2" style="font-size:14px;line-height:1.7">
+        {sources.map(s => <li><a href={s.u} target="_blank" rel="noopener" class="text-brand-ink-2 underline hover:text-brand-gold break-words">{s.t}</a></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="px-6 py-20 text-center" style="background:#1a2f4e">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-serif text-white mb-4" style="font-size:clamp(24px,3.5vw,34px);font-weight:300">See them on your own face in Xinzhuang</h2>
+      <p class="text-white/70 mb-3" style="font-size:16px;line-height:1.8">Bring the glasses you wear now and your prescription. We check whether it suits rimless first, then choose the lens shape and colour with you. When booking, please choose the Xinzhuang store.</p>
+      <p class="text-white/60 mb-8" style="font-size:15px;line-height:1.8">Beyond Visual Optometry (BiYang Optometry)<br />No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City, MRT Xinzhuang Station</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="/en/booking/" data-sil-cta="bottom" class="inline-block bg-brand-gold text-brand-navy font-bold px-8 py-3.5 rounded-full hover:bg-brand-gold/90 transition-colors font-sans" style="font-size:15px">Book a Vision Consultation →</a>
+        <a href="tel:0222066700" class="inline-block border border-white/40 text-white font-semibold px-8 py-3.5 rounded-full hover:bg-white/10 transition-colors font-sans" style="font-size:15px">+886-2-2206-6700</a>
+      </div>
+      <p class="mt-8"><a href="/en/frames/" class="text-white/70 underline hover:text-brand-gold" style="font-size:14px">See our other frame brands</a></p>
+    </div>
+  </section>
+</Layout>
+
+<script>
+  // GA4：這頁的預約點擊（全站 click_booking 照常觸發，這個專供判斷本頁帶來幾次預約點擊）
+  document.querySelectorAll('[data-sil-cta]').forEach(el => {
+    el.addEventListener('click', () => {
+      const g = (window as any).gtag;
+      if (typeof g === 'function') g('event', 'silhouette_click_booking', { event_category: 'Silhouette', event_label: el.getAttribute('data-sil-cta'), page_location: location.href });
+    });
+  });
+</script>

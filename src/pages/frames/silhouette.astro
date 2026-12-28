@@ -1,0 +1,251 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+// 2026-12-28 新增：Silhouette 品牌專頁（老闆指定主打）
+// 事實口徑（老闆 12-28）：授權經銷、直接向原廠進貨、只有新莊店有貨；不可寫獨家／總代理／總經銷；實際進了哪些系列未知，一律寫「以新莊店實際陳列為準」
+// 圖片：silhouette.com 產品圖，老闆確認可用；原廠條款不准裁切或修改，這裡只縮尺寸轉 webp，顯示時也不裁
+// 品牌事實出處列在頁尾「資料來源」，改數字前先回去對
+
+const canonicalUrl = 'https://beyondvisualopt.com/frames/silhouette/';
+const IMG = '/images/frames/silhouette-';
+
+const facts = [
+  { n: '1964 年', t: '創立於奧地利，總部在林茨' },
+  { n: '1999 年', t: '推出 Titan Minimal Art' },
+  { n: '0 顆', t: '全系列鏡架不用螺絲' },
+  { n: '約 2 公克', t: 'Titan Minimal Art 的鈦合金鏡腳，不含鏡片' },
+];
+
+// 代表系列（構造與材料照原廠產品頁）
+const series = [
+  { img: 'titan-minimal-art', name: 'Titan Minimal Art', type: '無框', desc: '鏡腳和鼻橋直接接在鏡片上，鏡片形狀可以另外挑。' },
+  { img: 'nylor-refined', name: 'Nylor Refined', type: '半框', desc: '上緣一道很細的鈦合金框，下緣沒有框。比無框多一點線條，鏡片不必鑽孔。' },
+  { img: 'titanium-reframed', name: 'Titanium Reframed', type: '全框・鈦合金', desc: '鈦合金用雷射切出來的全框，很薄。度數比較深、又不想戴粗框的人，可以先看這一型。' },
+  { img: 'urban-lite', name: 'Urban LITE', type: '全框・SPX®+ 與鈦合金', desc: '框面用原廠自己的塑膠材料 SPX®+，配鈦合金鏡腳，顏色也比較多。' },
+];
+
+const suits = [
+  '中低度數，想要臉上乾淨一點',
+  '戴久了鼻樑、耳朵容易有壓痕，想換輕的框',
+  '平常就用兩隻手摘眼鏡，不戴會收進眼鏡盒',
+];
+const notSuits = [
+  '近視約 600 度以上，無框藏不住鏡片邊緣的厚度，孔的周圍也比較吃力，先看全框款',
+  '習慣單手拉下來、隨手丟進包包，力氣最後都落在鏡片的孔上',
+  '打球、跑步要戴的，請另外配運動框',
+  '戴金屬框起過疹子：原廠標示過敏風險較低，但材料是鈦合金，不是純鈦，先請皮膚科醫師找出原因',
+];
+
+const lensNotes = [
+  { t: '玻璃鏡片，我們不鑽', d: '想用玻璃鏡片，就別選無框款。1.74 折射率高、材質偏脆，要先評估過才鑽。' },
+  { t: '先量好，才鑽孔', d: '瞳距、配鏡高度、前傾角，都要把框戴在臉上量，鑽完就沒得挪了。配多焦點，鏡片形狀還要挑上下夠高的。' },
+  { t: '換度數，鏡片要重做', d: '鏡腳和鼻橋可以留著，鏡片從切割到鑽孔全部重來，舊孔多半對不上。' },
+];
+
+const faqs = [
+  { q: 'Silhouette 就是「詩樂」嗎？', a: '是同一個品牌。「詩樂」是台灣購物平台和部分眼鏡行用的中文名，原廠的台灣網站寫的是 Silhouette。找款式時用英文名加型號，比較不會找錯。' },
+  { q: '板橋店看得到 Silhouette 嗎？', a: '看不到，目前只有新莊店有。想看哪個系列、哪個顏色，出門前先打新莊店 02-2206-6700 問一下。' },
+  { q: 'Silhouette 的鏡腳斷了，要整副換掉嗎？', a: '依原廠說明，不用整副換，鏡腳和其他零件可以單獨更換。你那一款的零件訂不訂得到、要等多久，得看型號，把眼鏡帶來新莊店或先打電話問。' },
+  { q: 'Silhouette 沒有螺絲，是不是就不用調整？', a: '還是要。螺絲鬆脫的問題是沒有了，但鏡腳的角度、鼻墊的位置戴久了一樣會跑掉。沒有鉸鏈的款式，調的是鏡腳金屬彎折的角度，別自己用手扳，拿到店裡讓我們調。' },
+];
+
+const sources = [
+  { t: 'Silhouette 台灣官網：常見問題（創立背景、鈦合金數據、無螺絲、零件更換）', u: 'https://www.silhouette.com/tw/zh-hant/help-faq' },
+  { t: 'Silhouette Group：Titan Minimal Art（1999 年推出、設計師）', u: 'https://www.silhouette-group.com/en/stories/titan-minimal-art' },
+  { t: 'Silhouette Group：S-Titanium™（鈦合金材料名稱）', u: 'https://www.silhouette-group.com/en/stories/s-titanium' },
+  { t: 'Silhouette：Intelligent Design（鏡腳約 2 公克）', u: 'https://www.silhouette.com/en/stories/intelligent-design' },
+  { t: 'NASA Spinoff（2002 年刊登，太空人配戴）', u: 'https://spinoff.nasa.gov/node/10248' },
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": canonicalUrl,
+      "url": canonicalUrl,
+      "name": "Silhouette 眼鏡",
+      "inLanguage": "zh-TW",
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "about": { "@type": "Brand", "name": "Silhouette", "url": "https://www.silhouette.com/" },
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": faqs.map(f => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } })),
+    },
+  ],
+};
+---
+<Layout
+  title="Silhouette 眼鏡｜奧地利眼鏡品牌，新莊授權經銷｜能見度視覺中心"
+  description="Silhouette（詩樂）是 1964 年創立的奧地利眼鏡品牌，代表作 Titan Minimal Art 沒有框、螺絲和鉸鏈。這頁寫了代表系列、哪些度數和習慣不適合、鏡片鑽孔要注意什麼。能見度是授權經銷，實品在新莊店。"
+  image="/images/og/silhouette.png"
+  enPath="/en/frames/silhouette/"
+  schema={schema}
+>
+  <!-- Hero：圖為主；圖是首屏最大元素，不延遲載入 -->
+  <section class="bg-gradient-to-br from-brand-navy to-[#0f1e33] text-white px-6 md:px-16 py-14 md:py-20">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-5 gap-10 items-center">
+      <div class="lg:col-span-2">
+        <p class="text-brand-gold font-sans font-semibold mb-5" style="font-size:13px;letter-spacing:0.16em">Silhouette 授權經銷｜新莊店</p>
+        <h1 class="font-serif text-white leading-tight mb-6" style="font-size:clamp(30px,4.5vw,48px);font-weight:300">Silhouette 眼鏡<br /><span class="text-brand-gold">能拿掉的，都拿掉了</span></h1>
+        <p class="text-white/75 mb-8" style="font-size:17px;line-height:1.85">來自奧地利。最有名的那一款沒有鏡框、沒有螺絲，連鏡腳開合的鉸鏈都省了。我們直接向原廠進貨，實品在新莊店。</p>
+        <a href="/booking/" data-sil-cta="hero" class="inline-block bg-brand-gold text-brand-navy font-bold px-8 py-3.5 rounded-full hover:bg-brand-gold/90 transition-colors font-sans" style="font-size:15px">預約視覺諮詢 →</a>
+      </div>
+      <figure class="lg:col-span-3">
+        <div class="bg-white rounded-2xl overflow-hidden">
+          <img src={`${IMG}titan-minimal-art-front.webp`} srcset={`${IMG}titan-minimal-art-front-640.webp 640w, ${IMG}titan-minimal-art-front.webp 1080w`} sizes="(max-width: 1023px) 100vw, 660px" width="1080" height="465" alt="Silhouette Titan Minimal Art 無框眼鏡，鏡腳與鼻橋直接接在鏡片上" fetchpriority="high" class="w-full h-auto" />
+        </div>
+        <figcaption class="text-white/50 mt-3" style="font-size:13px">Titan Minimal Art。圖片來源：Silhouette</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 四個數字 -->
+  <section class="px-6 md:px-16 py-10 bg-white border-b border-brand-ink/8">
+    <div class="max-w-6xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-8">
+      {facts.map(f => (
+        <div>
+          <p class="font-serif text-brand-navy mb-1" style="font-size:26px;font-weight:600">{f.n}</p>
+          <p class="text-brand-ink-3" style="font-size:14px;line-height:1.6">{f.t}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- 是什麼品牌＋無鉸鏈怎麼做到 -->
+  <section class="px-6 md:px-16 py-20" style="background:#f7f3ec">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <h2 class="font-serif text-brand-ink mb-6" style="font-size:clamp(24px,3.5vw,36px);font-weight:400">沒有螺絲和鉸鏈，鏡腳怎麼開合？</h2>
+        <div class="space-y-5 text-brand-ink-2" style="font-size:17px;line-height:1.85">
+          <p>一般眼鏡的鏡腳靠鉸鏈轉動，鉸鏈再靠螺絲鎖住。1999 年推出的 Titan Minimal Art 兩樣都不用，設計師是 Gerhard Fuchs。鏡腳能開合、夾得住頭，靠的是金屬本身。</p>
+          <p>這種金屬是鈦合金，原廠取名 S-Titanium™。依原廠公布的數字，彈性是不鏽鋼的 7 倍，重量只有一半，彎開了會自己回來。</p>
+          <p>沒有螺絲，也就少了會鬆脫的小零件。NASA 測試後選了 Titan Minimal Art 給太空人戴，2002 年的刊物寫了幾個理由，這是其中一項。</p>
+        </div>
+      </div>
+      <figure>
+        <div class="bg-white rounded-2xl overflow-hidden border border-brand-ink/5">
+          <img src={`${IMG}titan-minimal-art-side.webp`} srcset={`${IMG}titan-minimal-art-side-640.webp 640w, ${IMG}titan-minimal-art-side.webp 1080w`} sizes="(max-width: 1023px) 100vw, 550px" width="1080" height="465" alt="Titan Minimal Art 側面，鏡腳從鏡片邊緣一路延伸到耳後，中間沒有鉸鏈" loading="lazy" decoding="async" class="w-full h-auto" />
+        </div>
+        <figcaption class="text-brand-ink-3 mt-3" style="font-size:13px">從側面看，鏡腳中間沒有鉸鏈。圖片來源：Silhouette</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 代表系列 -->
+  <section class="px-6 md:px-16 py-20 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="font-serif text-brand-ink mb-4" style="font-size:clamp(24px,3.5vw,36px);font-weight:400">不是只有無框：四個代表系列</h2>
+      <p class="text-brand-ink-3 mb-10" style="font-size:16px;line-height:1.8">店裡不一定四個都有，款式和顏色以新莊店實際陳列為準。</p>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {series.map(s => (
+          <div class="rounded-2xl border border-brand-ink/8 overflow-hidden flex flex-col">
+            <img src={`${IMG}${s.img}.webp`} srcset={`${IMG}${s.img}-640.webp 640w, ${IMG}${s.img}.webp 1080w`} sizes="(max-width: 767px) 100vw, 560px" width="1080" height="465" alt={`Silhouette ${s.name} ${s.type}眼鏡`} loading="lazy" decoding="async" class="w-full h-auto bg-white" />
+            <div class="p-7 border-t border-brand-ink/8 flex-1" style="background:#f7f3ec">
+              <p class="font-sans text-brand-gold font-semibold mb-2" style="font-size:13px;letter-spacing:0.08em">{s.type}</p>
+              <h3 class="font-serif text-brand-navy mb-3" style="font-size:20px;font-weight:600">{s.name}</h3>
+              <p class="text-brand-ink-2" style="font-size:15px;line-height:1.75">{s.desc}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+      <p class="text-brand-ink-3 mt-4" style="font-size:13px">圖片來源：Silhouette</p>
+    </div>
+  </section>
+
+  <!-- 適合／先別急 -->
+  <section class="px-6 md:px-16 py-20" style="background:#eee8da">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="font-serif text-brand-ink mb-10" style="font-size:clamp(24px,3.5vw,36px);font-weight:400">無框款適合誰，誰先別急</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-2xl p-7">
+          <h3 class="font-serif text-brand-navy mb-4" style="font-size:19px;font-weight:600">可以先試戴</h3>
+          <ul class="space-y-3 text-brand-ink-2" style="font-size:16px;line-height:1.75">
+            {suits.map(s => <li class="flex gap-3"><span class="text-brand-gold shrink-0">●</span><span>{s}</span></li>)}
+          </ul>
+        </div>
+        <div class="bg-white rounded-2xl p-7">
+          <h3 class="font-serif text-brand-navy mb-4" style="font-size:19px;font-weight:600">先想一下</h3>
+          <ul class="space-y-3 text-brand-ink-2" style="font-size:16px;line-height:1.75">
+            {notSuits.map(s => <li class="flex gap-3"><span class="text-brand-ink-3 shrink-0">○</span><span>{s}</span></li>)}
+          </ul>
+        </div>
+      </div>
+      <p class="text-brand-ink-2 mt-8" style="font-size:16px;line-height:1.8">三種框型的比較表，放在<a href="/blog/rimless-glasses-guide/" class="text-brand-gold underline">無框、半框眼鏡適合我嗎？</a>裡。</p>
+    </div>
+  </section>
+
+  <!-- 鏡片 -->
+  <section class="px-6 md:px-16 py-20 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="font-serif text-brand-ink mb-4" style="font-size:clamp(24px,3.5vw,36px);font-weight:400">無框款不用螺絲，鏡片還是要鑽孔</h2>
+      <p class="text-brand-ink-3 mb-10" style="font-size:16px;line-height:1.8">沒有框撐著，鼻橋和鏡腳都得接在鏡片上，孔就是這樣來的。</p>
+      <ol class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {lensNotes.map((n, i) => (
+          <li class="rounded-2xl p-7" style="background:#f7f3ec">
+            <p class="font-serif text-brand-gold mb-3" style="font-size:24px;font-weight:600">{i + 1}</p>
+            <h3 class="font-serif text-brand-navy mb-3" style="font-size:18px;font-weight:600">{n.t}</h3>
+            <p class="text-brand-ink-2" style="font-size:15px;line-height:1.75">{n.d}</p>
+          </li>
+        ))}
+      </ol>
+      <p class="text-brand-ink-2 mt-8" style="font-size:16px;line-height:1.8">孔位為什麼要抓得那麼準，看<a href="/blog/rimless-lens-drilling-fitting/" class="text-brand-gold underline">無邊框眼鏡的鏡片怎麼裝上去？</a>。</p>
+    </div>
+  </section>
+
+  <!-- 轉：2 公克沒算鏡片 -->
+  <section class="px-6 md:px-16 py-20 bg-brand-navy text-white">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="font-serif text-white mb-6" style="font-size:clamp(24px,3.5vw,36px);font-weight:300">那 2 公克，沒算你的鏡片</h2>
+      <div class="space-y-5 text-white/80" style="font-size:17px;line-height:1.85">
+        <p>2 公克算的只有鏡腳。店裡拿起來試戴的那一副，裝的又是沒有度數的展示片，當然輕。換成你的度數，鏡片會變厚，重量往上加，側面看過去也不是同一個樣子。度數越深，差得越多。</p>
+        <p>所以試戴時覺得輕，還不能算數。請驗光人員照你的度數估一下鏡片大概多厚，再回頭看這副還是不是你要的樣子。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ：畫面與 schema 共用同一個陣列 -->
+  <section class="px-6 md:px-16 py-20" style="background:#f7f3ec">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="font-serif text-brand-ink mb-10" style="font-size:clamp(24px,3.5vw,36px);font-weight:400">Silhouette 眼鏡常見問題</h2>
+      <div class="space-y-8">
+        {faqs.map(f => (
+          <div class="border-b border-brand-ink/8 pb-8">
+            <h3 class="font-serif text-brand-navy mb-3" style="font-size:18px;font-weight:600">Q：{f.q}</h3>
+            <p class="text-brand-ink-2" style="font-size:16px;line-height:1.85">{f.a}</p>
+          </div>
+        ))}
+      </div>
+      <p class="text-brand-ink-3 mb-3" style="font-size:14px">資料來源（2026 年 12 月 28 日查閱）</p>
+      <ul class="space-y-2" style="font-size:14px;line-height:1.7">
+        {sources.map(s => <li><a href={s.u} target="_blank" rel="noopener" class="text-brand-ink-2 underline hover:text-brand-gold break-words">{s.t}</a></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="px-6 py-20 text-center" style="background:#1a2f4e">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-serif text-white mb-4" style="font-size:clamp(24px,3.5vw,34px);font-weight:300">來新莊店，戴在臉上看看</h2>
+      <p class="text-white/70 mb-3" style="font-size:16px;line-height:1.8">現在戴的眼鏡、驗光單，有的話都帶著。先看你的度數合不合適，再挑鏡片形狀和顏色。預約時請選新莊店。</p>
+      <p class="text-white/60 mb-8" style="font-size:15px;line-height:1.8">能見度視覺中心（比泱驗光所）<br />新北市新莊區中正路 419-1 號，捷運新莊站</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="/booking/" data-sil-cta="bottom" class="inline-block bg-brand-gold text-brand-navy font-bold px-8 py-3.5 rounded-full hover:bg-brand-gold/90 transition-colors font-sans" style="font-size:15px">預約視覺諮詢 →</a>
+        <a href="tel:0222066700" class="inline-block border border-white/40 text-white font-semibold px-8 py-3.5 rounded-full hover:bg-white/10 transition-colors font-sans" style="font-size:15px">02-2206-6700</a>
+      </div>
+      <p class="mt-8"><a href="/frames/" class="text-white/70 underline hover:text-brand-gold" style="font-size:14px">看其他鏡框品牌</a></p>
+    </div>
+  </section>
+</Layout>
+
+<script>
+  // GA4：這頁的預約點擊（全站 click_booking 照常觸發，這個專供判斷本頁帶來幾次預約點擊）
+  document.querySelectorAll('[data-sil-cta]').forEach(el => {
+    el.addEventListener('click', () => {
+      const g = (window as any).gtag;
+      if (typeof g === 'function') g('event', 'silhouette_click_booking', { event_category: 'Silhouette', event_label: el.getAttribute('data-sil-cta'), page_location: location.href });
+    });
+  });
+</script>

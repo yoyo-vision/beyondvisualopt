@@ -5,8 +5,9 @@ import Layout from '../layouts/Layout.astro';
 // 刪「不可取代」「正貨」「精通」「視野穩定…著稱」「高性價比」「確保…完整發揮」；選框表刪「-6.00D 配 1.74」與「≥ 28mm」；
 // FAQ 收斂：「自帶精品框可以配嗎」「Lindberg 壞了可以修嗎」與 luxury-frame-lens-guide FAQ 同題、「鏡架多久調一次」與 /services/adjustment/ 同題，三題刪除改導連結；
 // 經銷事實（老闆 10-23）：12 牌經銷，MINAMOTO 源只在新莊店，其他 11 牌兩店都有；產地只寫已確認的 MINAMOTO（鯖江製）、Polaris（台灣）、Sanjiaoti（深圳）
+// 2026-12-28 加 Silhouette（老闆確認：授權經銷、只在新莊店），共 13 牌；主打，獨立一張大卡放第一位、連專頁 /frames/silhouette/
 
-// 經銷鏡框品牌（分三組；不標未確認的產地）
+// 經銷鏡框品牌（分三組；不標未確認的產地；Silhouette 是主打，獨立大卡寫在版面裡）
 const brandGroups = [
   {
     title: '國際品牌',
@@ -18,7 +19,7 @@ const brandGroups = [
     title: 'MINAMOTO 源',
     stores: '新莊店',
     names: ['MINAMOTO 源'],
-    desc: '日本鯖江製作的純鈦鏡框，鉸鏈不用螺絲。MINAMOTO 源只在新莊店，要摸實品得跑一趟新莊。',
+    desc: '日本鯖江製作的純鈦鏡框，鉸鏈不用螺絲。要摸實品得跑一趟新莊。',
     links: [
       { href: '/blog/minamoto-eyewear-brand/', t: 'MINAMOTO 源是什麼品牌？' },
       { href: '/blog/sabae-eyewear/', t: '鯖江眼鏡是什麼？' },
@@ -50,7 +51,7 @@ const faqs = [
   },
   {
     q: '新莊店和板橋店的鏡框品牌一樣嗎？',
-    a: '12 個經銷品牌裡，有 11 個是新莊、板橋兩店都擺的。MINAMOTO 源只在新莊店。想看某個品牌的特定款式，出門前先打電話問那間店。',
+    a: '13 個經銷品牌裡，有 11 個是新莊、板橋兩店都擺的。Silhouette 和 MINAMOTO 源只在新莊店。想看某個品牌的特定款式，出門前先打電話問那間店。',
   },
   {
     q: 'Lindberg、Cartier 這類精品鏡架，在能見度買得到嗎？',
@@ -69,8 +70,8 @@ const schema = {
 };
 ---
 <Layout
-  title="鏡框品牌｜Ray-Ban・OLIVER PEOPLES・BVLGARI・MINAMOTO 源｜能見度視覺中心｜新莊板橋"
-  description="Ray-Ban、OLIVER PEOPLES、BVLGARI、agnès b.、MINAMOTO 源等 12 個鏡框品牌經銷；Lindberg、Cartier 等精品鏡架提供調整維修與自帶框配鏡（非代理）。能見度視覺中心新莊、板橋門市。"
+  title="鏡框品牌｜Silhouette・Ray-Ban・OLIVER PEOPLES・MINAMOTO 源｜能見度視覺中心｜新莊板橋"
+  description="Silhouette、Ray-Ban、OLIVER PEOPLES、BVLGARI、MINAMOTO 源等 13 個鏡框品牌經銷；Lindberg、Cartier 等精品鏡架提供調整維修與自帶框配鏡（非代理）。能見度視覺中心新莊、板橋門市。"
   enPath="/en/frames/"
   schema={schema}
 >
@@ -78,7 +79,7 @@ const schema = {
   <section class="bg-gradient-to-br from-brand-navy to-[#0f1e33] text-white py-20 px-6 text-center">
     <div class="max-w-3xl mx-auto">
       <h1 class="font-serif text-white leading-tight mb-6" style="font-size:clamp(28px,4.5vw,46px);font-weight:300">新莊、板橋可以試戴哪些鏡框品牌？</h1>
-      <p class="text-white/70 mx-auto" style="font-size:17px;line-height:1.85">能見度經銷 12 個鏡框品牌，11 個兩店都有，MINAMOTO 源在新莊店。挑框時，尺寸和度數先過一輪，合適的幾副挑出來，風格再由你決定。</p>
+      <p class="text-white/70 mx-auto" style="font-size:17px;line-height:1.85">能見度經銷 13 個鏡框品牌，11 個兩店都有，Silhouette 和 MINAMOTO 源在新莊店。挑框時，尺寸和度數先過一輪，合適的幾副挑出來，風格再由你決定。</p>
       <p class="text-brand-gold mt-5" style="font-size:14px;letter-spacing:0.08em">蔡司 ZEISS 簽約認證經銷・HOYA 經銷｜能見度視覺中心 新莊 × 板橋</p>
     </div>
   </section>
@@ -88,6 +89,19 @@ const schema = {
     <div class="max-w-5xl mx-auto">
       <h2 class="font-serif text-brand-ink mb-4" style="font-size:clamp(24px,3.5vw,36px);font-weight:400">能見度經銷的鏡框品牌</h2>
       <p class="text-brand-ink-3 mb-10" style="font-size:16px;line-height:1.8">除了下面這些經銷品牌，門市也擺了兒童鏡框、運動框，還有運動綁帶。</p>
+      <!-- 主打：Silhouette 大卡（圖片來源 silhouette.com，不裁切） -->
+      <a href="/frames/silhouette/" class="group grid grid-cols-1 md:grid-cols-2 bg-white rounded-2xl border border-brand-ink/5 overflow-hidden mb-6">
+        <figure class="flex flex-col justify-center">
+          <img src="/images/frames/silhouette-titan-minimal-art-front.webp" srcset="/images/frames/silhouette-titan-minimal-art-front-640.webp 640w, /images/frames/silhouette-titan-minimal-art-front.webp 1080w" sizes="(max-width: 767px) 100vw, 510px" width="1080" height="465" alt="Silhouette Titan Minimal Art 無框眼鏡" loading="lazy" decoding="async" class="w-full h-auto" />
+          <figcaption class="text-brand-ink-3 px-7 pb-4" style="font-size:12px">圖片來源：Silhouette</figcaption>
+        </figure>
+        <div class="p-7 flex flex-col justify-center">
+          <span class="font-sans text-brand-gold font-semibold mb-3" style="font-size:12px;letter-spacing:0.16em">新莊店・授權經銷</span>
+          <h3 class="font-serif text-brand-navy mb-3" style="font-size:22px;font-weight:600">Silhouette</h3>
+          <p class="text-brand-ink-3 mb-4" style="font-size:15px;line-height:1.75">奧地利的眼鏡品牌，代表作 Titan Minimal Art 沒有框，也不用螺絲和鉸鏈。半框、全框也有做。貨是直接向原廠進的，想試戴請到新莊店。</p>
+          <span class="font-sans text-brand-gold group-hover:text-brand-navy transition-colors" style="font-size:14px">認識 Silhouette 眼鏡 →</span>
+        </div>
+      </a>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         {brandGroups.map(g => (
           <div class="bg-white rounded-2xl p-7 border border-brand-ink/5 flex flex-col">

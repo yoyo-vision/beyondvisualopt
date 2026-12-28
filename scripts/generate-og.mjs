@@ -53,13 +53,13 @@ function fitTitle(title) {
 }
 
 // 產生單張圖卡 SVG（lang 決定品牌列與署名文案）
-function cardSvg(title, lang) {
+function cardSvg(title, lang, note) {
   const { size, lines } = fitTitle(title);
   const lineH = size * 1.45;
   const blockH = lines.length * lineH;
   const startY = (H - blockH) / 2 + size * 0.8 + 14; // 垂直置中（微往下讓出品牌列）
   const brand = lang === 'en' ? 'BEYOND VISUAL OPTOMETRY' : '能見度眼鏡行｜能見度視覺中心';
-  const byline = lang === 'en' ? 'Written by Optometrist YoYo · Xinzhuang / Banqiao' : 'YoYo 驗光師 撰寫｜新莊・板橋';
+  const byline = note ?? (lang === 'en' ? 'Written by Optometrist YoYo · Xinzhuang / Banqiao' : 'YoYo 驗光師 撰寫｜新莊・板橋'); // note：頁面類圖卡自訂左下角文字
   const serif = "'Songti TC','Noto Serif TC',Georgia,serif";
   const sans = "'PingFang TC','Helvetica Neue',sans-serif";
   const titleText = lines.map((l, i) =>
@@ -102,10 +102,12 @@ async function run(contentDir, outDir, lang) {
 // 只想產這幾張、不重跑全部文章：node scripts/generate-og.mjs --pages
 const PAGES = [
   { name: 'progressive-lens-view', title: '多焦點視野長怎樣？漸進鏡片視野互動示意' },
+  { name: 'silhouette', title: 'Silhouette 眼鏡：來自奧地利，能拿掉的都拿掉了', note: '授權經銷｜新莊店' },
+  { name: 'silhouette-en', title: 'Silhouette Eyewear: The Austrian Brand Behind Titan Minimal Art', lang: 'en', note: 'Authorized Dealer · Xinzhuang Store' },
 ];
 mkdirSync(join(ROOT, 'public/images/og'), { recursive: true });
 for (const p of PAGES) {
-  await sharp(Buffer.from(cardSvg(p.title, 'zh'))).png({ compressionLevel: 9 }).toFile(join(ROOT, 'public/images/og', `${p.name}.png`));
+  await sharp(Buffer.from(cardSvg(p.title, p.lang ?? 'zh', p.note))).png({ compressionLevel: 9 }).toFile(join(ROOT, 'public/images/og', `${p.name}.png`));
 }
 console.log(`pages: ${PAGES.length} 張 → public/images/og`);
 

@@ -3,6 +3,17 @@ import Layout from '../../layouts/Layout.astro';
 
 const brands = [
   {
+    name: 'Silhouette',
+    origin: 'Xinzhuang store only',
+    type: 'Austrian Eyewear',
+    badge: 'Authorized Dealer',
+    badgeColor: 'bg-brand-navy text-white',
+    highlight: true,
+    desc: 'An Austrian brand best known for Titan Minimal Art, which has no rim, screws or hinges. It also makes semi-rimless and full-rim frames. We buy directly from the manufacturer, and you can see the frames at our Xinzhuang store.',
+    link: { href: '/en/frames/silhouette/', t: 'About Silhouette eyewear' },
+    tags: ['Titan Minimal Art', 'Rimless', 'Titanium alloy'],
+  },
+  {
     name: 'ZEISS',
     origin: 'Germany',
     type: 'Optical Lenses',
@@ -100,7 +111,7 @@ const faqs = [
   },
   {
     q: 'Do the Xinzhuang and Banqiao stores carry the same frame brands?',
-    a: 'Of the 12 frame brands Beyond Visual carries as a dealer, 11 are at both the Xinzhuang and Banqiao stores. MINAMOTO is at the Xinzhuang store only, so please visit Xinzhuang to try it on. If you want to see a specific model from a brand, call that store before you go.',
+    a: 'Of the 13 frame brands Beyond Visual carries as a dealer, 11 are at both the Xinzhuang and Banqiao stores. Silhouette and MINAMOTO are at the Xinzhuang store only, so please visit Xinzhuang to try them on. If you want to see a specific model from a brand, call that store before you go.',
   },
   {
     q: 'Can I buy designer frames like Lindberg or Cartier at Beyond Visual?',
@@ -119,15 +130,15 @@ const schema = {
 };
 ---
 <Layout
-  title="Frame Brands | Ray-Ban · OLIVER PEOPLES · BVLGARI · MINAMOTO | Beyond Visual Optometry | Xinzhuang & Banqiao"
-  description="Dealer for 12 frame brands including Ray-Ban, OLIVER PEOPLES, BVLGARI, agnès b., and MINAMOTO; adjustment, repair and own-frame lens fitting for luxury frames such as Lindberg and Cartier (not an authorized dealer for these). Beyond Visual Optometry, Xinzhuang & Banqiao."
+  title="Frame Brands | Silhouette · Ray-Ban · OLIVER PEOPLES · MINAMOTO | Beyond Visual Optometry | Xinzhuang & Banqiao"
+  description="Dealer for 13 frame brands including Silhouette, Ray-Ban, OLIVER PEOPLES, BVLGARI, and MINAMOTO; adjustment, repair and own-frame lens fitting for luxury frames such as Lindberg and Cartier (not an authorized dealer for these). Beyond Visual Optometry, Xinzhuang & Banqiao."
   lang="en"
   schema={schema}
 >
   <!-- Hero -->
   <section class="bg-brand-navy text-white py-20 px-4 lg:px-[72px] text-center">
     <h1 class="text-4xl font-bold mb-4">Which frame brands can you try on in Xinzhuang and Banqiao?</h1>
-    <p class="text-gray-300 text-lg max-w-2xl mx-auto">Beyond Visual carries 12 frame brands as a dealer: 11 at both stores, with MINAMOTO at the Xinzhuang store. Our licensed optometry staff check the size and your prescription first, then help you choose a style from the frames that fit.</p>
+    <p class="text-gray-300 text-lg max-w-2xl mx-auto">Beyond Visual carries 13 frame brands as a dealer: 11 at both stores, with Silhouette and MINAMOTO at the Xinzhuang store. Our licensed optometry staff check the size and your prescription first, then help you choose a style from the frames that fit.</p>
     <p class="text-brand-gold text-sm mt-4 tracking-wider">Authorized ZEISS Dealer · HOYA Dealer | Beyond Visual Optometry — Xinzhuang × Banqiao</p>
   </section>
 
@@ -145,6 +156,7 @@ const schema = {
             <span class={`text-xs font-semibold px-3 py-1 rounded-full whitespace-nowrap ${brand.badgeColor}`}>{brand.badge}</span>
           </div>
           <p class="text-gray-600 text-sm leading-relaxed flex-1">{brand.desc}</p>
+          {brand.link && <a href={brand.link.href} class="block mt-3 text-sm text-brand-gold hover:text-brand-navy transition-colors">{brand.link.t} →</a>}
           <div class="mt-4 pt-4 border-t border-gray-100 flex flex-wrap gap-2">
             {brand.tags.map(tag => (
               <span class="text-xs bg-white border border-gray-200 text-gray-500 px-2 py-1 rounded-full">{tag}</span>
