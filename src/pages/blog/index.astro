@@ -20,6 +20,10 @@ const recommended = (Array.isArray(popularFile?.zh) ? popularFile.zh : [])
 
 // 分類篩選改用 10 個大分類（src/data/categories.ts），取代舊的 9 個文章標籤
 const catOf = (slug: string) => findCategory(slug)?.cat;
+
+// 站內搜尋只比對標題和摘要，內文才提到的品牌會搜不到（2026-12-29 老闆搜「詩樂」找不到文章）
+// 內文有提到的品牌名另外寫進 data-keywords 讓搜尋比對
+const brandKeywords = (body: string) => (body.includes('Silhouette') ? 'Silhouette 詩樂眼鏡' : '');
 ---
 <Layout
   title="配鏡知識｜YoYo 驗光師專欄｜多焦點鏡片 蔡司鏡片 兒童近視追蹤 高度近視｜能見度視覺中心 × 比泱驗光所 新莊板橋"
@@ -127,6 +131,17 @@ const catOf = (slug: string) => findCategory(slug)?.cat;
         ))}
       </div>
 
+      <!-- 品牌專頁捷徑：搜尋品牌名時才出現，排在文章列表上方 -->
+      <a
+        id="brand-shortcut"
+        href="/frames/silhouette/"
+        data-keywords="silhouette 詩樂眼鏡"
+        class="hidden border border-brand-gold bg-white p-6 mb-5 hover:shadow-md transition-shadow"
+      >
+        <span class="block font-serif text-brand-ink mb-2" style="font-size:18px;line-height:1.5">Silhouette（詩樂）品牌專頁</span>
+        <span class="block text-brand-ink-3 text-sm leading-relaxed">代表系列、哪些度數和習慣不適合、鏡片鑽孔要注意什麼。</span>
+      </a>
+
       <!-- 文章列表 -->
       <div class="space-y-5" id="post-list">
         {posts.map(post => (
@@ -135,6 +150,7 @@ const catOf = (slug: string) => findCategory(slug)?.cat;
             data-tag={catOf(post.slug)?.slug ?? ""}
             data-title={post.data.title}
             data-excerpt={post.data.excerpt}
+            data-keywords={brandKeywords(post.body)}
             class="post-item flex flex-col sm:flex-row gap-5 border border-brand-ink/10 bg-white p-6 hover:shadow-md transition-shadow group"
           >
             <div class="flex-1">
@@ -163,6 +179,7 @@ const catOf = (slug: string) => findCategory(slug)?.cat;
     const items = document.querySelectorAll('.post-item');
     const noResults = document.getElementById('no-results');
     const searchInput = document.getElementById('search-input');
+    const brandShortcut = document.getElementById('brand-shortcut');
 
     let activeTag = 'all';
 
@@ -173,12 +190,17 @@ const catOf = (slug: string) => findCategory(slug)?.cat;
         const tagMatch = activeTag === 'all' || item.getAttribute('data-tag') === activeTag;
         const title = (item.getAttribute('data-title') || '').toLowerCase();
         const excerpt = (item.getAttribute('data-excerpt') || '').toLowerCase();
-        const searchMatch = !query || title.includes(query) || excerpt.includes(query);
+        const keywords = (item.getAttribute('data-keywords') || '').toLowerCase();
+        const searchMatch = !query || title.includes(query) || excerpt.includes(query) || keywords.includes(query);
         const show = tagMatch && searchMatch;
         item.style.display = show ? '' : 'none';
         if (show) visible++;
       });
-      noResults.classList.toggle('hidden', visible > 0);
+      // 打滿兩個字才比對品牌捷徑，避免打一個字母就跳出來
+      const showBrand = query.length >= 2 && brandShortcut.getAttribute('data-keywords').includes(query);
+      brandShortcut.classList.toggle('hidden', !showBrand);
+      brandShortcut.classList.toggle('block', showBrand);
+      noResults.classList.toggle('hidden', visible > 0 || showBrand);
     }
 
     searchInput.addEventListener('input', filterPosts);
