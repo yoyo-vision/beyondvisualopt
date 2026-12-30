@@ -71,7 +71,7 @@ export const CATEGORIES: Category[] = [
       { slug: 'choosing', name: '鏡框怎麼挑', guide: '/guide/frames/', posts: ['frame-face-shape', 'frame-fit-size', 'frame-material-guide'] },
       // 2026-12-29：新增「太重、會滑、會痛」（戴著的眼鏡哪裡不舒服，五篇互連，主篇 glasses-too-heavy）
       { slug: 'comfort', name: '太重、會滑、會痛', posts: ['glasses-too-heavy', 'glasses-slipping-down', 'glasses-nose-marks', 'glasses-ear-pain', 'glasses-weight-grams'] },
-      { slug: 'styles', name: '框型專題', posts: ['rimless-glasses-guide', 'half-rim-glasses-cons', 'rimless-lens-drilling-fitting', 'luxury-frame-lens-guide', 'sports-glasses'] },
+      { slug: 'styles', name: '框型專題', posts: ['classic-frame-shapes', 'rimless-glasses-guide', 'half-rim-glasses-cons', 'rimless-lens-drilling-fitting', 'luxury-frame-lens-guide', 'sports-glasses'] },
       { slug: 'craft', name: '品牌、調整與維修', posts: ['sabae-eyewear', 'minamoto-eyewear-brand', 'frame-adjustment-handcraft', 'glasses-repair'] },
     ],
   },
