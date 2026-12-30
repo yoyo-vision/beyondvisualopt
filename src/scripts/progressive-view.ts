@@ -123,6 +123,15 @@ function aberration(u: number, v: number, m: { dx: number; dy: number }) {
     * (1 - 0.25 * smoothstep(0.32, 0.50, a));
 }
 
+// 鏡片度數由上往下連續加深（0＝看遠、1＝看近），不是一格一格跳；與 shader 的 powerCurve 同一條公式
+const POW_TOP = -0.02, POW_BOT = 0.36; // 開始加深／加到滿的位置（相對配鏡十字）
+const powerCurve = (t: number) => smoothstep(POW_TOP, POW_BOT, t);
+
+// 配鏡高度不對時的離焦量：這個高度需要的度數，減掉鏡片實際給的度數
+function defocusAt(v: number, m: { dy: number }) {
+  return clamp01(Math.abs(powerCurve(v - FC - m.dy) - powerCurve(v - FC)) * 1.9);
+}
+
 // 場景分帶：依「驗配準確」高度劃分，切換對照模式時場景不動、只有鏡片分區移動
 function bandAt(v: number): 0 | 1 | 2 {
   const t = v - FC;
@@ -740,9 +749,7 @@ function createGLRenderer(): GLRenderer | null {
     }
 
     float powerCurve(float t) {
-      float pMid = 0.5 * smoothstep(T_MID - 0.025, T_MID + 0.03, t);
-      float pNear = 0.5 * smoothstep(T_NEAR - 0.025, T_NEAR + 0.03, t);
-      return pMid + pNear;
+      return smoothstep(${POW_TOP.toFixed(3)}, ${POW_BOT.toFixed(3)}, t);
     }
 
     vec4 sampleScene(vec2 uv, float softMix) {
@@ -792,7 +799,7 @@ function createGLRenderer(): GLRenderer | null {
       vec2 axMain = normalize(vec2(side * 0.78, 1.0)) * cssPx;
       vec2 axPerp = vec2(-axMain.y / cssPx.y * cssPx.x, axMain.x / cssPx.x * cssPx.y);
       float minorR = ab * 9.0 + defocus * 7.5;
-      float softMix = smoothstep(0.16, 0.68, max(ab * 0.95, defocus));
+      float softMix = smoothstep(0.16, 0.68, max(ab * 0.95, defocus * 0.7));
 
       vec4 acc = vec4(0.0);
       float wSum = 0.0;
@@ -1059,18 +1066,16 @@ export function mount(root: HTMLElement) {
       const mImgs = mSmall.map(sc => ctx2d(sc).createImageData(gw, gh));
       for (let j = 0; j < gh; j++) {
         const v = (j + 0.5) / gh;
-        const band = bandAt(v);
-        const t = v - (FC + off.dy);
-        const nominal = t < T_MID ? 0 : t < T_NEAR ? 1 : 2;
+        const inFocus = 1 - smoothstep(0.1, 0.8, defocusAt(v, off));
         for (let i = 0; i < gw; i++) {
           const u = (i + 0.5) / gw - 0.5;
           const z = zoneAt(u, v, off);
           const p = (j * gw + i) * 4;
           if (z !== 3) {
-            if (z === band) mImgs[0].data[p + 3] = 255;
+            mImgs[0].data[p + 3] = Math.round(255 * inFocus);
           } else {
             const ab = clamp01(aberration(u, v, off));
-            if (nominal === band) mImgs[0].data[p + 3] = Math.round(255 * Math.pow(1 - ab, 3.5));
+            mImgs[0].data[p + 3] = Math.round(255 * inFocus * Math.pow(1 - ab, 3.5));
             mImgs[u < off.dx ? 1 : 2].data[p + 3] = Math.round(255 * Math.min(1, 0.25 + ab));
           }
         }
@@ -1256,7 +1261,7 @@ export function mount(root: HTMLElement) {
     const v = (gy - Ly) / Lh;
     const z = zoneAt(0, v, MODES[mode]);
     const band = bandAt(v);
-    const clear = z !== 3 && z === band;
+    const clear = z !== 3 && defocusAt(v, MODES[mode]) < 0.25;
     // 法務：前綴「示意」、主詞鎖在「這一區畫面」，避免被讀成對訪客本人的檢測結果
     const s = T.status(T.bands[band], T.zones[z], clear);
     if (s === lastStatus) return;
