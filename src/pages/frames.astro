@@ -7,37 +7,128 @@ import Layout from '../layouts/Layout.astro';
 // 經銷事實（老闆 10-23）：12 牌經銷，MINAMOTO 源只在新莊店，其他 11 牌兩店都有；產地只寫已確認的 MINAMOTO（鯖江製）、Polaris（台灣）、Sanjiaoti（深圳）
 // 2026-12-28 加 Silhouette（老闆確認：授權經銷、只在新莊店），共 13 牌；主打，獨立一張大卡放第一位、連專頁 /frames/silhouette/
 
-// 經銷鏡框品牌（分三組；不標未確認的產地；Silhouette 是主打，獨立大卡寫在版面裡）
-const brandGroups = [
+// 2026-12-30 改寫（老闆：「可以介紹多點，現在做的很單薄」）：13 牌各一段。事實出處見各品牌上方註解：原廠查得到的用原廠，查不到的用代理商或零售頁，都打開讀過
+// 只寫公開事實＋從框型、材質、構造推得出來的配戴原理；店裡有哪些款、哪款好賣一律不寫，款式以現場為準
+// MINAMOTO 舊文「鉸鏈不用螺絲」原廠網站與 2024 型錄都查不到，這頁已拿掉；Orient、STEEPER 對不上公開資料，來歷不寫
+// notes 的 k：臉型和鼻樑／度數深（內容有講到多焦點才寫「度數深、多焦點」）／調整和維修；沒有可靠依據的就不放
+const brands = [
   {
-    title: '國際品牌',
-    stores: '新莊・板橋',
-    names: ['Ray-Ban', 'OLIVER PEOPLES', 'EMPORIO ARMANI', 'BVLGARI', 'agnès b.'],
-    desc: 'Ray-Ban 的經典款、OLIVER PEOPLES 的復古線條、EMPORIO ARMANI 與 BVLGARI 的俐落精緻，到 agnès b. 的法式簡約。五個品牌兩店都擺著。',
+    // 1937：ray-ban.com 商品頁；1952 Wayfarer、1980 年代 Clubmaster：Wikipedia；RX5121F Low Bridge Fit、F／D 字尾（低鼻樑專區 20 款全是）、RX5154 與 RX3447V 可調鼻托：ray-ban.com
+    id: 'ray-ban', name: 'Ray-Ban', stores: '新莊・板橋', from: '美國',
+    intro: '1937 年靠飛行員太陽眼鏡起家，現在屬於 EssilorLuxottica 集團。粗膠框的 Wayfarer 是 1952 年的設計。1980 年代又出了 Clubmaster，上半截粗、下半截細。兩款都有可以裝度數鏡片的版本。',
+    notes: [
+      { k: '臉型和鼻樑', v: '一般版的膠框，鼻墊跟框身連在一起，鼻樑低的話，戴起來位置容易偏低。這時看型號字尾，原廠的低鼻樑版多半是 F 或 D 結尾，像 Wayfarer 光學框的 RX5121F。Clubmaster 和圓形金屬框（Round Metal）的光學款是可調鼻托，間距、角度都能動。' },
+      { k: '度數深', v: 'Wayfarer 的框邊厚，遮得住一部分鏡片邊緣。Clubmaster 下半圈是細金屬，鏡片厚度會從下面露出來。' },
+    ],
   },
   {
-    title: 'MINAMOTO 源',
-    stores: '新莊店',
-    names: ['MINAMOTO 源'],
-    desc: '日本鯖江製作的純鈦鏡框，鉸鏈不用螺絲。要摸實品得跑一趟新莊。',
+    // 1986、洛杉磯：Wikipedia（另有來源寫 1987，故寫 1980 年代）；版型、產地、尺寸、設計來源、尾端商標、鏡腳金屬芯：oliverpeoples.com OV5186／OV5186F／OV5183 商品頁
+    id: 'oliver-peoples', name: 'OLIVER PEOPLES', stores: '新莊・板橋', from: '美國',
+    intro: '1980 年代在洛杉磯創立，走復古路線，商標很小，嵌在鏡腳尾端。代表款 Gregory Peck 是圓框，照著電影《梅岡城故事》主角戴的那副設計。另一款 O\'Malley，靈感來自道奇隊前老闆戴的眼鏡。這兩款原廠標示日本手工製，其他款也有義大利製的，產地要一副一副看。',
+    notes: [
+      { k: '臉型和鼻樑', v: 'Gregory Peck 和 O\'Malley 的一般版，原廠寫明是給高鼻樑的。鼻樑低，就找型號尾巴有 F 的 Gregory Peck-F，那款另外裝了可調鼻托。' },
+      { k: '度數深、多焦點', v: 'Gregory Peck 有 45、47、50 三種鏡片寬度。近視深的，只要寬度還合臉，就往小的挑，鏡片邊會薄一些。圓框上下比扁方框高，配多焦點時，看近的那一段比較放得下。但小尺寸還是要先量過高度。' },
+      { k: '調整和維修', v: '這兩款是板材框，鏡腳裡包著金屬芯，弧度可以加熱重新彎。這要拿到店裡做，別自己在家加熱。' },
+    ],
+  },
+  {
+    // 1981 創立、老鷹標誌、光學框材質：armani.com；EssilorLuxottica 製造：2026-12-16 續約新聞稿
+    id: 'emporio-armani', name: 'EMPORIO ARMANI', stores: '新莊・板橋', from: '義大利',
+    intro: 'Giorgio Armani 在 1981 年推出的支線，標誌是一隻老鷹。眼鏡授權給 EssilorLuxottica 製造，這個集團自己的品牌有 Ray-Ban、OLIVER PEOPLES。光學框大致兩路：線條方正的板材框，和帶雙鼻橋的細金屬框。',
+    notes: [
+      { k: '臉型和鼻樑', v: '方框會讓臉的稜角更明顯，臉本來就方，可以改看圓一點的金屬框。' },
+      { k: '度數深、多焦點', v: '雙鼻橋只是造型，不影響配度數，要看的是鏡圈。配多焦點，看上下夠不夠高；近視深，看左右會不會太寬。' },
+    ],
+  },
+  {
+    // 1884 羅馬：Wikipedia；2024 起 Thélios 製造：fashionunited 2023-05-11 新聞；Serpenti／Octo 光學框：bulgari.com 眼鏡頁、2026 春夏新聞稿
+    id: 'bvlgari', name: 'BVLGARI', stores: '新莊・板橋', from: '義大利',
+    intro: '1884 年在羅馬開業的珠寶品牌，眼鏡的看頭也在珠寶。Serpenti 系列把蛇的造型做在鏡腳上，男款的 Octo 名字來自自家手錶。2024 年起，眼鏡改由跟 BVLGARI 同集團的 Thélios 製造，更早的款式是 Luxottica 做的。',
+    notes: [
+      { k: '臉型和鼻樑', v: '裝飾集中在鏡腳的款式，正面照鏡子看不出來。試戴時轉到側面，看金屬件會不會太搶，臉小的人尤其要看這一眼。' },
+      { k: '調整和維修', v: '鏡腳上有琺瑯或金屬裝飾的那一段不能硬彎，能調的主要是耳後和鼻托。換零件要先看型號，才知道是哪一家做的。' },
+    ],
+  },
+  {
+    // 1975 巴黎：agnesb.com.hk；新興光學授權：sunhingoptical.com 2018 年報，2026-03 新聞稿的配銷商仍是其子公司；日本製系列：2025-05、2026-03 新聞稿
+    id: 'agnes-b', name: 'agnès b.', stores: '新莊・板橋', from: '法國',
+    intro: '1975 年從巴黎一間服裝店開始的品牌。眼鏡授權給香港的新興光學製造，2025 年起另外有一條日本製系列，用板材和鈦。同樣掛 agnès b.，產地不一定相同，在意的話看鏡腳內側的標示。',
+    notes: [
+      { k: '臉型和鼻樑', v: '日本製系列裡有圓框，也有上緣帶一點角度的皇冠框。圓臉的人先試皇冠框，那個角度能替臉拉出一點線條。' },
+      { k: '度數深', v: '細金屬框好看，但蓋不住鏡片邊緣。近視深又喜歡這種風格，就挑鏡片寬度小一點的，或改看板材款。' },
+    ],
+  },
+  {
+    // 夏蒙旗下、99.4% 純鈦、β 鈦、鈦鼻墊與腳套：minamoto-eyewear.com/en/quality、/history；尺寸、板材款、可調鼻托、款名取自黑澤明電影：夏蒙 2024 型錄；鯖江製：老闆 10-23 確認
+    id: 'minamoto', name: 'MINAMOTO 源', stores: '新莊店', from: '日本',
+    intro: '日本鏡框廠夏蒙（Charmant）旗下的品牌，在鯖江製作，不少款式的名字取自黑澤明的電影。主要材料是日本純鈦，需要彈性的地方改用 β 鈦，連鼻墊和鏡腳尾端都是鈦。近年也有鏡圈用板材的款。',
+    notes: [
+      { k: '臉型和鼻樑', v: '多數款式是可調鼻托，寬窄和角度可以照你的鼻樑調。鈦鼻墊不會像矽膠那樣發黃，但比較硬、比較滑，臉容易出油的人要多試戴一會兒。' },
+      { k: '度數深、多焦點', v: '型錄上的鏡片寬度從 44 到 52，小尺寸的多，近視深的人比較好挑。不過鏡圈細，邊緣厚度還是看得到。配多焦點的人，小尺寸反而要留意，上下高度可能不夠，要先量。' },
+    ],
     links: [
       { href: '/blog/minamoto-eyewear-brand/', t: 'MINAMOTO 源是什麼品牌？' },
       { href: '/blog/sabae-eyewear/', t: '鯖江眼鏡是什麼？' },
     ],
   },
   {
-    title: '更多經銷品牌',
-    stores: '新莊・板橋',
-    names: ['MASAKI MATSUSHIMA', 'Polaris', 'Maji', 'Orient', 'STEEPER', 'Sanjiaoti'],
-    desc: 'MASAKI MATSUSHIMA 帶著日本設計師的時尚語彙；Polaris 是台灣品牌，Sanjiaoti 是深圳品牌。這六個品牌兩店都有，輕量、商務、日常的款式都找得到。',
+    // 設計理念、MF-1321 尺寸：masaki-matsushima.jp；Sunreeve（鯖江）經營：sunreeve.jp/company；type S 2016、鈦＋β 鈦、無螺絲：台灣代理商 miinfen.com/masaki-matsushima
+    id: 'masaki-matsushima', name: 'MASAKI MATSUSHIMA', stores: '新莊・板橋', from: '日本',
+    intro: '服裝設計師松島正樹的品牌，眼鏡由總部在鯖江的 Sunreeve 經營。MF 系列的框面有立體切角，從正面一路接到鏡腳，很顯眼。type S 系列走另一頭，用鈦和 β 鈦，不用螺絲，看起來輕薄很多。',
+    notes: [
+      { k: '臉型和鼻樑', v: 'MF 系列有鏡片寬到 58 的款，臉寬、平常嫌鏡框太小的人可以從這裡找。臉窄的人戴，兩側容易空出來。' },
+      { k: '度數深', v: '鏡片一寬，近視的厚邊也跟著留下來。度數深的人，type S 或小一點的尺寸優先。' },
+      { k: '調整和維修', v: 'type S 不用螺絲，鏡腳鬆了不能靠鎖緊解決。別自己扳，先拿到店裡看。' },
+    ],
+  },
+  {
+    // 型號格式與進口商跟店內進貨吻合；日本製、鈦＋板材、β 鈦鏡腳：台灣零售頁 jinju.com.tw MJT-121（標示進口商）；日本品牌、鯖江設計製作：mottoptical.com。原廠網站查不到，創立年不寫
+    id: 'maji', name: 'Maji（MA-JI MASATOMO）', stores: '新莊・板橋', from: '日本',
+    intro: '日本的鈦框品牌，原廠公開的資料不多。拿台灣買得到的圓框 MJT-121 來看，標示是日本製，鈦框搭一圈板材，鏡腳用有彈性的 β 鈦。這只是其中一款，別款的材質和產地，以實物標示為準。',
+    notes: [
+      { k: '度數深', v: '近視深的人可以留意這種金屬配板材圈的款。板材那一圈有厚度，鏡片邊緣比較不顯眼，整副又比全板材輕。' },
+    ],
+  },
+  {
+    // 台灣品牌：老闆確認；無焊點、無螺絲：台灣零售頁 hp-optical.com/polaris。「醫療鋼」「德國專利」不寫（專利已失效）
+    id: 'polaris', name: 'Polaris', stores: '新莊・板橋', from: '台灣',
+    intro: '台灣的鏡框品牌，框是薄鋼片做的。依台灣零售商的介紹，接合的地方不靠焊點，也不用螺絲，正面看過去只剩很細的線條。鋼材多半含鎳，戴金屬飾品會癢的人，先看純鈦或板材。',
+    notes: [
+      { k: '度數深', v: '框薄，鏡片邊就露得多。近視深的話，鏡圈選小一點，側面看過去會差不少。' },
+      { k: '調整和維修', v: '沒有螺絲，會鬆脫的零件就少了。不過壞了也沒辦法換顆螺絲了事，能不能修要看實物。' },
+    ],
+  },
+  {
+    // 深圳：老闆確認；三角形元素、板材款 3016、鈦款 3001／3007 與齒輪造型鏡腳：台灣零售頁 chengshinoptical.net、8bajiazi.wixsite.com
+    id: 'sanjiaoti', name: 'Sanjiaoti', stores: '新莊・板橋', from: '中國・深圳',
+    intro: '深圳的設計品牌，依台灣零售商的介紹，每副框都放了三角形的元素。板材款、鈦款都有，其中幾款的鏡腳做成齒輪的樣子，偏工業風。',
+    notes: [
+      { k: '臉型和鼻樑', v: '造型搶眼，臉小的人先看細框的鈦款。' },
+      { k: '調整和維修', v: '鏡腳有造型零件的款式，能彎的位置比較少，試戴時就要確認耳後勾得住。' },
+    ],
+  },
+  {
+    // OR- 開頭型號在公開資料全部查不到，同名品牌無法確認是同一家，來歷不寫，也不提手錶（法務 12-30）
+    id: 'orient', name: 'Orient', stores: '新莊・板橋',
+    intro: '挑這個牌子，直接看實物。材質和產地看鏡腳內側的標示，看不懂就問驗光人員。',
+    notes: [],
+  },
+  {
+    // 查不到「STEEPER」這個拼法的眼鏡品牌；疑為德國 STEPPER，待門市看實物確認
+    id: 'steeper', name: 'STEEPER', stores: '新莊・板橋',
+    intro: '先看鏡架本身：寬度合不合臉，鼻托調不調得動，裝上你的度數，邊緣會露出多少。',
+    notes: [],
   },
 ];
+
+// 頁內索引：順序同頁面；Silhouette 是主打，獨立大卡寫在版面裡
+const brandIndex = [{ id: 'silhouette', name: 'Silhouette' }, ...brands];
 
 // 依需求挑鏡框（刪「-6.00D 就配 1.74」#8、「≥ 28mm」#23；過敏列帶皮膚科提醒）
 const selectionGuide = [
   { need: '度數深（高度近視）', recommendation: '寬度合臉的前提下，框選小一點', reason: '近視鏡片邊緣厚，框越寬，留在框裡的鏡片邊越厚' },
   { need: '鼻樑、耳朵容易被壓', recommendation: '純鈦或輕量鏡框，搭可調鼻托', reason: '框輕，落在鼻樑和耳朵上的重量就少；鼻托能依鼻型調' },
-  { need: '想要辨識度高的造型', recommendation: 'OLIVER PEOPLES、EMPORIO ARMANI 等設計師款', reason: '款式和線條的選擇多' },
+  { need: '想要辨識度高的造型', recommendation: 'BVLGARI、MASAKI MATSUSHIMA、Sanjiaoti', reason: '部分款式有蛇形鏡腳、立體切角或齒輪鏡腳，特徵明顯' },
   { need: '配漸進多焦點', recommendation: '上下夠深的鏡框', reason: '看近的那一段在鏡片最下方，框太淺就被裁掉' },
   { need: '戴金屬框皮膚會有反應', recommendation: '純鈦或醋酸纖維板材', reason: '純鈦不含鎳，過敏風險較低；皮膚反應持續，請給皮膚科醫師看' },
   { need: '打球、跑步時戴', recommendation: '運動框、可調鼻托，需要時加運動綁帶', reason: '跑跳時框不能晃；弧度包得深的框，裝度數鏡片之前先評估' },
@@ -88,9 +179,17 @@ const schema = {
   <section class="px-6 md:px-16 py-20" style="background:#f7f3ec">
     <div class="max-w-5xl mx-auto">
       <h2 class="font-serif text-brand-ink mb-4" style="font-size:clamp(24px,3.5vw,36px);font-weight:400">能見度經銷的鏡框品牌</h2>
-      <p class="text-brand-ink-3 mb-10" style="font-size:16px;line-height:1.8">除了下面這些經銷品牌，門市也擺了兒童鏡框、運動框，還有運動綁帶。</p>
+      <div class="space-y-4 text-brand-ink-2 mb-8" style="font-size:17px;line-height:1.85">
+        <p>挑品牌之前，先認鼻托的種類。兩片小墊子裝在金屬細腿上的，高低、寬窄都調得動。鼻墊跟框身連成一體的，高低大致固定，試戴時就要看準。查得到的寫在各品牌下面，沒寫的，試戴時看一眼就認得出來。</p>
+        <p>店裡的鏡框一直在換，下面提到的型號不一定都在，款式以現場為準。</p>
+      </div>
+      <nav aria-label="鏡框品牌索引" class="flex flex-wrap gap-2 mb-10">
+        {brandIndex.map(b => (
+          <a href={`#${b.id}`} class="font-sans bg-white border border-brand-ink/10 text-brand-navy hover:border-brand-gold px-4 py-2 rounded-full transition-colors" style="font-size:14px">{b.name}</a>
+        ))}
+      </nav>
       <!-- 主打：Silhouette 大卡（圖片來源 silhouette.com，不裁切） -->
-      <a href="/frames/silhouette/" class="group grid grid-cols-1 md:grid-cols-2 bg-white rounded-2xl border border-brand-ink/5 overflow-hidden mb-6">
+      <a id="silhouette" href="/frames/silhouette/" class="scroll-mt-24 group grid grid-cols-1 md:grid-cols-2 bg-white rounded-2xl border border-brand-ink/5 overflow-hidden mb-6">
         <figure class="flex flex-col justify-center">
           <img src="/images/frames/silhouette-titan-minimal-art-front.webp" srcset="/images/frames/silhouette-titan-minimal-art-front-640.webp 640w, /images/frames/silhouette-titan-minimal-art-front.webp 1080w" sizes="(max-width: 767px) 100vw, 510px" width="1080" height="465" alt="Silhouette Titan Minimal Art 無框眼鏡" loading="lazy" decoding="async" class="w-full h-auto" />
           <figcaption class="text-brand-ink-3 px-7 pb-4" style="font-size:12px">圖片來源：Silhouette</figcaption>
@@ -98,30 +197,41 @@ const schema = {
         <div class="p-7 flex flex-col justify-center">
           <span class="font-sans text-brand-gold font-semibold mb-3" style="font-size:12px;letter-spacing:0.16em">新莊店・授權經銷</span>
           <h3 class="font-serif text-brand-navy mb-3" style="font-size:22px;font-weight:600">Silhouette</h3>
-          <p class="text-brand-ink-3 mb-4" style="font-size:15px;line-height:1.75">奧地利的眼鏡品牌，代表作 Titan Minimal Art 沒有框，也不用螺絲和鉸鏈。半框、全框也有做。貨是直接向原廠進的，想試戴請到新莊店。</p>
+          <p class="text-brand-ink-3 mb-4" style="font-size:15px;line-height:1.75">1964 年創立的奧地利品牌，代表作 Titan Minimal Art 沒有框，也不用螺絲和鉸鏈。少了框，鏡片邊緣的厚度藏不住，還得在鏡片上鑽孔。近視約 600 度以上的人，先看它的全框款。貨是直接向原廠進的，想試戴請到新莊店。</p>
           <span class="font-sans text-brand-gold group-hover:text-brand-navy transition-colors" style="font-size:14px">認識 Silhouette 眼鏡 →</span>
         </div>
       </a>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        {brandGroups.map(g => (
-          <div class="bg-white rounded-2xl p-7 border border-brand-ink/5 flex flex-col">
-            <span class="font-sans text-brand-gold font-semibold tracking-widest mb-3" style="font-size:12px;letter-spacing:0.16em">{g.stores}</span>
-            <h3 class="font-serif text-brand-navy mb-3" style="font-size:19px;font-weight:600">{g.title}</h3>
-            <p class="text-brand-ink-3 mb-4 flex-1" style="font-size:15px;line-height:1.75">{g.desc}</p>
-            {g.links && (
-              <div class="mb-4 space-y-1">
-                {g.links.map(l => <a href={l.href} class="block font-sans text-brand-gold hover:text-brand-navy transition-colors" style="font-size:14px">{l.t} →</a>)}
-              </div>
-            )}
-            <div class="pt-4 border-t border-brand-ink/8 flex flex-wrap gap-2">
-              {g.names.map(n => (
-                <span class="text-xs bg-brand-paper border border-brand-ink/10 text-brand-ink-2 px-2 py-1 rounded-full">{n}</span>
-              ))}
+      <!-- 其他 12 牌：每牌一張卡，左邊品牌名、右邊介紹；有授權的實拍進來後，圖放左欄品牌名下方 -->
+      <div class="space-y-6">
+        {brands.map(b => (
+          <article id={b.id} class="scroll-mt-24 bg-white rounded-2xl p-7 md:p-9 border border-brand-ink/5 grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-8">
+            <div>
+              <span class="block font-sans text-brand-gold font-semibold mb-2" style="font-size:12px;letter-spacing:0.16em">{b.stores}</span>
+              <h3 class="font-serif text-brand-navy" style="font-size:21px;font-weight:600;line-height:1.4">{b.name}</h3>
+              {b.from && <p class="font-sans text-brand-ink-3 mt-1" style="font-size:14px">品牌發源：{b.from}</p>}
             </div>
-          </div>
+            <div class="md:col-span-3 text-brand-ink-2" style="font-size:16px;line-height:1.85">
+              <p>{b.intro}</p>
+              {b.notes.length > 0 && (
+                <dl class="mt-5 pt-5 border-t border-brand-ink/8 space-y-4">
+                  {b.notes.map(n => (
+                    <div>
+                      <dt class="font-semibold text-brand-navy" style="font-size:15px">{n.k}</dt>
+                      <dd>{n.v}</dd>
+                    </div>
+                  ))}
+                </dl>
+              )}
+              {b.links && (
+                <div class="mt-5 space-y-1">
+                  {b.links.map(l => <a href={l.href} class="block font-sans text-brand-gold hover:text-brand-navy transition-colors" style="font-size:14px">{l.t} →</a>)}
+                </div>
+              )}
+            </div>
+          </article>
         ))}
       </div>
-      <p class="text-brand-ink-2 mt-8" style="font-size:16px;line-height:1.8">兒童鏡框怎麼挑，見<a href="/blog/children-frames-guide/" class="text-brand-gold underline">兒童鏡架怎麼選？</a>；運動時戴的框，鼻托和綁帶怎麼挑，看<a href="/blog/sports-glasses/" class="text-brand-gold underline">運動眼鏡怎麼配？</a>。</p>
+      <p class="text-brand-ink-2 mt-8" style="font-size:16px;line-height:1.8">除了這 13 個品牌，門市也擺了兒童鏡框、運動框，還有運動綁帶。兒童鏡框怎麼挑，見<a href="/blog/children-frames-guide/" class="text-brand-gold underline">兒童鏡架怎麼選？</a>；運動時戴的框，鼻托和綁帶怎麼挑，看<a href="/blog/sports-glasses/" class="text-brand-gold underline">運動眼鏡怎麼配？</a>。</p>
     </div>
   </section>
 
