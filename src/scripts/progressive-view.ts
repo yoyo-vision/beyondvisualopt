@@ -12,6 +12,7 @@
 //   畫布 touch-action:none 寫在元件 CSS，手指拖曳才不會捲動頁面
 
 type Mode = 'fit' | 'low' | 'pd';
+type Level = 'low' | 'mid' | 'high';
 type Zone = 0 | 1 | 2 | 3; // 0 遠用區、1 中距離通道、2 近用區、3 兩側模糊區
 
 // 三種對照：dx＝通道相對瞳孔的橫向偏移、dy＝分區相對瞳孔往下偏移（以鏡片寬高為單位）
@@ -26,9 +27,16 @@ const MODES: Record<Mode, { dx: number; dy: number }> = {
 const FC = 0.34;        // 配鏡十字高度＝驗配準確時瞳孔平視的位置
 const T_MID = 0.03;     // 遠用區下緣（相對配鏡十字）
 const T_NEAR = 0.25;    // 近用區起點（相對配鏡十字）
-const CORR = 0.068;     // 中距離通道半寬
-const NEAR_HW = 0.17;   // 近用區最寬處半寬
-const EDGE_RISE = 0.30; // 遠用區下緣往兩側弧形上揚的幅度
+// 設計等級：只改清楚範圍的寬窄，差異刻意放大方便對照，不是任何鏡片的實測值
+// 法務（2026-12-30）：三級只能差在清楚範圍的寬窄；模糊輕重要相同，低等級的遠用區兩側也不可明顯起霧
+// corr＝中距離通道半寬、near＝近用區最寬處半寬、rise＝兩側模糊區往上擴的幅度（low＝預設，英文頁也用這級）
+// 法務（2026-12-30）：「高」已是上限，corr ≤ 0.15、near ≤ 0.37、rise ≥ 0.08；調等級比例要回送法務
+const LEVELS: Record<Level, { corr: number; near: number; rise: number }> = {
+  low: { corr: 0.068, near: 0.17, rise: 0.28 },
+  mid: { corr: 0.105, near: 0.265, rise: 0.17 },
+  high: { corr: 0.15, near: 0.37, rise: 0.08 }, // corr 要小於 MODES.pd.dx，「瞳距沒對準」才會落在模糊區
+};
+let { corr: CORR, near: NEAR_HW, rise: EDGE_RISE } = LEVELS.low;
 const ROUND = 0.075;    // 盲區靠通道轉角的圓弧半徑
 
 // ── 中英文字串（英文頁在 #pv-root 加 data-pv-lang="en"；mount 時切換，場景與標籤都讀 T）──
@@ -105,9 +113,14 @@ function zoneAt(u: number, v: number, m: { dx: number; dy: number }): Zone {
   return t < T_MID ? 0 : t < T_NEAR ? 1 : 2;
 }
 
-// 盲區像差深度 0～1（用於疊層著色與 2D 降級版）
+// 某一點的模糊輕重（照漸進片散光分布的走勢，與 shader 的 blurDepth 同一條公式）：
+//   邊界內側就開始起霧、往外漸重；電腦到手機高度的兩側最重；往遠用區、最下緣與鏡片外緣轉輕
 function aberration(u: number, v: number, m: { dx: number; dy: number }) {
-  return clamp01(lobe(u, v, m) / 0.16);
+  const t = v - (FC + m.dy);
+  const a = Math.abs(u - m.dx);
+  return smoothstep(-0.03, 0.19, lobe(u, v, m))
+    * smoothstep(-0.34, 0.10, t) * (1 - 0.32 * smoothstep(0.34, 0.66, t))
+    * (1 - 0.25 * smoothstep(0.32, 0.50, a));
 }
 
 // 場景分帶：依「驗配準確」高度劃分，切換對照模式時場景不動、只有鏡片分區移動
@@ -613,7 +626,7 @@ function traceIsoContour(
   for (const sd of [-1, 1]) {
     // 從鏡片外側邊緣出發，二分法找出上緣弧線起點
     const uStart = off.dx + sd * 0.56;
-    let lo = -0.25, hi = 0.9;
+    let lo = -0.7, hi = 0.9; // 起點往上找夠遠，模糊區上緣高過鏡片頂端時也畫得出來
     if (f(uStart, lo) * f(uStart, hi) > 0) continue;
     for (let it = 0; it < 14; it++) {
       const mid = (lo + hi) * 0.5;
@@ -699,26 +712,31 @@ function createGLRenderer(): GLRenderer | null {
     uniform vec2 uModeOff;
     uniform vec2 uCssSize;
     uniform float uSwimVel;
+    uniform vec3 uLevel; // 設計等級：x＝通道半寬、y＝近用區半寬、z＝模糊區上擴幅度
     varying vec2 vUv;
 
     const float FC = ${FC.toFixed(3)};
     const float T_MID = ${T_MID.toFixed(3)};
     const float T_NEAR = ${T_NEAR.toFixed(3)};
-    const float CORR = ${CORR.toFixed(4)};
-    const float NEAR_HW = ${NEAR_HW.toFixed(3)};
-    const float EDGE_RISE = ${EDGE_RISE.toFixed(3)};
     const float ROUND = ${ROUND.toFixed(4)};
 
     float lobeVal(float u, float v, vec2 off) {
       float t = v - (FC + off.y);
       float a = abs(u - off.x);
-      float x = max(0.0, a - CORR) / 0.43;
-      float fEdge = T_MID - EDGE_RISE * (x <= 0.0001 ? 0.0 : pow(x, 1.35));
-      float cHW = CORR + (NEAR_HW - CORR) * smoothstep(T_NEAR - 0.03, T_NEAR + 0.23, t);
+      float x = max(0.0, a - uLevel.x) / 0.43;
+      float fEdge = T_MID - uLevel.z * (x <= 0.0001 ? 0.0 : pow(x, 1.35));
+      float cHW = uLevel.x + (uLevel.y - uLevel.x) * smoothstep(T_NEAR - 0.03, T_NEAR + 0.23, t);
       float d1 = t - fEdge;
       float d2 = a - cHW;
       float h = clamp(0.5 + 0.5 * (d2 - d1) / ROUND, 0.0, 1.0);
       return d2 + (d1 - d2) * h - ROUND * h * (1.0 - h);
+    }
+
+    // 與 aberration() 同一條公式，改一邊要一起改
+    float blurDepth(float lv, float t, float a) {
+      return smoothstep(-0.03, 0.19, lv)
+        * smoothstep(-0.34, 0.10, t) * (1.0 - 0.32 * smoothstep(0.34, 0.66, t))
+        * (1.0 - 0.25 * smoothstep(0.32, 0.50, a));
     }
 
     float powerCurve(float t) {
@@ -742,8 +760,8 @@ function createGLRenderer(): GLRenderer | null {
       float side = duC < 0.0 ? -1.0 : 1.0;
 
       float lv = lobeVal(u, v, uModeOff);
-      float abRaw = clamp(lv / 0.20, 0.0, 1.0);
-      float ab = abRaw * abRaw * (3.0 - 2.0 * abRaw);
+      float abRaw = blurDepth(lv, t, abs(duC));
+      float ab = abRaw;
 
       // 鏡片度數與場景物距的對位差（驗配偏低時看電腦、看手機會進到離焦區）
       float lensPow = powerCurve(t);
@@ -753,7 +771,7 @@ function createGLRenderer(): GLRenderer | null {
       // 近用區微幅正度數放大＋盲區深度傾斜／曲率扭曲＋轉頭游動感
       float vert = smoothstep(-0.04, 0.50, t);
       float abWarp = abRaw <= 0.0001 ? 0.0 : pow(abRaw, 1.15);
-      float nearMag = 0.022 * smoothstep(T_MID, T_NEAR + 0.14, t) * (1.0 - 0.45 * ab);
+      float nearMag = 0.022 * smoothstep(T_MID, T_NEAR + 0.14, t) * (1.0 - 0.45 * min(ab, 1.0));
       float skewX = side * abWarp * (0.030 * (t - 0.05) + 0.024 * vert)
                   + uSwimVel * (0.055 * abWarp * (0.35 + 0.65 * vert));
       float skewY = -side * abWarp * (0.022 + 0.020 * vert) * (0.55 + 0.45 * sin(abs(duC) * 7.5))
@@ -763,7 +781,7 @@ function createGLRenderer(): GLRenderer | null {
       vec2 centerOffset = (vUv - vec2(0.5 + uModeOff.x, FC + uModeOff.y)) * nearMag;
       vec2 sampleUv = clamp(baseUv - centerOffset * uLensRect.zw + vec2(skewX, skewY), 0.001, 0.999);
 
-      float streakR = ab * 19.0 + defocus * 7.5;
+      float streakR = ab * 17.0 + defocus * 7.5;
       if (streakR < 0.25) {
         gl_FragColor = texture2D(uSharp, sampleUv);
         return;
@@ -773,31 +791,25 @@ function createGLRenderer(): GLRenderer | null {
       vec2 cssPx = vec2(1.0 / uCssSize.x, 1.0 / uCssSize.y);
       vec2 axMain = normalize(vec2(side * 0.78, 1.0)) * cssPx;
       vec2 axPerp = vec2(-axMain.y / cssPx.y * cssPx.x, axMain.x / cssPx.x * cssPx.y);
-      float minorR = ab * 4.5 + defocus * 7.5;
+      float minorR = ab * 9.0 + defocus * 7.5;
       float softMix = smoothstep(0.16, 0.68, max(ab * 0.95, defocus));
 
       vec4 acc = vec4(0.0);
       float wSum = 0.0;
 
-      // 主散光軸 9 點對稱高斯採樣（無雙重鬼影）
-      for (int i = -4; i <= 4; i++) {
-        float s = float(i) * 0.25;
-        float w = exp(-2.2 * s * s);
-        vec2 uvTap = clamp(sampleUv + axMain * (s * streakR), 0.001, 0.999);
-        acc += sampleScene(uvTap, softMix) * w;
-        wSum += w;
-      }
-      // 垂直副軸 4 點採樣（呈現真實楕圓散光核）
-      for (int j = -2; j <= 2; j++) {
-        if (j == 0) continue;
-        float s = float(j) * 0.5;
-        float w = 0.52 * exp(-2.2 * s * s);
-        vec2 uvTap = clamp(sampleUv + axPerp * (s * minorR), 0.001, 0.999);
+      // 橢圓形模糊核：20 點黃金角螺旋填滿整個橢圓，文字糊成一片而不是拖出重影
+      for (int i = 0; i < 20; i++) {
+        float r = sqrt((float(i) + 0.5) / 20.0);
+        float th = float(i) * 2.39996;
+        float w = exp(-1.1 * r * r);
+        vec2 uvTap = clamp(sampleUv + axMain * (cos(th) * r * streakR) + axPerp * (sin(th) * r * minorR), 0.001, 0.999);
         acc += sampleScene(uvTap, softMix) * w;
         wSum += w;
       }
 
-      gl_FragColor = acc / wSum;
+      vec3 col = acc.rgb / wSum;
+      // 光線散開後對比略降（像起薄霧），不把盲區壓暗
+      gl_FragColor = vec4(mix(col, vec3(0.80), 0.10 * min(ab, 1.0)), 1.0);
     }
   `;
 
@@ -842,6 +854,7 @@ function createGLRenderer(): GLRenderer | null {
     const uModeOff = gl.getUniformLocation(prog, 'uModeOff');
     const uCssSize = gl.getUniformLocation(prog, 'uCssSize');
     const uSwimVel = gl.getUniformLocation(prog, 'uSwimVel');
+    const uLevel = gl.getUniformLocation(prog, 'uLevel');
 
     return {
       canvas: glCanvas,
@@ -863,6 +876,7 @@ function createGLRenderer(): GLRenderer | null {
         gl.uniform2f(uModeOff, off.dx, off.dy);
         gl.uniform2f(uCssSize, rectNorm[2] > 0 ? lw / rectNorm[2] : lw, rectNorm[3] > 0 ? lh / rectNorm[3] : lh);
         gl.uniform1f(uSwimVel, swimVel);
+        gl.uniform3f(uLevel, CORR, NEAR_HW, EDGE_RISE);
         gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
       },
     };
@@ -904,6 +918,8 @@ export function mount(root: HTMLElement) {
   const statusEl = root.querySelector<HTMLElement>('[data-pv-status]');
   const captionEl = root.querySelector<HTMLElement>('[data-pv-desc]');
   const buttons = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-pv-mode]'));
+  const levelButtons = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-pv-level]'));
+  const levelCaptionEl = root.querySelector<HTMLElement>('[data-pv-level-desc]');
   const hint = root.querySelector<HTMLElement>('[data-pv-hint]');
   const ctx = ctx2d(canvas);
   const glRenderer = createGLRenderer();
@@ -941,53 +957,26 @@ export function mount(root: HTMLElement) {
     const c = makeCanvas(Lw * dpr, Lh * dpr);
     const x = ctx2d(c);
 
-    // 盲區漸層著色（藏藍，越往深處越明顯，讓弧形盲區輪廓一目了然）
     const gw = 140, gh = Math.round((140 * Lh) / Lw);
-    const tintSmall = makeCanvas(gw, gh);
-    const tx = ctx2d(tintSmall);
-    const img = tx.createImageData(gw, gh);
-    for (let j = 0; j < gh; j++) {
-      const v = (j + 0.5) / gh;
-      for (let i = 0; i < gw; i++) {
-        const u = (i + 0.5) / gw - 0.5;
-        const lv = lobe(u, v, off);
-        if (lv <= 0) continue;
-        const ab = clamp01(lv / 0.16);
-        const p = (j * gw + i) * 4;
-        img.data[p] = 26;
-        img.data[p + 1] = 47;
-        img.data[p + 2] = 78;
-        img.data[p + 3] = Math.round(255 * (0.06 + 0.18 * Math.pow(ab, 0.85)));
-      }
-    }
-    tx.putImageData(img, 0, 0);
 
     x.save();
     x.scale(dpr, dpr);
     lensPath(x, 0, 0, Lw, Lh);
     x.clip();
-    x.imageSmoothingEnabled = true;
-    x.drawImage(tintSmall, 0, 0, Lw, Lh);
 
     const P = (u: number, v: number): [number, number] => [(u + 0.5) * Lw, v * Lh];
     const f = FC + off.dy;
 
-    // 內層散光漸重等高線（細淡金色，表現盲區越深像差越重）
+    // 清楚範圍的邊界：細虛線只當輔助標示，實際的模糊是漸層、沒有硬邊界
     x.lineCap = 'round';
     x.lineJoin = 'round';
     x.setLineDash([]);
-    x.strokeStyle = 'rgba(201,168,76,0.34)';
-    x.lineWidth = 1;
-    traceIsoContour(x, off, 0.045, P);
-    traceIsoContour(x, off, 0.10, P);
-
-    // 主邊界線：深藏藍底描邊＋品牌金虛線，確保淺色天空或螢幕上都清晰
-    x.strokeStyle = 'rgba(15,30,51,0.48)';
-    x.lineWidth = 3;
+    x.strokeStyle = 'rgba(15,30,51,0.30)';
+    x.lineWidth = 2.2;
     traceIsoContour(x, off, 0, P);
-    x.setLineDash([6, 4]);
-    x.strokeStyle = 'rgba(201,168,76,0.96)';
-    x.lineWidth = 1.6;
+    x.setLineDash([3, 6]);
+    x.strokeStyle = 'rgba(201,168,76,0.95)';
+    x.lineWidth = 1.3;
     traceIsoContour(x, off, 0, P);
     x.setLineDash([]);
 
@@ -1034,7 +1023,18 @@ export function mount(root: HTMLElement) {
     label(T.labels[1], corrLabelU, corrV, corrToLeft ? 'right' : 'left');
 
     // 近用區標籤放在手機右側（置中會壓到手機畫面上的對話泡泡）
-    label(T.labels[2], off.dx + 0.135, Math.min(0.92, f + T_NEAR + 0.22), 'left');
+    // 近用區夠寬就標在裡面；較窄時標在外側、用細線引出，避免標籤落在模糊區被誤認
+    const nearV = Math.min(0.92, f + T_NEAR + 0.22);
+    if (NEAR_HW > 0.25 || off.dx > 0.05) {
+      label(T.labels[2], off.dx + 0.135, nearV, 'left');
+    } else {
+      const [nx0, ny0] = P(off.dx + NEAR_HW - 0.02, nearV);
+      const [nx1, ny1] = P(off.dx + NEAR_HW + 0.025, nearV);
+      x.strokeStyle = 'rgba(245,232,196,0.85)';
+      x.lineWidth = 1.2;
+      x.beginPath(); x.moveTo(nx0, ny0); x.lineTo(nx1, ny1); x.stroke();
+      label(T.labels[2], off.dx + NEAR_HW + 0.035, nearV, 'left');
+    }
     label(T.labels[3], off.dx > 0.05 ? -0.25 : -0.30, Math.min(0.84, f + T_MID + 0.19));
 
     // 眼睛平視高度參考線（固定於鏡框內瞳孔預設高度，方便對照低驗配偏移）
@@ -1069,7 +1069,7 @@ export function mount(root: HTMLElement) {
           if (z !== 3) {
             if (z === band) mImgs[0].data[p + 3] = 255;
           } else {
-            const ab = aberration(u, v, off);
+            const ab = clamp01(aberration(u, v, off));
             if (nominal === band) mImgs[0].data[p + 3] = Math.round(255 * Math.pow(1 - ab, 3.5));
             mImgs[u < off.dx ? 1 : 2].data[p + 3] = Math.round(255 * Math.min(1, 0.25 + ab));
           }
@@ -1126,15 +1126,20 @@ export function mount(root: HTMLElement) {
       tmp = makeCanvas(Lw * dpr, Lh * dpr);
     }
 
-    (Object.keys(overlays) as Mode[]).forEach(k => delete overlays[k]);
-    (Object.keys(fallbackMasks) as Mode[]).forEach(k => delete fallbackMasks[k]);
-    buildOverlay(mode);
+    rebuildOverlay();
 
     gx = ratioX * W;
     gy = ratioY >= 0 ? ratioY * H : b1 + (b2 - b1) * 0.5; // 預設視線落在電腦螢幕
     prevGx = gx;
     clampGaze();
     draw();
+  }
+
+  // 清掉已算好的分區圖層，照目前的尺寸與設計等級重算
+  function rebuildOverlay() {
+    (Object.keys(overlays) as Mode[]).forEach(k => delete overlays[k]);
+    (Object.keys(fallbackMasks) as Mode[]).forEach(k => delete fallbackMasks[k]);
+    buildOverlay(mode);
   }
 
   function clampGaze() {
@@ -1318,6 +1323,20 @@ export function mount(root: HTMLElement) {
       buttons.forEach(o => o.setAttribute('aria-pressed', String(o === b)));
       if (captionEl) captionEl.textContent = b.dataset.pvCaption || '';
       track('pview_toggle_fit', { fit_mode: m });
+      schedule();
+    });
+  });
+
+  // 設計等級按鈕（英文頁沒有這組，維持 low）
+  levelButtons.forEach(b => {
+    b.addEventListener('click', () => {
+      const lv = b.dataset.pvLevel as Level;
+      if (!LEVELS[lv] || b.getAttribute('aria-pressed') === 'true') return;
+      ({ corr: CORR, near: NEAR_HW, rise: EDGE_RISE } = LEVELS[lv]);
+      rebuildOverlay();
+      levelButtons.forEach(o => o.setAttribute('aria-pressed', String(o === b)));
+      if (levelCaptionEl) levelCaptionEl.textContent = b.dataset.pvCaption || '';
+      track('pview_toggle_level', { lens_level: lv });
       schedule();
     });
   });

@@ -14,11 +14,19 @@ const PARENT = '/guide/progressive-lens/';
 const MODE_BUTTONS = [
   { mode: 'fit', label: '驗配準確', caption: '配鏡十字對準瞳孔：平視看遠處、眼睛稍往下看電腦、再往下看手機，視線剛好各自落在對應的那一區。' },
   { mode: 'low', label: '配鏡高度偏低', caption: '配鏡十字比瞳孔低：看電腦時視線還停在遠用區，近用區沉到鏡片最下緣，得把下巴抬高才找得到。' },
-  { mode: 'pd', label: '瞳距沒對準', caption: '配鏡十字偏到瞳孔旁邊：正對著電腦或手機，視線反而落在通道外的模糊區，得偏一下頭才對得上。' },
+  { mode: 'pd', label: '瞳距沒對準', caption: '配鏡十字偏到瞳孔旁邊：正對著電腦，視線反而落在通道外的模糊區，得偏一下頭才對得上。' },
 ];
 
+// 設計等級對照：用詞沿用 /guide/progressive-lens/#levels，只講各級差在哪，不寫「該選哪一級」
+const LEVEL_BUTTONS = [
+  { level: 'low', tag: '低', label: '標準設計', caption: '照平均臉型和平均配戴參數設計，通道與模糊區的分布是固定的。圖上三個等級比起來，它的中距離通道最窄，兩側模糊區最大。' },
+  { level: 'mid', tag: '中', label: '數位優化', caption: '依你的度數優化模糊區的分布。圖上的通道比標準設計寬，兩側模糊區往外退。' },
+  { level: 'high', tag: '高', label: '個人化訂製', caption: '把鏡框前傾角、鏡片到眼睛的距離、鏡面彎度一起算進設計。圖上的清楚範圍比數位優化更寬，兩側模糊區更靠邊，但不會消失。' },
+];
+const DEFAULT_LEVEL = LEVEL_BUTTONS[0];
+
 const POINTS = [
-  { title: '遠用區最寬', desc: '鏡片上半部看遠，左右大多清楚，越靠下方的兩側才開始模糊。走路、開車時，視線大多在這一區。' },
+  { title: '遠用區最寬', desc: '鏡片上半部看遠，是三區裡最寬的，越靠下方，兩側越容易模糊。走路、開車時，視線大多在這一區。' },
   { title: '中距離是一條窄通道', desc: '看電腦要正對著，眼睛往旁邊瞄就會進到模糊區。所以戴多焦點看旁邊的東西，要養成連頭一起轉的習慣，光轉眼睛不夠。' },
   { title: '近用區在下方', desc: '看手機、看書是眼睛往下看，頭不用低太多。這一區比遠用區窄，手機或書拿在正前方比較好找。' },
   { title: '量測決定通道落在哪裡', desc: '配鏡高度、單眼瞳距、前傾角、頂點距離，這幾個數字，決定通道會不會正好對上你的瞳孔。同一副鏡片，量歪了，清楚的位置就跟著跑掉。' },
@@ -105,9 +113,22 @@ const schema = {
 
   <!-- 互動區 -->
   <section id="demo" class="px-4 md:px-10 py-12" style="background:#f7f3ec">
-    <div class="max-w-4xl mx-auto" id="pv-root">
+    <div class="max-w-6xl mx-auto" id="pv-root">
       <h2 class="font-serif text-brand-ink mb-3 text-center" style="font-size:clamp(22px,3vw,30px);font-weight:400">拖曳看看：視線穿過鏡片的哪一區</h2>
       <p class="text-brand-ink-2 text-center mb-6" style="font-size:15px;line-height:1.7">左右拖＝轉頭，鏡片跟著走；上下拖＝眼睛往上、往下看，鏡片不動。</p>
+
+      <div class="pv-layout">
+      <div class="pv-levels">
+        <p class="font-serif text-brand-navy" id="pv-level-title" style="font-size:18px;font-weight:600">設計等級差在哪</p>
+        <div class="pv-level-group" role="group" aria-labelledby="pv-level-title">
+          {LEVEL_BUTTONS.map(b => (
+            <button type="button" class="pv-btn pv-level-btn font-sans" data-pv-level={b.level} data-pv-caption={b.caption} aria-pressed={b === DEFAULT_LEVEL ? 'true' : 'false'}><span class="pv-level-tag">{b.tag}</span>{b.label}</button>
+          ))}
+        </div>
+        <p class="pv-level-desc text-brand-ink-2" data-pv-level-desc aria-live="polite">{DEFAULT_LEVEL.caption}</p>
+        {/* 法務（2026-12-30）：等級差異的揭露要緊鄰等級按鈕、字級與說明相同、不隨按鈕切換，不可移走或縮小 */}
+        <p class="pv-level-note text-brand-ink-2">三級的差異畫得比實際明顯，比例不是哪一款鏡片量出來的。實際差多少，跟你的度數、加入度和鏡框有關，驗光後才說得準。</p>
+      </div>
 
       <div class="pv-stage relative rounded-2xl overflow-hidden" data-pv-stage>
         <canvas class="pv-canvas" tabindex="0" role="img" aria-label="多焦點鏡片視野示意：一片鏡片疊在街景、電腦螢幕、手機與書三層畫面上，拖曳可移動視線，看哪一區清楚、哪一區模糊。可用方向鍵操作。"></canvas>
@@ -116,9 +137,10 @@ const schema = {
         </div>
         <noscript><p class="absolute inset-0 flex items-center justify-center text-white p-6 text-center">這個示意需要開啟 JavaScript 才能操作。</p></noscript>
       </div>
+      </div>
 
       <p class="font-sans text-center mt-4 rounded-full mx-auto px-4 py-2 pv-status" data-pv-status aria-live="polite" style="font-size:14px;max-width:34rem">示意｜視線：電腦螢幕｜穿過：中距離通道｜這一區畫面清楚</p>
-      <p class="text-brand-ink-3 text-center mt-2 mx-auto" style="font-size:13px;line-height:1.7;max-width:40rem">※ 示意圖，實際視野依個人度數與鏡片設計而不同。這不是檢測，不能用來判斷度數，也不能判斷適不適合配多焦點。</p>
+      <p class="text-brand-ink-3 text-center mt-2 mx-auto" style="font-size:13px;line-height:1.7;max-width:40rem">※ 示意圖，實際視野依個人度數與鏡片設計而不同。這不是檢測，不能用來判斷度數、不能判斷適不適合配多焦點，也不能用來決定該配哪一級。</p>
 
       <div class="flex flex-wrap justify-center gap-2.5 mt-5" role="group" aria-label="對照切換">
         {MODE_BUTTONS.map((b, i) => (
@@ -205,6 +227,21 @@ const schema = {
   .pv-status { word-break: keep-all; background: #fff; color: #3a3530; border: 1px solid rgba(23,20,15,.1); }
   .pv-status[data-clear="1"] { border-color: #c9a84c; }
   .pv-btn { border: 1.5px solid #1a2f4e; color: #1a2f4e; background: #fff; transition: background .2s, color .2s; }
+  /* 等級選擇：手機、iPad 直向排在圖上方，1024px 以上排在圖左側（右側會被社群浮動按鈕壓到） */
+  .pv-levels { margin-bottom: 16px; text-align: center; }
+  .pv-level-group { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px; }
+  .pv-level-btn { border-radius: 14px; padding: 10px 6px; font-size: 15px; line-height: 1.4; }
+  .pv-level-tag { display: block; font-size: 20px; font-weight: 700; }
+  .pv-level-desc { margin-top: 12px; font-size: 15px; line-height: 1.75; min-height: 3.5em; }
+  .pv-level-note { margin-top: 8px; font-size: 15px; line-height: 1.75; }
+  @media (max-width: 559px) { .pv-level-desc { min-height: 5.25em; } }
+  @media (min-width: 1024px) {
+    .pv-layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 24px; align-items: center; }
+    .pv-levels { margin-bottom: 0; text-align: left; }
+    .pv-level-group { grid-template-columns: 1fr; }
+    .pv-level-btn { display: flex; align-items: center; gap: 12px; padding: 12px 16px; }
+    .pv-level-desc { min-height: 8.75em; }
+  }
   .pv-btn[aria-pressed="true"] { background: #1a2f4e; color: #fff; }
 </style>
 
