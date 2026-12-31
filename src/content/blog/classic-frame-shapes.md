@@ -32,13 +32,13 @@ references:
 | <img src="/images/blog/frame-icon-boston.webp" alt="" width="300" height="128" loading="lazy" class="w-20 sm:w-24 h-auto mb-1 rounded"><strong class="whitespace-nowrap">波士頓框</strong> | 上寬下窄，上緣是弧線，下緣圓 | 方臉、心形臉、鵝蛋臉 |
 | <img src="/images/blog/frame-icon-wellington.webp" alt="" width="300" height="128" loading="lazy" class="w-20 sm:w-24 h-auto mb-1 rounded"><strong class="whitespace-nowrap">威靈頓框</strong> | 上寬下窄，上緣接近直線，像倒過來的梯形 | 圓臉、長臉、鵝蛋臉 |
 | <img src="/images/blog/frame-icon-crown.webp" alt="" width="300" height="128" loading="lazy" class="w-20 sm:w-24 h-auto mb-1 rounded"><strong class="whitespace-nowrap">皇冠框</strong> | 上緣切平、兩端有折角，下緣圓 | 圓臉、方臉、鵝蛋臉 |
-| <img src="/images/blog/frame-icon-browline.webp" alt="" width="300" height="128" loading="lazy" class="w-20 sm:w-24 h-auto mb-1 rounded"><strong class="whitespace-nowrap">眉框</strong> | 上緣一道粗眉條，下緣是細金屬 | 圓臉、鵝蛋臉 |
+| <img src="/images/blog/frame-icon-browline-v2.webp" alt="" width="300" height="128" loading="lazy" class="w-20 sm:w-24 h-auto mb-1 rounded"><strong class="whitespace-nowrap">眉框</strong> | 上緣一道粗眉條，下緣是細金屬 | 圓臉、鵝蛋臉 |
 | <img src="/images/blog/frame-icon-round.webp" alt="" width="300" height="128" loading="lazy" class="w-20 sm:w-24 h-auto mb-1 rounded"><strong class="whitespace-nowrap">圓框</strong> | 鏡片是正圓形 | 方臉、心形臉、鵝蛋臉 |
 | <img src="/images/blog/frame-icon-oval.webp" alt="" width="300" height="128" loading="lazy" class="w-20 sm:w-24 h-auto mb-1 rounded"><strong class="whitespace-nowrap">橢圓框</strong> | 橫放的橢圓，上下窄 | 方臉、心形臉、鵝蛋臉 |
-| <img src="/images/blog/frame-icon-square.webp" alt="" width="300" height="128" loading="lazy" class="w-20 sm:w-24 h-auto mb-1 rounded">**方框、矩形框** | 四邊直，上下差不多寬 | 圓臉、鵝蛋臉；上下夠高的，長臉也可以 |
+| <img src="/images/blog/frame-icon-square-v2.webp" alt="" width="300" height="128" loading="lazy" class="w-20 sm:w-24 h-auto mb-1 rounded">**方框、矩形框** | 兩側直直往下，上下差不多寬 | 圓臉、鵝蛋臉；上下夠高的，長臉也可以 |
 | <img src="/images/blog/frame-icon-hexagon.webp" alt="" width="300" height="128" loading="lazy" class="w-20 sm:w-24 h-auto mb-1 rounded"><strong class="whitespace-nowrap">多邊形框</strong> | 六角、八角，邊是直的 | 圓臉、鵝蛋臉 |
 | <img src="/images/blog/frame-icon-aviator.webp" alt="" width="300" height="128" loading="lazy" class="w-20 sm:w-24 h-auto mb-1 rounded"><strong class="whitespace-nowrap">飛行員框</strong> | 水滴形鏡片，鼻樑上兩道橫桿 | 圓臉、鵝蛋臉 |
-| <img src="/images/blog/frame-icon-cat-eye.webp" alt="" width="300" height="128" loading="lazy" class="w-20 sm:w-24 h-auto mb-1 rounded"><strong class="whitespace-nowrap">貓眼框</strong> | 外側上角往上挑 | 方臉、心形臉、鵝蛋臉 |
+| <img src="/images/blog/frame-icon-cat-eye-v2.webp" alt="" width="300" height="128" loading="lazy" class="w-20 sm:w-24 h-auto mb-1 rounded"><strong class="whitespace-nowrap">貓眼框</strong> | 外側上角往上挑 | 方臉、心形臉、鵝蛋臉 |
 
 表中小圖為電腦繪製示意圖，非店內商品。
 
@@ -130,13 +130,13 @@ references:
 
 <figure class="my-6">
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-<img src="/images/blog/frame-render-square.webp" srcset="/images/blog/frame-render-square-640.webp 640w, /images/blog/frame-render-square.webp 1152w" sizes="(max-width: 639px) 92vw, 380px" alt="方框示意圖，深藍色透光板材：左右兩側幾乎垂直，上下同寬，高度接近寬度" width="1152" height="518" loading="lazy" class="w-full h-auto rounded-xl">
-<img src="/images/blog/frame-render-rectangle.webp" srcset="/images/blog/frame-render-rectangle-640.webp 640w, /images/blog/frame-render-rectangle.webp 1152w" sizes="(max-width: 639px) 92vw, 380px" alt="矩形框示意圖，深灰色板材：橫放的長方形，左右明顯比上下長" width="1152" height="518" loading="lazy" class="w-full h-auto rounded-xl">
+<img src="/images/blog/frame-render-square-v2.webp" srcset="/images/blog/frame-render-square-v2-640.webp 640w, /images/blog/frame-render-square-v2.webp 1152w" sizes="(max-width: 639px) 92vw, 380px" alt="方框示意圖，深藍色透光板材：左右兩側幾乎垂直，四個角修圓，上下差不多寬，高度接近寬度" width="1152" height="518" loading="lazy" class="w-full h-auto rounded-xl">
+<img src="/images/blog/frame-render-rectangle-v2.webp" srcset="/images/blog/frame-render-rectangle-v2-640.webp 640w, /images/blog/frame-render-rectangle-v2.webp 1152w" sizes="(max-width: 639px) 92vw, 380px" alt="矩形框示意圖，深灰色板材：橫放的長方形，左右明顯比上下長" width="1152" height="518" loading="lazy" class="w-full h-auto rounded-xl">
 </div>
 <figcaption class="text-sm text-center mt-2 text-brand-ink-3">前一張是方框，後一張是矩形框，差在高度。（電腦繪製示意圖，非店內商品）</figcaption>
 </figure>
 
-方框的四邊直、上下差不多寬，這是它跟威靈頓框的差別。上下比較扁、左右比較長的，就是矩形框。
+方框的左右兩側幾乎直直往下、上下差不多寬，這是它跟威靈頓框的差別。上下比較扁、左右比較長的，就是矩形框。
 
 圓臉戴方框，輪廓會清楚一些。方臉喜歡方框，又粗又硬的先跳過，從角修圓、框線細的試起。長臉可以選上下夠高的方框，扁長的矩形框會把臉再拉長。
 
@@ -163,7 +163,7 @@ references:
 ### 眉框（Browline）
 
 <figure class="my-6">
-<img src="/images/blog/frame-render-browline.webp" srcset="/images/blog/frame-render-browline-640.webp 640w, /images/blog/frame-render-browline.webp 1152w" sizes="(max-width: 639px) 92vw, 576px" alt="眉框示意圖，黑色板材配銀色金屬：上緣是粗眉條，下緣是一圈細金屬框，中間用金屬鼻樑連接" width="1152" height="518" loading="lazy" class="w-full max-w-xl mx-auto h-auto rounded-xl">
+<img src="/images/blog/frame-render-browline-v2.webp" srcset="/images/blog/frame-render-browline-v2-640.webp 640w, /images/blog/frame-render-browline-v2.webp 1152w" sizes="(max-width: 639px) 92vw, 576px" alt="眉框示意圖，黑色板材配銀色金屬：上緣是粗眉條，下緣是一圈細金屬框，中間用金屬鼻樑連接" width="1152" height="518" loading="lazy" class="w-full max-w-xl mx-auto h-auto rounded-xl">
 <figcaption class="text-sm text-center mt-2 text-brand-ink-3">眉框：上重下輕，像替眉毛描了一道線。（電腦繪製示意圖，非店內商品）</figcaption>
 </figure>
 
@@ -189,15 +189,15 @@ references:
 ### 貓眼框（Cat-eye）
 
 <figure class="my-6">
-<img src="/images/blog/frame-render-cat-eye.webp" srcset="/images/blog/frame-render-cat-eye-640.webp 640w, /images/blog/frame-render-cat-eye.webp 1152w" sizes="(max-width: 639px) 92vw, 576px" alt="貓眼框示意圖，酒紅色透光板材：外側上角往上挑尖，鏡片往下收成弧線" width="1152" height="518" loading="lazy" class="w-full max-w-xl mx-auto h-auto rounded-xl">
-<figcaption class="text-sm text-center mt-2 text-brand-ink-3">貓眼框：看外側那兩個尖角。（電腦繪製示意圖，非店內商品）</figcaption>
+<img src="/images/blog/frame-render-cat-eye-v2.webp" srcset="/images/blog/frame-render-cat-eye-v2-640.webp 640w, /images/blog/frame-render-cat-eye-v2.webp 1152w" sizes="(max-width: 639px) 92vw, 576px" alt="貓眼框示意圖，酒紅色透光板材：上緣順著往外上揚，外側兩個角往上挑、尖端修圓，鏡片往下收成弧線" width="1152" height="518" loading="lazy" class="w-full max-w-xl mx-auto h-auto rounded-xl">
+<figcaption class="text-sm text-center mt-2 text-brand-ink-3">貓眼框：順著上緣往外看，尾端翹起來。（電腦繪製示意圖，非店內商品）</figcaption>
 </figure>
 
 外側的上角往上挑，像畫了眼線。挑得高的很搶眼，挑一點點的平常上班也能戴，同樣叫貓眼框，差很多。1939 年在紐約上市的那一版，是照著丑角面具設計的，故事在[貓眼框的由來](/blog/cat-eye-glasses-history/)。
 
 它把視線往上帶，下半部是圓的，方臉和心形臉都可以先試。臉小、五官秀氣的人，從角度小、框線細的開始試，比較不會被框蓋過去。
 
-翹起來的那個尖角離鏡片中心遠，近視鏡片到了那裡會特別厚，近視深的人先看這裡。上下做得很窄的貓眼框，配多焦點一樣會碰到高度不夠。
+翹起來的那個角離鏡片中心遠，近視鏡片到了那裡會特別厚，近視深的人先看這裡。上下做得很窄的貓眼框，配多焦點一樣會碰到高度不夠。
 
 ## 蝴蝶框和包覆式，多半用在太陽眼鏡
 
