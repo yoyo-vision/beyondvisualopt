@@ -3,8 +3,8 @@ title: 經典眼鏡框型有哪些？波士頓、威靈頓、皇冠框、眉框�
 seoTitle: "眼鏡框型有哪些？波士頓、威靈頓、皇冠框怎麼分，適合誰"
 date: 2026-12-30
 tag: "鏡架鏡框"
-excerpt: 波士頓、威靈頓、皇冠框長得像，差別在上緣和下緣。十種經典眼鏡框型都附線條圖，對照哪些臉型可以先試；近視深、要配多焦點的人，也能先知道哪幾種框型要多留意。
-seoDescription: "波士頓框上緣是弧線，威靈頓框像倒過來的梯形，皇冠框的上緣是切平的。加上眉框、圓框、橢圓框、方框、多邊形框、飛行員框、貓眼框，十種經典眼鏡框型都有線條圖，附上可以先試的臉型，還有近視深、配多焦點要留意什麼。新莊板橋能見度視覺中心整理。"
+excerpt: 波士頓、威靈頓、皇冠框長得像，差別在上緣和下緣。十種經典眼鏡框型都附示意圖，對照哪些臉型可以先試；近視深、要配多焦點的人，也能先知道哪幾種框型要多留意。
+seoDescription: "波士頓框上緣是弧線，威靈頓框像倒過來的梯形，皇冠框的上緣是切平的。加上眉框、圓框、橢圓框、方框、多邊形框、飛行員框、貓眼框，十種經典眼鏡框型都有示意圖，附上可以先試的臉型，還有近視深、配多焦點要留意什麼。新莊板橋能見度視覺中心整理。"
 image: ""
 youtube: ""
 instagram: ""
@@ -29,16 +29,18 @@ references:
 
 | 框型 | 一眼怎麼認 | 先試的臉型 |
 |---|---|---|
-| <img src="/images/blog/frame-shape-icon-boston.svg" alt="" width="150" height="64" loading="lazy" class="w-20 sm:w-24 h-auto mb-1"><strong class="whitespace-nowrap">波士頓框</strong> | 上寬下窄，上緣是弧線，下緣圓 | 方臉、心形臉、鵝蛋臉 |
-| <img src="/images/blog/frame-shape-icon-wellington.svg" alt="" width="150" height="64" loading="lazy" class="w-20 sm:w-24 h-auto mb-1"><strong class="whitespace-nowrap">威靈頓框</strong> | 上寬下窄，上緣接近直線，像倒過來的梯形 | 圓臉、長臉、鵝蛋臉 |
-| <img src="/images/blog/frame-shape-icon-crown.svg" alt="" width="150" height="64" loading="lazy" class="w-20 sm:w-24 h-auto mb-1"><strong class="whitespace-nowrap">皇冠框</strong> | 上緣切平、兩端有折角，下緣圓 | 圓臉、方臉、鵝蛋臉 |
-| <img src="/images/blog/frame-shape-icon-browline.svg" alt="" width="150" height="64" loading="lazy" class="w-20 sm:w-24 h-auto mb-1"><strong class="whitespace-nowrap">眉框</strong> | 上緣一道粗眉條，下緣是細金屬 | 圓臉、鵝蛋臉 |
-| <img src="/images/blog/frame-shape-icon-round.svg" alt="" width="150" height="64" loading="lazy" class="w-20 sm:w-24 h-auto mb-1"><strong class="whitespace-nowrap">圓框</strong> | 鏡片是正圓形 | 方臉、心形臉、鵝蛋臉 |
-| <img src="/images/blog/frame-shape-icon-oval.svg" alt="" width="150" height="64" loading="lazy" class="w-20 sm:w-24 h-auto mb-1"><strong class="whitespace-nowrap">橢圓框</strong> | 橫放的橢圓，上下窄 | 方臉、心形臉、鵝蛋臉 |
-| <img src="/images/blog/frame-shape-icon-square.svg" alt="" width="150" height="64" loading="lazy" class="w-20 sm:w-24 h-auto mb-1">**方框、矩形框** | 四邊直，上下差不多寬 | 圓臉、鵝蛋臉；上下夠高的，長臉也可以 |
-| <img src="/images/blog/frame-shape-icon-hexagon.svg" alt="" width="150" height="64" loading="lazy" class="w-20 sm:w-24 h-auto mb-1"><strong class="whitespace-nowrap">多邊形框</strong> | 六角、八角，邊是直的 | 圓臉、鵝蛋臉 |
-| <img src="/images/blog/frame-shape-icon-aviator.svg" alt="" width="150" height="64" loading="lazy" class="w-20 sm:w-24 h-auto mb-1"><strong class="whitespace-nowrap">飛行員框</strong> | 水滴形鏡片，鼻樑上兩道橫桿 | 圓臉、鵝蛋臉 |
-| <img src="/images/blog/frame-shape-icon-cat-eye.svg" alt="" width="150" height="64" loading="lazy" class="w-20 sm:w-24 h-auto mb-1"><strong class="whitespace-nowrap">貓眼框</strong> | 外側上角往上挑 | 方臉、心形臉、鵝蛋臉 |
+| <img src="/images/blog/frame-icon-boston.webp" alt="" width="300" height="128" loading="lazy" class="w-20 sm:w-24 h-auto mb-1 rounded"><strong class="whitespace-nowrap">波士頓框</strong> | 上寬下窄，上緣是弧線，下緣圓 | 方臉、心形臉、鵝蛋臉 |
+| <img src="/images/blog/frame-icon-wellington.webp" alt="" width="300" height="128" loading="lazy" class="w-20 sm:w-24 h-auto mb-1 rounded"><strong class="whitespace-nowrap">威靈頓框</strong> | 上寬下窄，上緣接近直線，像倒過來的梯形 | 圓臉、長臉、鵝蛋臉 |
+| <img src="/images/blog/frame-icon-crown.webp" alt="" width="300" height="128" loading="lazy" class="w-20 sm:w-24 h-auto mb-1 rounded"><strong class="whitespace-nowrap">皇冠框</strong> | 上緣切平、兩端有折角，下緣圓 | 圓臉、方臉、鵝蛋臉 |
+| <img src="/images/blog/frame-icon-browline.webp" alt="" width="300" height="128" loading="lazy" class="w-20 sm:w-24 h-auto mb-1 rounded"><strong class="whitespace-nowrap">眉框</strong> | 上緣一道粗眉條，下緣是細金屬 | 圓臉、鵝蛋臉 |
+| <img src="/images/blog/frame-icon-round.webp" alt="" width="300" height="128" loading="lazy" class="w-20 sm:w-24 h-auto mb-1 rounded"><strong class="whitespace-nowrap">圓框</strong> | 鏡片是正圓形 | 方臉、心形臉、鵝蛋臉 |
+| <img src="/images/blog/frame-icon-oval.webp" alt="" width="300" height="128" loading="lazy" class="w-20 sm:w-24 h-auto mb-1 rounded"><strong class="whitespace-nowrap">橢圓框</strong> | 橫放的橢圓，上下窄 | 方臉、心形臉、鵝蛋臉 |
+| <img src="/images/blog/frame-icon-square.webp" alt="" width="300" height="128" loading="lazy" class="w-20 sm:w-24 h-auto mb-1 rounded">**方框、矩形框** | 四邊直，上下差不多寬 | 圓臉、鵝蛋臉；上下夠高的，長臉也可以 |
+| <img src="/images/blog/frame-icon-hexagon.webp" alt="" width="300" height="128" loading="lazy" class="w-20 sm:w-24 h-auto mb-1 rounded"><strong class="whitespace-nowrap">多邊形框</strong> | 六角、八角，邊是直的 | 圓臉、鵝蛋臉 |
+| <img src="/images/blog/frame-icon-aviator.webp" alt="" width="300" height="128" loading="lazy" class="w-20 sm:w-24 h-auto mb-1 rounded"><strong class="whitespace-nowrap">飛行員框</strong> | 水滴形鏡片，鼻樑上兩道橫桿 | 圓臉、鵝蛋臉 |
+| <img src="/images/blog/frame-icon-cat-eye.webp" alt="" width="300" height="128" loading="lazy" class="w-20 sm:w-24 h-auto mb-1 rounded"><strong class="whitespace-nowrap">貓眼框</strong> | 外側上角往上挑 | 方臉、心形臉、鵝蛋臉 |
+
+表中小圖為電腦繪製示意圖，非店內商品。
 
 臉型那一欄大多照一個道理排：框的線條跟臉的線條相反，看起來比較平衡；長臉另外要看上下夠不夠高。當參考就好。自己是哪一種臉、為什麼要相反，[臉型怎麼挑眼鏡框？](/blog/frame-face-shape/)講得比較完整。
 
@@ -47,18 +49,19 @@ references:
 要分開這三種，先看上緣，再看下緣。
 
 <figure class="my-8">
-<picture>
-<source media="(max-width: 639px)" srcset="/images/blog/frame-shape-boston-crown-wellington-mobile.svg" width="400" height="834">
-<img src="/images/blog/frame-shape-boston-crown-wellington.svg" alt="波士頓框、皇冠框、威靈頓框的鏡片外形比較：波士頓框上緣是弧線、下緣是圓弧；皇冠框上緣是直線、兩端有折角，下緣是圓弧；威靈頓框上緣接近直線、角修圓，下緣平而且比上緣短" width="900" height="300" loading="lazy" class="w-full h-auto">
-</picture>
-<figcaption class="text-sm text-center mt-2 text-brand-ink-3">金線標出要看的地方：上緣直不直，下緣圓不圓。</figcaption>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<div class="text-center"><div class="font-bold text-brand-navy">波士頓框</div><div class="text-sm font-bold text-[#7a5c10] mb-1">上緣：弧線</div><div class="relative"><img src="/images/blog/frame-render-boston-front.webp" alt="波士頓框正面示意圖：上緣是弧線，下緣是圓弧" width="800" height="400" loading="lazy" class="w-full h-auto rounded-xl"><svg viewBox="0 0 800 400" class="absolute inset-0 w-full h-full" fill="none" stroke="#b8862f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M133,67 L149,56 L167,48 L186,44 L206,42 L225,41 L245,41 L264,43 L284,46 L303,50 L321,58 L330,62"/><path d="M667,67 L651,56 L633,48 L614,44 L594,42 L575,41 L555,41 L536,43 L516,46 L497,50 L479,58 L470,62"/><path d="M167,321 L184,330 L203,334 L222,336 L241,336 L260,334 L279,328 L292,321"/><path d="M633,321 L616,330 L597,334 L578,336 L559,336 L540,334 L521,328 L508,321"/></svg></div><div class="text-sm font-bold text-[#7a5c10] mt-1">下緣：圓弧</div></div>
+<div class="text-center"><div class="font-bold text-brand-navy">皇冠框</div><div class="text-sm font-bold text-[#7a5c10] mb-1">上緣：直線，兩端有折角</div><div class="relative"><img src="/images/blog/frame-render-crown-front.webp" alt="皇冠框正面示意圖：上緣是直線、兩端有折角，下緣是圓弧" width="800" height="400" loading="lazy" class="w-full h-auto rounded-xl"><svg viewBox="0 0 800 400" class="absolute inset-0 w-full h-full" fill="none" stroke="#b8862f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M110,87 L124,73 L138,59 L154,49 L173,49 L193,49 L212,48 L232,48 L252,48 L272,48 L291,48 L311,48 L326,61 L340,75 L351,85"/><path d="M690,87 L676,73 L662,59 L646,49 L627,49 L607,49 L588,48 L568,48 L548,48 L528,48 L509,48 L489,48 L474,61 L460,75 L449,85"/><path d="M166,321 L184,330 L202,334 L221,336 L241,336 L260,334 L279,328 L291,321"/><path d="M634,321 L616,330 L598,334 L579,336 L559,336 L540,334 L521,328 L509,321"/></svg></div><div class="text-sm font-bold text-[#7a5c10] mt-1">下緣：圓弧</div></div>
+<div class="text-center"><div class="font-bold text-brand-navy">威靈頓框</div><div class="text-sm font-bold text-[#7a5c10] mb-1">上緣：接近直線，角修圓</div><div class="relative"><img src="/images/blog/frame-render-wellington-front.webp" alt="威靈頓框正面示意圖：上緣接近直線、角修圓，下緣平而且比上緣短" width="800" height="400" loading="lazy" class="w-full h-auto rounded-xl"><svg viewBox="0 0 800 400" class="absolute inset-0 w-full h-full" fill="none" stroke="#b8862f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M121,65 L140,65 L159,65 L179,65 L198,66 L218,66 L237,66 L256,66 L276,66 L296,66 L315,67 L335,67 L335,67"/><path d="M679,65 L660,65 L641,65 L621,65 L602,66 L582,66 L563,66 L544,66 L524,66 L504,66 L485,67 L465,67 L465,67"/><path d="M179,327 L199,327 L219,327 L239,327 L259,327 L274,327"/><path d="M621,327 L601,327 L581,327 L561,327 L541,327 L526,327"/></svg></div><div class="text-sm font-bold text-[#7a5c10] mt-1">下緣：平，比上緣短</div></div>
+</div>
+<figcaption class="text-sm text-center mt-2 text-brand-ink-3">金線標出要看的地方：上緣直不直，下緣圓不圓。（電腦繪製示意圖，非店內商品）</figcaption>
 </figure>
 
 ### 波士頓框（Boston）
 
 <figure class="my-6">
-<img src="/images/blog/frame-shape-boston.svg" alt="波士頓框正面線條圖：上緣是和緩的弧線，上寬下窄，下緣收成圓弧，像圓角的倒三角形" width="560" height="220" loading="lazy" class="w-full max-w-md mx-auto h-auto">
-<figcaption class="text-sm text-center mt-2 text-brand-ink-3">波士頓框：整圈找不到一個明顯的角。</figcaption>
+<img src="/images/blog/frame-render-boston.webp" srcset="/images/blog/frame-render-boston-640.webp 640w, /images/blog/frame-render-boston.webp 1152w" sizes="(max-width: 639px) 92vw, 576px" alt="波士頓框示意圖，玳瑁色板材：上緣是和緩的弧線，上寬下窄，下緣收成圓弧，像圓角的倒三角形" width="1152" height="518" loading="lazy" class="w-full max-w-xl mx-auto h-auto rounded-xl">
+<figcaption class="text-sm text-center mt-2 text-brand-ink-3">波士頓框：整圈找不到一個明顯的角。（電腦繪製示意圖，非店內商品）</figcaption>
 </figure>
 
 像把圓框的上緣壓平一點、往兩邊拉寬一點，整圈還是圓的。歐洲習慣叫它 Panto。
@@ -70,8 +73,8 @@ references:
 ### 威靈頓框（Wellington）
 
 <figure class="my-6">
-<img src="/images/blog/frame-shape-wellington.svg" alt="威靈頓框正面線條圖：上緣接近平直，上寬下窄，四個角都修圓，像倒過來的梯形" width="560" height="220" loading="lazy" class="w-full max-w-md mx-auto h-auto">
-<figcaption class="text-sm text-center mt-2 text-brand-ink-3">威靈頓框：兩側斜斜往下收，底邊比上緣短。</figcaption>
+<img src="/images/blog/frame-render-wellington.webp" srcset="/images/blog/frame-render-wellington-640.webp 640w, /images/blog/frame-render-wellington.webp 1152w" sizes="(max-width: 639px) 92vw, 576px" alt="威靈頓框示意圖，黑色板材：上緣接近平直，上寬下窄，四個角都修圓，像倒過來的梯形" width="1152" height="518" loading="lazy" class="w-full max-w-xl mx-auto h-auto rounded-xl">
+<figcaption class="text-sm text-center mt-2 text-brand-ink-3">威靈頓框：兩側斜斜往下收，底邊比上緣短。（電腦繪製示意圖，非店內商品）</figcaption>
 </figure>
 
 黑色粗框眼鏡，很多都是這一型。上緣接近直線，兩側往下收，四個角修圓，鏡腳多半從很高的位置接出去。Ray-Ban 的 Wayfarer 是梯形輪廓的知名款式，不過 Wayfarer 是那一款的名字，不是框型的名稱。
@@ -85,8 +88,8 @@ references:
 ### 皇冠框（Crown Panto）
 
 <figure class="my-6">
-<img src="/images/blog/frame-shape-crown.svg" alt="皇冠框正面線條圖：上緣切成一條水平直線，兩端各有一個折角，下緣和波士頓框一樣是圓弧" width="560" height="220" loading="lazy" class="w-full max-w-md mx-auto h-auto">
-<figcaption class="text-sm text-center mt-2 text-brand-ink-3">皇冠框：先找兩端那兩個折角，波士頓框沒有。</figcaption>
+<img src="/images/blog/frame-render-crown.webp" srcset="/images/blog/frame-render-crown-640.webp 640w, /images/blog/frame-render-crown.webp 1152w" sizes="(max-width: 639px) 92vw, 576px" alt="皇冠框示意圖，透明板材：上緣切成一條水平直線，兩端各有一個折角，下緣和波士頓框一樣是圓弧" width="1152" height="518" loading="lazy" class="w-full max-w-xl mx-auto h-auto rounded-xl">
+<figcaption class="text-sm text-center mt-2 text-brand-ink-3">皇冠框：先找兩端那兩個折角，波士頓框沒有。（電腦繪製示意圖，非店內商品）</figcaption>
 </figure>
 
 拿一副波士頓框，把上緣一刀切平，兩端留下折角，就是皇冠框。名字來自那道像王冠的上緣，源頭在法國，流行的年代有人寫 1930 年代，也有人寫 1950 年代。
@@ -102,8 +105,8 @@ references:
 ### 圓框（Round）
 
 <figure class="my-6">
-<img src="/images/blog/frame-shape-round.svg" alt="圓框正面線條圖：兩片鏡片都是正圓形，細金屬框配鼻托" width="560" height="220" loading="lazy" class="w-full max-w-md mx-auto h-auto">
-<figcaption class="text-sm text-center mt-2 text-brand-ink-3">圓框：正圓，沒有上下左右之分。</figcaption>
+<img src="/images/blog/frame-render-round.webp" srcset="/images/blog/frame-render-round-640.webp 640w, /images/blog/frame-render-round.webp 1152w" sizes="(max-width: 639px) 92vw, 576px" alt="圓框示意圖，銀色金屬：兩片鏡片都是正圓形，細金屬框配鼻托" width="1152" height="518" loading="lazy" class="w-full max-w-xl mx-auto h-auto rounded-xl">
+<figcaption class="text-sm text-center mt-2 text-brand-ink-3">圓框：正圓，沒有上下左右之分。（電腦繪製示意圖，非店內商品）</figcaption>
 </figure>
 
 復古感很重的一種。方臉戴圓框，下顎的線條會柔和一些；圓臉先跳過大圓框，小一點的細圓框還可以試。
@@ -115,8 +118,8 @@ references:
 ### 橢圓框（Oval）
 
 <figure class="my-6">
-<img src="/images/blog/frame-shape-oval.svg" alt="橢圓框正面線條圖：鏡片是橫放的橢圓形，左右寬、上下窄，沒有任何角" width="560" height="220" loading="lazy" class="w-full max-w-md mx-auto h-auto">
-<figcaption class="text-sm text-center mt-2 text-brand-ink-3">橢圓框：跟上一張圓框比，矮了一截。</figcaption>
+<img src="/images/blog/frame-render-oval.webp" srcset="/images/blog/frame-render-oval-640.webp 640w, /images/blog/frame-render-oval.webp 1152w" sizes="(max-width: 639px) 92vw, 576px" alt="橢圓框示意圖，玫瑰金色金屬：鏡片是橫放的橢圓形，左右寬、上下窄，沒有任何角" width="1152" height="518" loading="lazy" class="w-full max-w-xl mx-auto h-auto rounded-xl">
+<figcaption class="text-sm text-center mt-2 text-brand-ink-3">橢圓框：跟上一張圓框比，矮了一截。（電腦繪製示意圖，非店內商品）</figcaption>
 </figure>
 
 把圓框上下壓扁，就是橢圓框。線條柔和，框又小，臉上的份量很輕，適合不想讓眼鏡太搶眼的人。方臉可以先試，長臉要小心，上下太窄的框會讓臉看起來更長。
@@ -127,10 +130,10 @@ references:
 
 <figure class="my-6">
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-<img src="/images/blog/frame-shape-square.svg" alt="方框正面線條圖：左右兩側幾乎垂直，上下同寬，高度接近寬度" width="560" height="220" loading="lazy" class="w-full h-auto">
-<img src="/images/blog/frame-shape-rectangle.svg" alt="矩形框正面線條圖：橫放的長方形，左右明顯比上下長" width="560" height="220" loading="lazy" class="w-full h-auto">
+<img src="/images/blog/frame-render-square.webp" srcset="/images/blog/frame-render-square-640.webp 640w, /images/blog/frame-render-square.webp 1152w" sizes="(max-width: 639px) 92vw, 380px" alt="方框示意圖，深藍色透光板材：左右兩側幾乎垂直，上下同寬，高度接近寬度" width="1152" height="518" loading="lazy" class="w-full h-auto rounded-xl">
+<img src="/images/blog/frame-render-rectangle.webp" srcset="/images/blog/frame-render-rectangle-640.webp 640w, /images/blog/frame-render-rectangle.webp 1152w" sizes="(max-width: 639px) 92vw, 380px" alt="矩形框示意圖，深灰色板材：橫放的長方形，左右明顯比上下長" width="1152" height="518" loading="lazy" class="w-full h-auto rounded-xl">
 </div>
-<figcaption class="text-sm text-center mt-2 text-brand-ink-3">前一張是方框，後一張是矩形框，差在高度。</figcaption>
+<figcaption class="text-sm text-center mt-2 text-brand-ink-3">前一張是方框，後一張是矩形框，差在高度。（電腦繪製示意圖，非店內商品）</figcaption>
 </figure>
 
 方框的四邊直、上下差不多寬，這是它跟威靈頓框的差別。上下比較扁、左右比較長的，就是矩形框。
@@ -145,10 +148,10 @@ references:
 
 <figure class="my-6">
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-<img src="/images/blog/frame-shape-hexagon.svg" alt="六角框正面線條圖：上下是平的，左右各有一個角朝外，共六個邊" width="560" height="220" loading="lazy" class="w-full h-auto">
-<img src="/images/blog/frame-shape-octagon.svg" alt="八角框正面線條圖：接近圓形，外圍由八段直線組成" width="560" height="220" loading="lazy" class="w-full h-auto">
+<img src="/images/blog/frame-render-hexagon.webp" srcset="/images/blog/frame-render-hexagon-640.webp 640w, /images/blog/frame-render-hexagon.webp 1152w" sizes="(max-width: 639px) 92vw, 380px" alt="六角框示意圖，淡金色金屬：上下是平的，左右各有一個角朝外，共六個邊" width="1152" height="518" loading="lazy" class="w-full h-auto rounded-xl">
+<img src="/images/blog/frame-render-octagon.webp" srcset="/images/blog/frame-render-octagon-640.webp 640w, /images/blog/frame-render-octagon.webp 1152w" sizes="(max-width: 639px) 92vw, 380px" alt="八角框示意圖，霧面灰色金屬：接近圓形，外圍由八段直線組成" width="1152" height="518" loading="lazy" class="w-full h-auto rounded-xl">
 </div>
-<figcaption class="text-sm text-center mt-2 text-brand-ink-3">六角框左右各有一個朝外的角，八角框沒有。</figcaption>
+<figcaption class="text-sm text-center mt-2 text-brand-ink-3">六角框左右各有一個朝外的角，八角框沒有。（電腦繪製示意圖，非店內商品）</figcaption>
 </figure>
 
 六角框的角明顯，戴起來有個性；八角框遠看像圓框，靠近才看得到一段一段的直線。圓臉喜歡圓框的感覺，又怕臉更圓，八角框可以拿來折衷。
@@ -160,8 +163,8 @@ references:
 ### 眉框（Browline）
 
 <figure class="my-6">
-<img src="/images/blog/frame-shape-browline.svg" alt="眉框正面線條圖：上緣是粗的深色眉條，下緣是一圈細金屬框，中間用金屬鼻樑連接" width="560" height="220" loading="lazy" class="w-full max-w-md mx-auto h-auto">
-<figcaption class="text-sm text-center mt-2 text-brand-ink-3">眉框：上重下輕，像替眉毛描了一道線。</figcaption>
+<img src="/images/blog/frame-render-browline.webp" srcset="/images/blog/frame-render-browline-640.webp 640w, /images/blog/frame-render-browline.webp 1152w" sizes="(max-width: 639px) 92vw, 576px" alt="眉框示意圖，黑色板材配銀色金屬：上緣是粗眉條，下緣是一圈細金屬框，中間用金屬鼻樑連接" width="1152" height="518" loading="lazy" class="w-full max-w-xl mx-auto h-auto rounded-xl">
+<figcaption class="text-sm text-center mt-2 text-brand-ink-3">眉框：上重下輕，像替眉毛描了一道線。（電腦繪製示意圖，非店內商品）</figcaption>
 </figure>
 
 也叫眉型框。上半圈是粗粗的眉條，常用板材做，下半圈換成細金屬。美國的 Shuron 在 1947 年推出這種設計，1950 年代很流行。也有人直接把眉框叫成 Clubmaster，那是 Ray-Ban 其中一款眉框的名字。上面塑膠、下面金屬的做法是誰先想到的，看[眉框眼鏡的歷史](/blog/browline-glasses-history/)。
@@ -173,8 +176,8 @@ references:
 ### 飛行員框（Aviator）
 
 <figure class="my-6">
-<img src="/images/blog/frame-shape-aviator.svg" alt="飛行員框正面線條圖：鏡片像往外側下方垂的水滴，鼻樑上有兩道橫桿" width="560" height="220" loading="lazy" class="w-full max-w-md mx-auto h-auto">
-<figcaption class="text-sm text-center mt-2 text-brand-ink-3">飛行員框：鏡片的最低點不在正中間，偏向外側。</figcaption>
+<img src="/images/blog/frame-render-aviator.webp" srcset="/images/blog/frame-render-aviator-640.webp 640w, /images/blog/frame-render-aviator.webp 1152w" sizes="(max-width: 639px) 92vw, 576px" alt="飛行員框示意圖，金色金屬：鏡片像往外側下方垂的水滴，鼻樑上有兩道橫桿" width="1152" height="518" loading="lazy" class="w-full max-w-xl mx-auto h-auto rounded-xl">
+<figcaption class="text-sm text-center mt-2 text-brand-ink-3">飛行員框：鏡片的最低點不在正中間，偏向外側。（電腦繪製示意圖，非店內商品）</figcaption>
 </figure>
 
 也叫飛行框，最早是替飛行員做的太陽眼鏡。鏡片做得大，往外側下方垂，像一滴水，鼻樑上通常有兩道橫桿。1937 年的專利圖上，它還沒有橫桿，整段經過寫在[飛行員眼鏡的由來](/blog/aviator-glasses-history/)。
@@ -186,8 +189,8 @@ references:
 ### 貓眼框（Cat-eye）
 
 <figure class="my-6">
-<img src="/images/blog/frame-shape-cat-eye.svg" alt="貓眼框正面線條圖：外側上角往上挑尖，鏡片往下收成弧線" width="560" height="220" loading="lazy" class="w-full max-w-md mx-auto h-auto">
-<figcaption class="text-sm text-center mt-2 text-brand-ink-3">貓眼框：看外側那兩個尖角。</figcaption>
+<img src="/images/blog/frame-render-cat-eye.webp" srcset="/images/blog/frame-render-cat-eye-640.webp 640w, /images/blog/frame-render-cat-eye.webp 1152w" sizes="(max-width: 639px) 92vw, 576px" alt="貓眼框示意圖，酒紅色透光板材：外側上角往上挑尖，鏡片往下收成弧線" width="1152" height="518" loading="lazy" class="w-full max-w-xl mx-auto h-auto rounded-xl">
+<figcaption class="text-sm text-center mt-2 text-brand-ink-3">貓眼框：看外側那兩個尖角。（電腦繪製示意圖，非店內商品）</figcaption>
 </figure>
 
 外側的上角往上挑，像畫了眼線。挑得高的很搶眼，挑一點點的平常上班也能戴，同樣叫貓眼框，差很多。1939 年在紐約上市的那一版，是照著丑角面具設計的，故事在[貓眼框的由來](/blog/cat-eye-glasses-history/)。
@@ -199,11 +202,11 @@ references:
 ## 蝴蝶框和包覆式，多半用在太陽眼鏡
 
 <figure class="my-8">
-<picture>
-<source media="(max-width: 639px)" srcset="/images/blog/frame-shape-butterfly-wrap-mobile.svg" width="400" height="414">
-<img src="/images/blog/frame-shape-butterfly-wrap.svg" alt="蝴蝶框與包覆式正面線條圖：蝴蝶框外側比內側高出一截，上下都往外張開；包覆式的鏡片順著臉側往後彎" width="840" height="232" loading="lazy" class="w-full h-auto">
-</picture>
-<figcaption class="text-sm text-center mt-2 text-brand-ink-3">蝴蝶框是往外張，包覆式是往後繞。</figcaption>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="text-center"><img src="/images/blog/frame-render-butterfly.webp" srcset="/images/blog/frame-render-butterfly-640.webp 640w, /images/blog/frame-render-butterfly.webp 1152w" sizes="(max-width: 639px) 92vw, 380px" alt="蝴蝶框示意圖，茶色鏡片：外側比內側高出一截，上下都往外張開" width="1152" height="518" loading="lazy" class="w-full h-auto rounded-xl"><div class="font-bold text-brand-navy mt-1">蝴蝶框</div></div>
+<div class="text-center"><img src="/images/blog/frame-render-wrap.webp" srcset="/images/blog/frame-render-wrap-640.webp 640w, /images/blog/frame-render-wrap.webp 1152w" sizes="(max-width: 639px) 92vw, 380px" alt="包覆式鏡框示意圖，灰色鏡片：鏡片順著臉側往後彎" width="1152" height="518" loading="lazy" class="w-full h-auto rounded-xl"><div class="font-bold text-brand-navy mt-1">包覆式</div></div>
+</div>
+<figcaption class="text-sm text-center mt-2 text-brand-ink-3">蝴蝶框是往外張，包覆式是往後繞。（電腦繪製示意圖，非店內商品）</figcaption>
 </figure>
 
 **蝴蝶框**常被跟貓眼框混在一起。貓眼框只有上角往上挑，蝴蝶框的外側是上下一起張開，鏡片又大，遮光範圍比較廣，所以太陽眼鏡用得多。

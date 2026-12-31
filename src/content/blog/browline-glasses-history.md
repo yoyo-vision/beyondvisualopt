@@ -52,8 +52,8 @@ Malcolm X 本人戴的卻不是。American Optical 說，他戴的是自家 1950
 他的做法是把受力的零件全換成金屬，用鉚釘固定在塑膠裡，再把下半圈鎖上去。這樣一來，下半圈就能拆下來，換鏡片不必硬撐框，換一條長一點、短一點的，還能配不同大小的鏡片。
 
 <figure class="my-8">
-<img src="/images/blog/browline-parts.svg" alt="眉框拆解圖，由上到下：深色塑膠做成的上半部，眉條和鼻樑連在一起；兩片鏡片；托住鏡片下緣的兩道細金屬半圈" width="400" height="430" loading="lazy" class="w-full max-w-sm mx-auto h-auto">
-<figcaption class="text-sm text-center mt-2 text-brand-ink-3">照 1947 年那份專利的結構畫的簡圖，省略了鼻墊和螺絲。</figcaption>
+<div class="relative max-w-md mx-auto"><img src="/images/blog/frame-render-browline-1947-parts.webp" alt="依 1947 年申請的專利圖重建的眉框拆解示意圖，由上到下：深色塑膠做成的上半部，眉條和鼻樑連在一起；兩片鏡片；托住鏡片下緣的兩道細金屬半圈" width="800" height="880" loading="lazy" class="w-full h-auto rounded-xl"><svg viewBox="0 0 400 440" class="absolute inset-0 w-full h-full" font-size="17" font-weight="700" fill="#1a2f4e" text-anchor="middle" aria-hidden="true"><text x="200" y="38">塑膠上半部：眉條連著鼻樑</text><text x="200" y="236">鏡片</text><text x="200" y="412">金屬下半圈，拆得下來</text></svg></div>
+<figcaption class="text-sm text-center mt-2 text-brand-ink-3">照 1947 年申請的專利圖重建，鼻墊和螺絲沒有畫出來，顏色是我們配的。這是電腦繪製的示意圖，不是實物照片，也不是店內商品。</figcaption>
 </figure>
 
 專利裡也講了為什麼值得這樣大費周章：要有全框的強度，要有塑膠的顏色，往下看又要像無框一樣清爽，還能把眉毛那道線襯出來。眉框的英文 browline，講的就是那道眉線。

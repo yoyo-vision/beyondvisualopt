@@ -56,11 +56,12 @@ references:
 第一份送件後四個多月，她又送出第二份。鏡片變高，下半修圓，兩端還是往上揚。這一份跟現在的貓眼框就很接近了。
 
 <figure class="my-8">
-<picture>
-<source media="(max-width: 639px)" srcset="/images/blog/cat-eye-1938-1939-now-mobile.svg" width="400" height="672">
-<img src="/images/blog/cat-eye-1938-1939-now.svg" alt="貓眼框外形的演變：1938 年 12 月申請的專利像面具，鏡片又窄又斜；1939 年 4 月申請的專利鏡片變高、下半修圓；現在常見的貓眼框，只有外側上角往上挑" width="900" height="230" loading="lazy" class="w-full h-auto">
-</picture>
-<figcaption class="text-sm text-center mt-2 text-brand-ink-3">頭兩個是照專利圖重畫的，第三個是現在常見的樣子。</figcaption>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<div class="text-center"><div class="font-bold text-brand-navy mb-1">1938 年 12 月申請</div><img src="/images/blog/frame-render-cat-eye-1938.webp" srcset="/images/blog/frame-render-cat-eye-1938-640.webp 640w, /images/blog/frame-render-cat-eye-1938.webp 1152w" sizes="(max-width: 639px) 92vw, 260px" alt="依 1938 年 12 月申請的專利圖重建的貓眼框示意圖：像面具，鏡片又窄又斜" width="1152" height="518" loading="lazy" class="w-full h-auto rounded-xl"><div class="text-sm font-bold text-[#7a5c10] mt-1">像面具，鏡片又窄又斜</div></div>
+<div class="text-center"><div class="font-bold text-brand-navy mb-1">1939 年 4 月申請</div><img src="/images/blog/frame-render-cat-eye-1939.webp" srcset="/images/blog/frame-render-cat-eye-1939-640.webp 640w, /images/blog/frame-render-cat-eye-1939.webp 1152w" sizes="(max-width: 639px) 92vw, 260px" alt="依 1939 年 4 月申請的專利圖重建的貓眼框示意圖：鏡片比 1938 年那份高，下半修圓，兩端還是往上揚" width="1152" height="518" loading="lazy" class="w-full h-auto rounded-xl"><div class="text-sm font-bold text-[#7a5c10] mt-1">鏡片變高，下半修圓</div></div>
+<div class="text-center"><div class="font-bold text-brand-navy mb-1">現在常見的樣子</div><img src="/images/blog/frame-render-cat-eye.webp" srcset="/images/blog/frame-render-cat-eye-640.webp 640w, /images/blog/frame-render-cat-eye.webp 1152w" sizes="(max-width: 639px) 92vw, 260px" alt="現在常見的貓眼框示意圖：只有外側上角往上挑" width="1152" height="518" loading="lazy" class="w-full h-auto rounded-xl"><div class="text-sm font-bold text-[#7a5c10] mt-1">只有外側上角往上挑</div></div>
+</div>
+<figcaption class="text-sm text-center mt-2 text-brand-ink-3">頭兩副照 1938、1939 年申請的專利圖重建，顏色和材質是我們配的。第三副是現在常見的樣子。三副都是電腦繪製的示意圖，不是實物照片，也不是店內商品。</figcaption>
 </figure>
 
 年代的說法很亂，有人寫 1920 年代末，有人寫 1930 年代初。我們查得到最早的日期，就是 1938 年 12 月 6 日這份申請。

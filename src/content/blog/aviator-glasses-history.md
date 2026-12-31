@@ -50,11 +50,12 @@ references:
 1937 年 3 月，博士倫替一副眼鏡申請設計專利，4 月就核准了。圖上的鏡片往外側下方垂，已經是今天認得出來的水滴形。不過框是一整片塑膠，沒有鼻樑上那兩道橫桿。專利的名稱也不叫墨鏡，叫「護目鏡或類似物品」。
 
 <figure class="my-8">
-<picture>
-<source media="(max-width: 639px)" srcset="/images/blog/aviator-1937-1939-now-mobile.svg" width="400" height="672">
-<img src="/images/blog/aviator-1937-1939-now.svg" alt="飛行員框外形的演變：1937 年專利圖是一體的塑膠框；1939 年專利圖換成細金屬框，鏡片上方多一道粗橫桿，鼻樑中央有一個圓圈；現在常見的是上下兩道橫桿。三個的鏡片都往外側下方垂" width="900" height="230" loading="lazy" class="w-full h-auto">
-</picture>
-<figcaption class="text-sm text-center mt-2 text-brand-ink-3">前兩個依專利圖重新畫過。框一直在變，鏡片的輪廓沒什麼變。</figcaption>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<div class="text-center"><div class="font-bold text-brand-navy mb-1">1937 年專利圖</div><img src="/images/blog/frame-render-aviator-1937.webp" srcset="/images/blog/frame-render-aviator-1937-640.webp 640w, /images/blog/frame-render-aviator-1937.webp 1152w" sizes="(max-width: 639px) 92vw, 260px" alt="依 1937 年專利圖重建的飛行員框示意圖：一體的塑膠框，上緣連成一條，沒有橫桿，鏡片往外側下方垂" width="1152" height="518" loading="lazy" class="w-full h-auto rounded-xl"><div class="text-sm font-bold text-[#7a5c10] mt-1">塑膠框，上緣連成一條</div></div>
+<div class="text-center"><div class="font-bold text-brand-navy mb-1">1939 年專利圖</div><img src="/images/blog/frame-render-aviator-1939.webp" srcset="/images/blog/frame-render-aviator-1939-640.webp 640w, /images/blog/frame-render-aviator-1939.webp 1152w" sizes="(max-width: 639px) 92vw, 260px" alt="依 1939 年專利圖重建的飛行員框示意圖：細金屬框，鏡片上方有一道粗橫桿，鼻樑中央有一個圓圈，鏡片一樣往外側下方垂" width="1152" height="518" loading="lazy" class="w-full h-auto rounded-xl"><div class="text-sm font-bold text-[#7a5c10] mt-1">細金屬框，上方多一道橫桿</div></div>
+<div class="text-center"><div class="font-bold text-brand-navy mb-1">現在常見的樣子</div><img src="/images/blog/frame-render-aviator.webp" srcset="/images/blog/frame-render-aviator-640.webp 640w, /images/blog/frame-render-aviator.webp 1152w" sizes="(max-width: 639px) 92vw, 260px" alt="現在常見的飛行員框示意圖：細金屬框，上下兩道橫桿，鏡片往外側下方垂" width="1152" height="518" loading="lazy" class="w-full h-auto rounded-xl"><div class="text-sm font-bold text-[#7a5c10] mt-1">上下兩道橫桿</div></div>
+</div>
+<figcaption class="text-sm text-center mt-2 text-brand-ink-3">框一直在變，鏡片的輪廓沒什麼變。前兩副照 1937、1939 年的專利圖重建，顏色和質感是我們配的。三副都是電腦繪製的示意圖，不是實物照片，也不是店內商品。</figcaption>
 </figure>
 
 Ray-Ban 的官方品牌史對得上這張圖：1937 年開賣的第一版是塑膠框，隔年改成金屬框，才取名 Ray-Ban Aviator。到了 1939 年的另一張專利，框已經是細細的金屬線，鏡片上方多了一道橫桿，中間還有一個小圓圈，跟官方史形容的射擊款 Shooter 一樣。那張專利的名稱，還是寫著護目鏡。
@@ -83,7 +84,7 @@ Ray-Ban 的官方品牌史對得上這張圖：1937 年開賣的第一版是塑�
 
 後來的事大家比較熟。1986 年電影《捍衛戰士》又帶動一波，Ray-Ban 的官方史也提到銷量上升。至於到處都看得到的「銷量增加四成」，我們沒找到最初的數據，看看就好。
 
-現在想找一副的話，圓臉、鵝蛋臉可以先試，心形臉要看鏡面的寬度。[經典眼鏡框型有哪些？](/blog/classic-frame-shapes/)把十種框型都畫成線條圖，可以跟其他幾種比一比。想照它原本的用途，配成有度數的墨鏡，看[近視、散光可以配太陽眼鏡嗎？](/blog/prescription-sunglasses/)。
+現在想找一副的話，圓臉、鵝蛋臉可以先試，心形臉要看鏡面的寬度。[經典眼鏡框型有哪些？](/blog/classic-frame-shapes/)裡有十種框型的示意圖，可以跟其他幾種比一比。想照它原本的用途，配成有度數的墨鏡，看[近視、散光可以配太陽眼鏡嗎？](/blog/prescription-sunglasses/)。
 
 要裝度數的人，帶著現在戴的眼鏡到新莊或板橋店，請驗光人員一起看；要重新驗光的話，先[預約視覺諮詢](/booking/)。
 
