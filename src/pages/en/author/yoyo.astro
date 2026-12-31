@@ -14,9 +14,10 @@ const formatDate = (d: Date) =>
 const career = [
   { year: '2020', role: 'National-certified licensed optometrist (License No. 003309)' },
   { year: '2020–2021', role: 'Tri-Service General Hospital, Ophthalmology Clinical Optometry Team (prior clinical experience)' },
+  { year: '2021–2022', role: 'Optometrist, 靈魂之窗眼鏡 (Linghun Zhi Chuang, an eyewear retailer in Taiwan)' },
   { year: '2022–2023', role: 'Director, Enrui Asia-Pacific Optometry Practice' },
   { year: '2024', role: 'Former Lecturer, New Taipei City Optometrists Association · Former Advisor, New Taipei City Optometric Technicians Association' },
-  { year: '2023–2026', role: 'Principal, Beyond Visual Optometry' },
+  { year: '2023–present', role: 'Principal, Beyond Visual Optometry' },
 ];
 
 // 去識別化服務對象（不具名，避個資法/姓名權；描述客群多元性作為 Experience 證明）
@@ -134,7 +135,7 @@ const schema = {
         <ul class="space-y-5">
           {career.map(c => (
             <li class="flex gap-5">
-              <span class="font-sans text-brand-gold flex-shrink-0 pt-0.5" style="font-size:13px;font-weight:600;letter-spacing:0.03em;min-width:82px">{c.year}</span>
+              <span class="font-sans text-brand-gold flex-shrink-0 pt-0.5" style="font-size:13px;font-weight:600;letter-spacing:0.03em;min-width:96px">{c.year}</span>
               <span class="text-brand-ink-2 border-l-2 border-brand-gold/30 pl-5" style="font-size:15px;line-height:1.6">{c.role}</span>
             </li>
           ))}
