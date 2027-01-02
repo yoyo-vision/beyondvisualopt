@@ -40,6 +40,13 @@
   .article-body .card-table-stack td:not(:first-child)::before { display: block; font-size: 15px; }
 }
 
+/* 手機：中文 4 欄表格不改卡片，左右內距縮一半才放得進螢幕
+   （欄內有整串英文、數字時，原本的內距會撐寬整頁） */
+@media (max-width: 767px) {
+  .article-body table:not(.card-table):has(th:nth-child(4)) th,
+  .article-body table:not(.card-table):has(th:nth-child(4)) td { padding-left: 0.5rem; padding-right: 0.5rem; }
+}
+
 /* 320 寬（小手機或開了「顯示與亮度＞放大」）：沒改成卡片的表格縮左右內距 */
 @media (max-width: 359px) {
   .article-body table:not(.card-table) th,
