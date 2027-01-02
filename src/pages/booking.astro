@@ -51,6 +51,27 @@ import Layout from '../layouts/Layout.astro';
           title="能見度視覺中心線上預約"
           style="width:100%;height:min(920px,88vh);border:0;display:block"
         ></iframe>
+        <!-- 點日期後把時段捲進畫面（2027-01-02）：iframe 裡捲不到本頁，由表單把時段區位置傳過來、本頁補捲，
+             避開頂部導覽列與手機底部按鈕列。發送端在 vision-platform 的 src/app/booking/page.tsx，格式要兩邊一起改 -->
+        <script is:inline>
+          window.addEventListener('message', function (e) {
+            var frame = document.getElementById('booking-frame');
+            if (e.origin !== 'https://vision-platform-five.vercel.app' || e.source !== frame.contentWindow) return;
+            var d = e.data;
+            if (!d || d.type !== 'bv-booking-slots' || typeof d.top !== 'number' || typeof d.bottom !== 'number') return;
+            var gap = 12;
+            var frameTop = frame.getBoundingClientRect().top;
+            // 看得見的範圍：導覽列下緣～底部按鈕列上緣（桌機沒有按鈕列，高度是 0）
+            var viewTop = document.querySelector('header').offsetHeight + gap;
+            var viewBottom = window.innerHeight - document.getElementById('call-open').parentNode.offsetHeight - gap;
+            var top = frameTop + d.top;
+            var bottom = frameTop + d.bottom;
+            // 只捲到整區看得見為止；放不下時以日期標題貼齊導覽列下緣為準；本來就看得見則不動
+            var move = top < viewTop ? top - viewTop : Math.max(0, Math.min(bottom - viewBottom, top - viewTop));
+            var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (move) window.scrollBy({ top: move, behavior: reduced ? 'auto' : 'smooth' });
+          });
+        </script>
         <p class="text-brand-ink-3 py-4 border-t border-brand-ink/10" style="font-size:13px">
           預約成立後可隨時自助取消或改期・
           <a id="booking-full" href="https://vision-platform-five.vercel.app/booking?utm_source=website" target="_blank" rel="noreferrer" class="underline underline-offset-2">用全螢幕開啟預約頁 ↗</a>
