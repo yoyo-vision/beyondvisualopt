@@ -106,6 +106,11 @@ const NAV: { label: string; href: string; items: { label: string; href: string }
   { label: '常見問題', href: '/faq/', items: [] },
 ];
 
+// ── 「鏡框與鏡片」三頁頂端的切換列（2027-01-02 老闆：點選單只看到鏡框，鏡片藏在下拉裡）──
+// 項目直接讀上面的 NAV，選單改了這裡跟著變；英文版選單本來就把 Frames、Lenses 分開，不需要
+const FRAMES_LENSES_GROUP = NAV.find(g => g.href === '/frames/');
+const pageTabs = !isEn && FRAMES_LENSES_GROUP?.items.some(i => i.href === canonicalPath) ? FRAMES_LENSES_GROUP.items : [];
+
 // ── 兩店地址電話（手機選單「地址與電話」、打電話選擇框共用；口徑＝memory reference_store_facts）──
 const STORES = [
   { name: isEn ? 'Xinzhuang Store' : '新莊店', addr: isEn ? 'No. 419-1, Zhongzheng Rd., Xinzhuang Dist., New Taipei City' : '新北市新莊區中正路419-1號', tel: '0222066700', telLabel: '02-2206-6700', href: isEn ? '/en/xinzhuang/' : '/xinzhuang/' },
@@ -612,6 +617,19 @@ const isBookingPage = Astro.url.pathname.startsWith('/booking') || Astro.url.pat
   </script>
 
   <main>
+    {pageTabs.length > 0 && (
+      <nav aria-label="鏡框與鏡片" class="bg-white border-b border-brand-ink/10">
+        <ul class="max-w-3xl mx-auto grid grid-cols-3 font-sans text-center">
+          {pageTabs.map(t => (
+            <li>
+              <a href={t.href} aria-current={t.href === canonicalPath ? 'page' : undefined}
+                class={`block py-4 border-b-[3px] transition-colors ${t.href === canonicalPath ? 'border-brand-gold text-brand-navy font-bold' : 'border-transparent text-brand-ink-2 hover:text-brand-navy hover:bg-brand-paper'}`}
+                style="font-size:17px;line-height:1.4">{t.label}</a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    )}
     <slot />
   </main>
 
