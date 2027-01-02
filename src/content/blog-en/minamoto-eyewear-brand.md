@@ -1,31 +1,30 @@
 ---
-title: "MINAMOTO: A Handcrafted Pure Titanium Eyewear Brand from Sabae, Japan | Beyond Visual Optometry Xinzhuang"
+title: "MINAMOTO: A Pure Titanium Eyewear Brand Made in Sabae, Japan | Beyond Visual Optometry Xinzhuang"
 date: "2025-06-15"
+updated: "2027-01-02"
 tag: "Frames"
-excerpt: "Born in Sabae, Japan's legendary eyewear town — Japanese pure titanium construction, screwless design, and a handmade washi paper case. MINAMOTO is a brand made for people who appreciate detail."
+excerpt: "MINAMOTO is made in Sabae, Japan, by the frame maker Charmant: mainly Japanese pure titanium, beta titanium where the frame needs to flex, and a handmade washi paper case. Here is what sets it apart and who it suits."
 ---
 
-## MINAMOTO: Back to the Purest Starting Point of Eyewear
+## The Kanji Inside the Temple
 
-In the eyewear industry, "Made in Sabae" is shorthand for quality.
+Our [portfolio](/en/portfolio/) has a round MINAMOTO frame. Turn the temple over and the brand name is printed on the inside, followed by a small circle with the kanji 源 in it, then "Made in Japan." The other temple reads CHARMANT, with the model number and size.
 
-Sabae City, in Japan's Fukui Prefecture, is Japan's largest eyewear-producing region, and the place where titanium frame fabrication matured into a craft. The skills here have been passed down through generations of artisans, and much of the work — cutting, welding, surface finishing — is still checked by hand and by experience.
+Charmant is a Japanese frame maker with its head office and factory in Sabae, Fukui Prefecture. It launched **MINAMOTO** in 2021. 源, read "minamoto," means "origin," and the origin the brand has in mind is Sabae itself.
 
-**MINAMOTO** was born here.
-
-"MINAMOTO" means "origin" or "source" in Japanese. The name isn't just wordplay — it's a statement: **a return to the purest starting point of eyewear making, in pursuit of nothing but making every pair of glasses well.**
+Sabae is the center of Japan's eyewear industry, and the place where titanium frame making matured into a craft. Much of the work, from cutting and welding to surface finishing, is still checked by hand and by experience.
 
 ---
 
 ## Four Places Where MINAMOTO's Care Shows
 
-Namely: what the frame is made of, how the temple arms attach, how the case is made, and what the design has to show for itself. None of the four is a big thing on its own. Together they are what this brand looks like.
+They are: what the frame is made of, where the frame needs to flex, how the case is made, and what the design has to show for itself. None of the four is a big thing on its own. Together they are what this brand looks like.
 
-### The Material Is Japanese Pure Titanium
+### Mainly Japanese Pure Titanium
 
-MINAMOTO says one thing about its material: it uses Japanese pure titanium.
+MINAMOTO frames are mainly Japanese pure titanium, which the brand states is 99.4% pure. The nose pads and temple tips are titanium too. Some recent models pair titanium with acetate rims.
 
-To hear what's in that sentence, it helps to know how pure titanium and titanium alloy differ as materials:
+Here is how pure titanium and titanium alloy differ as materials:
 
 | Material property | Pure titanium | Titanium alloy (e.g. Ti-6Al-4V) |
 |------|------------------------|------------------------|
@@ -37,44 +36,35 @@ To hear what's in that sentence, it helps to know how pure titanium and titanium
 
 There's no winner in that table, only trade-offs. Pure titanium is hard to work with because it's soft and its spring-back is hard to predict; bending it into a frame that's both structurally sound and comfortable comes down to process and handwork. That's why the origin and artisan tradition behind a pure titanium frame keep coming up.
 
-### Screwless Hinge Design
+### Beta Titanium Does the Flexing
 
-Traditional frames hold their temple arms on with metal screws, which tend to loosen over time and need periodic tightening at an optical shop.
+Pure titanium is on the soft side, but temple arms are spread apart every time you put your glasses on or take them off, and they have to hold gently against the sides of your head. They need some spring. For those parts MINAMOTO uses beta titanium, a titanium alloy that is just as light and springs back more readily when bent.
 
-MINAMOTO does away with screws entirely, using a **precision titanium-spring locking structure** instead — the temple arms are held by the structural strength of the titanium spring itself, with no reliance on screws to keep the joint together.
-
-The benefits:
-- **No more loose screws**, eliminating a recurring maintenance headache
-- Cleaner, more minimal lines with no extra hardware
-- The titanium spring structure provides just the right amount of flex in the temple arms, for a better, closer fit
+In a 2022 interview, the brand's designer Nicolas Berne said the temples in the first collection were made entirely of beta titanium, for its flexibility and because it can be made extremely thin.
 
 ### Handcrafted Fukui Washi Paper Case
 
-Every MINAMOTO frame comes with a case made from **traditional Fukui washi paper craftsmanship.**
-
-That is how the brand describes it; Fukui Prefecture is home to Echizen washi. The grain of the paper on every case varies slightly, making each one a genuinely handmade object.
-
-This detail isn't just for show. It reflects MINAMOTO's overall approach to craftsmanship, from the product itself to its packaging: **every detail deserves to be taken seriously.**
+According to the brand, MINAMOTO cases are made of handmade washi paper from a small family business in Fukui Prefecture. The pattern on the case, called *sumi-nagashi*, is made with ink and a calligraphy brush, one case at a time, so no two are the same.
 
 ### Whether the Design Is Good Shouldn't Be the Brand's Call: iF Design Award 2022
 
-MINAMOTO won an iF Design Award for product design in 2022.
+MINAMOTO won an [iF Design Award](https://ifdesign.com/en/winner-ranking/project/minamoto-eyewear/350132) for product design in 2022. The entry covered the whole brand concept, from the logo to the glasses to the case.
 
-In eyewear, it costs a brand nothing to call its own work "masterfully crafted," and nobody can really argue with it. What's different about this award: **the jury has no relationship with the brand, and the record is there to check.** Though a design award judges design — how a frame wears is a separate question.
+In eyewear, it costs a brand nothing to call its own work "masterfully crafted," and nobody can really argue with it. What's different about this award: **the jury is made up of independent design experts, and the record is there to check.** Though a design award judges design — how a frame wears is a separate question.
 
 ---
 
-## Inspired by the Films of Akira Kurosawa
+## Model Names from the Films of Akira Kurosawa
 
-Each MINAMOTO series is named after a character from a film by the Japanese director **Akira Kurosawa**:
+According to the brand, the models in the first MINAMOTO collection were named after **Akira Kurosawa**'s *Seven Samurai*, and the second collection took its names from characters in his other films. Three of them appear in the 2024 catalogue:
 
-| Series Name | Kurosawa Film | Character Traits |
+| Model | Kurosawa Film | In the Catalogue |
 |---------|----------|---------|
-| **Sanjuro** | *Sanjuro* (1962) | Rugged, unbound by convention |
-| **Kaede** | *Ran* (1985) | Elegant, with quiet, restrained strength |
-| **Yukihime** | *The Hidden Fortress* (1958) | Firm resolve softened by grace |
+| **Sanjuro** | *Sanjuro* (1962) | Geometric shape, with a classic pattern on the end pieces |
+| **Kaede** | *Ran* (1985) | Geometric lines, with lacquer red in some colors |
+| **Yukihime** | *The Hidden Fortress* (1958) | Round, with a pattern on the bridge |
 
-Choosing Kurosawa as the brand's cultural anchor isn't just a tribute to a filmmaking master — it borrows a theme that runs through his films: **form serves substance, and craftsmanship always comes before surface beauty.**
+Why Kurosawa? The brand sees him as an artisan, someone who treated film as a craft. The third collection moved on to Zen terms, so not every model traces back to a film.
 
 ---
 
@@ -83,13 +73,13 @@ Choosing Kurosawa as the brand's cultural anchor isn't just a tribute to a filmm
 MINAMOTO isn't designed for people chasing a new style every season. It's made for:
 
 **People who wear glasses long hours (12+ hours a day)**
-Pure titanium is light to begin with, and the temple arms are a screwless flexible structure. After a full day on your face, the pressure behind your ears and on your nose bridge comes out lower than a heavier frame would leave there.
+Pure titanium is light to begin with, and the beta titanium parts have some give. After a full day on your face, there is less pressure behind your ears and on your nose bridge than with a heavier frame.
 
-**People with sensitive skin or metal allergies**
-Titanium is widely used in medical implants and has high biocompatibility. If wearing stainless steel, copper alloy, or frames containing other metal elements has given you trouble, a pure titanium frame is a common alternative. That's if metal is genuinely the cause: skin reactions have more than one, and if yours won't clear up, it's safer to have a dermatologist look at it first.
+**People with sensitive skin, or who've had trouble with metal frames**
+Titanium is widely used in medical implants and has high biocompatibility. If wearing stainless steel, copper alloy, or frames containing other metal elements has given you trouble, a pure titanium frame is a common alternative. All of this assumes metal really is the cause. Skin reactions have more than one cause, and if yours won't clear up, it's safer to have a dermatologist look at it first. Beta titanium is an alloy and contains other metals, so if you already know which one you react to, tell our licensed optometry staff before you try a frame on.
 
 **Anyone who appreciates craftsmanship detail**
-People who can appreciate "the precision of a single joint" or "the texture of a surface finish" usually have the same first reaction when they put on MINAMOTO: "this build quality isn't what I expected."
+If you like to look closely at how a frame is put together, check three places on a MINAMOTO: the seam between temple and front, the finish on the temple tips, and the pattern on the bridge.
 
 **People who don't want to replace their frame every year**
 A well-made pure titanium frame, properly cared for, will keep going for years (lens prescription aside). MINAMOTO's design is deliberately understated and doesn't chase trends, which suits people who want one frame to stay with them for a long time.
@@ -98,7 +88,7 @@ A well-made pure titanium frame, properly cared for, will keep going for years (
 
 ## MINAMOTO at Beyond Visual Optometry
 
-Our Xinzhuang store carries the MINAMOTO series, so you can try it on for yourself.
+Our Xinzhuang store carries MINAMOTO, so you can try it on for yourself. Our Banqiao store does not stock it.
 
 The lightness of a titanium frame doesn't come across in photos, and neither does the feel of the washi paper case — both need to be experienced in person. If you care about frame materials, or you're looking for a Japanese-crafted frame you can wear for the long haul, we'd suggest coming in to try it on — it feels completely different from what you'd expect from pictures.
 
@@ -106,17 +96,17 @@ The lightness of a titanium frame doesn't come across in photos, and neither doe
 
 ## FAQ
 
-**Q: MINAMOTO and Lindberg are both pure titanium — what's the difference?**
+**Q: MINAMOTO and Lindberg both make titanium frames. What's the difference?**
 
-Both are high-end pure titanium frames, but with different design philosophies. Lindberg is built around "extreme lightness plus Scandinavian minimalism." MINAMOTO emphasizes "Sabae craftsmanship heritage plus Kurosawa-inspired cultural aesthetics," prioritizing structural presence and Japanese craftsmanship warmth alongside its light weight. Which one to choose comes down to whether you prefer Nordic design language or Japanese craft aesthetics. Beyond Visual Optometry is not a Lindberg dealer; for Lindberg frames we provide adjustment and repair.
+They start from different ideas. MINAMOTO draws on historical Japanese eyewear, and its end pieces and bridges often carry fine patterns. Lindberg is a Danish brand built on light weight and minimalism, with unnecessary decoration taken out. It comes down to whether you like a pattern you can see up close, or as little as possible. Beyond Visual Optometry is not a Lindberg dealer; for Lindberg frames we provide adjustment and repair.
 
 **Q: Do pure titanium frames need special care?**
 
-Pure titanium resists corrosion and doesn't rust easily, so day-to-day care is the same as any other frame: avoid prolonged contact with salt water or acidic substances (like frequent sweating during sports), and wipe regularly with a lens cloth. If the frame gets misaligned, bring it into the store for adjustment rather than bending it yourself — although pure titanium has some memory elasticity, excessive bending can still cause metal fatigue.
+Pure titanium resists corrosion and doesn't rust easily, so day-to-day care is the same as any other frame: avoid prolonged contact with salt water or acidic substances (like frequent sweating during sports), and wipe regularly with a lens cloth. If the frame gets misaligned, bring it into the store for adjustment rather than bending it yourself — although titanium frames have some give, excessive bending can still cause metal fatigue.
 
 **Q: Where in Xinzhuang can I try on MINAMOTO?**
 
-Beyond Visual Optometry's Xinzhuang store (BiYang Optometry) carries the MINAMOTO series for in-person try-on. Our licensed optometry staff can help recommend the best frame shape and size based on your facial features and prescription (especially lens thickness considerations for high myopia).
+Beyond Visual Optometry's Xinzhuang store (BiYang Optometry) carries MINAMOTO for in-person try-on. Our licensed optometry staff can help recommend the best frame shape and size based on your facial features and prescription (especially lens thickness considerations for high myopia).
 
 ---
 
@@ -124,4 +114,4 @@ Sabae manufacturing is a good starting point, but it's still only a place of ori
 
 Whether a frame ends up working comes down to its relationship with your face: the height of your nose bridge, where your ears sit, how wide your face is, and how thick your lenses will be. Beautifully made frames still pinch at the temples if the size is wrong. Get the size right, then have every angle adjusted by hand, and a frame finally becomes yours.
 
-The MINAMOTO range can be tried on at our Xinzhuang store. Bring your prescription and we'll factor in how thick the lenses will look, too.
+You can try MINAMOTO on at our Xinzhuang store. Bring your prescription and we'll factor in how thick the lenses will look, too. And before you put the frame on, look for the kanji. Once you're wearing it, nobody will see it.

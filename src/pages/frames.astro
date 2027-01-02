@@ -9,7 +9,8 @@ import Layout from '../layouts/Layout.astro';
 
 // 2026-12-30 改寫（老闆：「可以介紹多點，現在做的很單薄」）：13 牌各一段。事實出處見各品牌上方註解：原廠查得到的用原廠，查不到的用代理商或零售頁，都打開讀過
 // 只寫公開事實＋從框型、材質、構造推得出來的配戴原理；店裡有哪些款、哪款好賣一律不寫，款式以現場為準
-// MINAMOTO 舊文「鉸鏈不用螺絲」原廠網站與 2024 型錄都查不到，這頁已拿掉；Orient、STEEPER 對不上公開資料，來歷不寫
+// MINAMOTO 舊文「鉸鏈不用螺絲」是錯的（原廠網站與型錄都沒寫；老闆 2027-01-02 確認門市實品有螺絲），全站已更正；Orient 對不上公開資料，來歷不寫
+// 2027-01-02 品牌拼字更正為 STEPPER（老闆確認鏡腳刻字）
 // notes 的 k：臉型和鼻樑／度數深（內容有講到多焦點才寫「度數深、多焦點」）／調整和維修；沒有可靠依據的就不放
 const brands = [
   {
@@ -59,7 +60,7 @@ const brands = [
     ],
   },
   {
-    // 夏蒙旗下、99.4% 純鈦、β 鈦、鈦鼻墊與腳套：minamoto-eyewear.com/en/quality、/history；尺寸、板材款、可調鼻托、款名取自黑澤明電影：夏蒙 2024 型錄；鯖江製：老闆 10-23 確認
+    // 夏蒙旗下、99.4% 純鈦、β 鈦、鈦鼻墊與腳套：minamoto-eyewear.com/en/quality、/history；尺寸、板材款、可調鼻托、款名取自黑澤明電影：夏蒙 2024 型錄；鯖江製：老闆 10-23 確認；鏡腳標 Made in Japan，夏蒙總部與工廠在鯖江（Optometry Today 2021-10-01），且在福井縣眼鏡協會誓約書名單上
     id: 'minamoto', name: 'MINAMOTO 源', stores: '新莊店', from: '日本',
     intro: '日本鏡框廠夏蒙（Charmant）旗下的品牌，在鯖江製作，不少款式的名字取自黑澤明的電影。主要材料是日本純鈦，需要彈性的地方改用 β 鈦，連鼻墊和鏡腳尾端都是鈦。近年也有鏡圈用板材的款。',
     notes: [
@@ -114,9 +115,9 @@ const brands = [
     notes: [],
   },
   {
-    // 查不到「STEEPER」這個拼法的眼鏡品牌；疑為德國 STEPPER，待門市看實物確認
-    id: 'steeper', name: 'STEEPER', stores: '新莊・板橋',
-    intro: '先看鏡架本身：寬度合不合臉，鼻托調不調得動，裝上你的度數，邊緣會露出多少。',
+    // 鏡腳刻字 STEPPER：老闆 2027-01-02 確認；1970、版型分類：steppereyewear.com/zh-Hans/page/about-stepper；德國品牌：同頁與代理商 miinfen.com；TX5 為尼龍類（共聚聚醯胺）：steppereyewear.com/news/lizzie-stepping-into-sustainabiity
+    id: 'stepper', name: 'STEPPER', stores: '新莊・板橋', from: '德國',
+    intro: '1970 年推出第一批鏡架的德國品牌，把重點放在合不合臉。膠框用的 TX5 是一種很輕的尼龍類塑膠。原廠把版型分成歐洲、亞洲、非洲和兒童幾種，試戴時先問這副是哪一種。',
     notes: [],
   },
 ];

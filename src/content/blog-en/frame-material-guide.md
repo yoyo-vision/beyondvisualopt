@@ -1,6 +1,7 @@
 ---
 title: "Choosing Glasses Frame Material: Acetate, Metal, Titanium & TR90 Compared | Beyond Visual Optometry"
 date: 2026-07-06
+updated: 2027-01-02
 tag: "Frames"
 excerpt: "Choosing a frame material isn't just about looks — weight, allergies, and adjustability all matter, especially with your face and prescription. Here's a complete breakdown of acetate, metal, pure titanium, and TR90, all available to try on and compare in person at our Xinzhuang and Banqiao stores."
 image: ""
@@ -58,7 +59,7 @@ Titanium is the top-tier material for high-end frames, and the one we most often
 - **Beta titanium:** a titanium alloy that keeps titanium's light weight and low allergy risk while offering better flexibility and shapeability — often used in temple arms or anywhere that needs spring-back.
 - **Why it's especially good for high prescriptions:** high-myopia lenses are already heavy on their own, and a heavy frame on top of that means the whole thing presses uncomfortably on your nose all day. Pure titanium's light weight noticeably reduces that burden, and its sweat resistance and corrosion resistance make it especially friendly for people who sweat easily.
 
-To learn more about pure titanium craftsmanship, see our feature on the Japanese Sabae brand MINAMOTO — its Japanese pure titanium, screwless construction is a standout example of pure titanium frame craft.
+For a pure titanium frame up close, see our feature on [MINAMOTO](/en/blog/minamoto-eyewear-brand/), a brand whose frames are made in Sabae, Japan, mainly from Japanese pure titanium, with beta titanium where the frame needs to flex.
 
 ### TR90
 
