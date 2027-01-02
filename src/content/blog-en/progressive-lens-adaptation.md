@@ -59,7 +59,7 @@ If the fitting height is measured wrong:
 
 | Error | Symptom |
 |---------|------|
-| Height too high | The near zone sits too high; you have to tuck your chin down awkwardly to read |
+| Height too high | Looking straight ahead, you already hit the part where the power starts to change; distance looks blurry unless you tuck your chin down |
 | Height too low | As your gaze sweeps down, the near zone is even lower and you can't find it |
 | Left and right heights uneven | A vertical image difference between the eyes when looking at near objects; dizziness |
 
