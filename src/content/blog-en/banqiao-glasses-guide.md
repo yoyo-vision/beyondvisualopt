@@ -53,7 +53,7 @@ Optometry staff may not perform refraction for children under 6, so please have 
 **Founded:** 1992 (over 30 years in Banqiao)
 
 **Opening hours:**
-- Monday – Saturday, 10:00–21:30
+- Monday – Saturday, 11:00–21:30
 - Sunday closures vary, so please call ahead
 
 ### What we offer at the Banqiao store
